@@ -4,15 +4,15 @@ The news and prices are real. The ranking is made up, because live X and YouTube
 
 ## Claude Code Can Now Run 64 Agents at Once. Should You?
 
-**Thumbnail text:** 64 AGENTS?!
+**Thumbnail text:** 64 AT ONCE
 
-**Opening hook:** Claude Code used to stop at 20 helpers running at once. The default is now 64. That sounds great until you see what it can do to your usage. Here's when more agents help, and when they just burn money.
+**Opening hook:** Claude Code used to stop at 20 helpers running at once. The default is now 64. More helpers can finish some jobs sooner, but each one uses your plan. Here's when it's worth it, and when it isn't.
 
-**Short script (about 27 seconds):** Claude Code can now run 64 agents at the same time. The old default was 20. Think of subagents as helpers, each with one job. They're great for work that splits cleanly, like checking a folder of files. They're a waste when every step depends on the last one. And every helper uses up your plan. So start small. Ask for three agents, check the results, then add more.
+**Short script (about 27 seconds):** Claude Code can now run 64 agents at the same time. The old default was 20. Think of subagents as helpers, each with one job. They're great for work that splits cleanly, like checking a folder of files. They don't help when every step depends on the last one. And every helper uses up your plan. So start small. Ask for three agents, check the results, then add more.
 
 **Carousel**
 
-1. **Claude Code now runs 64 agents at once** The default used to be 20. Here's how to use that without burning through your plan.
+1. **Claude Code now runs 64 agents at once** The default used to be 20. Here's how to use that without using up your plan too fast.
 2. **What a subagent is** A helper Claude starts for one job. It works on its own, then reports back.
 3. **When more helps** The work splits into separate pieces. Think one agent per file, page or competitor.
 4. **When more hurts** Each step needs the last one's answer. Extra agents just wait, or guess.
@@ -24,19 +24,19 @@ The news and prices are real. The ranking is made up, because live X and YouTube
 
 > Claude Code's default limit on subagents running at once went from 20 to 64.
 > 
-> Before you go wild: every one of them uses your plan.
+> Keep in mind that each one uses your plan.
 > 
 > To set your own ceiling, use CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS. Start with 3 on a job that splits cleanly.
 
 **Sources:** https://code.claude.com/docs/en/changelog
 
-## DeepSeek's Open Model Can Use Your Computer. Here's the Setup
+## DeepSeek's Open Model Can Use Your Computer. What to Know First
 
-**Thumbnail text:** IT CLICKS FOR YOU
+**Thumbnail text:** IT SEES YOUR SCREEN
 
 **Opening hook:** DeepSeek just updated its open model so it can read your screen and work your computer. It also plugs into Claude Code. Here's what it can do, what it costs, and what to keep it away from.
 
-**Short script (about 28 seconds):** An open AI model can now use your computer for you. It's DeepSeek's new Flash update. It reads the screen, then clicks and types. It works inside tools you may already have, including Claude Code and Codex. The weights are free to download, or you can pay for the API. But this thing controls a real computer. So keep it away from your bank and your email, and start with one boring task.
+**Short script (about 28 seconds):** An open AI model can now use your computer for you. It's DeepSeek's new Flash update. It reads the screen, then clicks and types. It works inside tools you may already have, including Claude Code and Codex. The weights are free to download, or you can pay for the API. But it controls a real computer. So keep it away from your bank and your email, and start with one small task.
 
 **Carousel**
 
@@ -46,7 +46,7 @@ The news and prices are real. The ranking is made up, because live X and YouTube
 4. **What it costs** Off-peak, the API is $0.15 per million input tokens and $0.60 per million output. Peak hours cost more.
 5. **Is it the best?** No. In DeepSeek's own tests it scores 83.3 on OSWorld, a computer-use test. Claude Opus 5.5 gets 87.2.
 6. **Before you turn it on** It acts on a real computer. Keep it away from banking, email and anything you can't undo.
-7. **Start here** Pick one dull, low-stakes task, like renaming files. Watch it work the whole way through.
+7. **Start here** Pick one small, low-stakes task, like renaming files. Watch it work the whole way through.
 
 **X post**
 
@@ -60,7 +60,7 @@ The news and prices are real. The ranking is made up, because live X and YouTube
 
 ## Gemini Helium: Same Price, Fewer Tokens. Is It Worth Switching?
 
-**Thumbnail text:** SAME PRICE. LESS WASTE.
+**Thumbnail text:** SAME PRICE, FEWER TOKENS
 
 **Opening hook:** Google replaced its mid-tier AI model after just five weeks. The price didn't move, but Google says the new one does the same work with far fewer tokens. Here's who should switch, and who can ignore it.
 

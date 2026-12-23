@@ -38,12 +38,13 @@ def _matches_one(query, title, text):
     brands = {t for t in wanted if t in BRANDS}
     specific = set(wanted) - numbers - brands
     title_terms, all_terms = set(terms(title)), set(terms(title + " " + text))
-    if not numbers <= all_terms or not title_terms & set(wanted):
+    # The title has to name the thing itself and, if the query has one, its brand or
+    # version. "Luna" alone also finds the moon, and "Claude" alone finds everything.
+    if not (numbers | brands) <= all_terms:
         return False
-    if specific:
-        enough = len(specific & all_terms) >= math.ceil(0.6 * len(specific))
-        return enough and (not brands or bool(brands & all_terms))
-    return brands <= all_terms
+    if any(group and not title_terms & group for group in (specific, numbers | brands)):
+        return False
+    return len(specific & all_terms) >= math.ceil(0.6 * len(specific))
 
 
 def is_about(query, title, description):

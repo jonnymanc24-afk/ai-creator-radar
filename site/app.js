@@ -148,8 +148,8 @@ function gapList(list) {
       h('span', { class: 'duel' },
         h('span', {}, 'X'), views ? track('', x.x.views, num(x.x.views) == null ? 'Views unknown' : `${big(x.x.views)} views`)
           : track('', num(x.heat) == null ? null : x.heat / 100 * top, num(x.x.likes) == null ? 'Likes unknown' : `${big(x.x.likes)} likes`),
-        h('span', {}, 'YouTube'), track('yt', x.cov?.total_views, !x.cov ? 'Not checked yet' : x.cov.video_count === 0 ? 'No videos' : `${big(x.cov.total_views)}, ${videoCount(x.cov)}`)),
-      (x.pack || x.cov?.on_my_channel) && h('span', { class: 'ready' }, [x.pack && 'Content pack ready', x.cov?.on_my_channel && 'Already on your channel'].filter(Boolean).join('. '))))));
+        h('span', {}, 'YouTube'), track('yt', x.cov?.total_views, !x.cov ? 'Not checked yet' : x.cov.video_count === 0 ? 'No videos' : `${big(x.cov.total_views)} views, ${videoCount(x.cov)}`)),
+      (x.pack || x.cov?.on_my_channel) && h('span', { class: 'ready' }, [x.pack && 'Content pack ready', x.cov?.on_my_channel && 'Already on the tracked channel'].filter(Boolean).join('. '))))));
 }
 function pick(id, scroll) {
   picked = !wide.matches && picked === id && !scroll ? null : id;
@@ -184,11 +184,12 @@ function detail(x) {
     h('div', { class: 'ev' },
       h('div', {}, h('h4', {}, 'Top posts on X'), posts.length ? h('ul', { class: 'links' }, posts.map(p => h('li', {}, p.text || 'Post text unavailable', h('small', {}, a(p.url, '@' + String(p.author_handle || 'unknown').replace(/^@/, '')), `, ${big(p.likes)} likes, `, ago(p.posted_at))))) : h('p', { class: 'note' }, 'No posts were saved for this story.')),
       h('div', {}, h('h4', {}, 'On YouTube so far'),
-        x.cov?.on_my_channel && h('p', { class: 'note' }, 'Your channel has already covered this.'),
+        x.cov?.on_my_channel && h('p', { class: 'note' }, 'The tracked channel has already covered this.'),
         x.cov?.stale && h('p', { class: 'note' }, 'This count is from an earlier refresh, checked ', ago(x.cov.checked_at), '.'),
         x.cov?.low_confidence && h('p', { class: 'note' }, 'Rough count: this story had no search terms of its own.'),
         vids.length ? h('ul', { class: 'links' }, vids.map(v => h('li', {}, a(v.url, v.title || 'Untitled video'), h('small', {}, `${v.channel || 'Unknown channel'}, ${big(v.views)} views, `, ago(v.published_at)))))
-          : h('p', { class: 'note' }, !x.cov ? 'Coverage has not been checked yet.' : x.cov.video_count === 0 ? 'No videos found. You would be first.' : 'No videos were listed.'))));
+          : h('p', { class: 'note' }, !x.cov ? 'Coverage has not been checked yet.' : x.cov.video_count === 0 ? 'No videos found. You would be first.' : 'No videos were listed.'),
+        arr(x.cov?.official_videos).length > 0 && h('p', { class: 'note' }, 'From the company itself, not counted: ', arr(x.cov.official_videos).flatMap((v, i) => [i ? ', ' : '', a(v.url, v.title || 'Untitled video')])))));
 }
 function copyBtn(text, what) {
   const b = h('button', { class: 'copy', type: 'button', 'aria-label': `Copy ${what}`, onclick: async () => {
@@ -241,12 +242,13 @@ function channel() {
   const max = Math.max(2, ...vids.map(v => num(v.vs_usual) ?? 0)) * 1.05;
   $('channel').replaceChildren(
     h('p', { class: 'muted' }, [c.title, c.handle && '@' + String(c.handle).replace(/^@/, '')].filter(Boolean).join(', ')),
+    c.is_example && h('p', { class: 'note' }, 'Example channel. This page is not run by or connected to it.'),
     h('dl', { class: 'kpis' }, kp('Subscribers', c.subscribers), kp('Total views', c.total_views), kp('Videos', c.video_count), kp('Usual views per video', d.baseline?.median_views), num(d.baseline?.shorts_median_views) != null && kp('Usual views per Short', d.baseline.shorts_median_views)),
-    vids.length ? h('div', {}, h('p', { class: 'note key' }, `Orange line: your usual${d.baseline?.method ? ` (${d.baseline.method})` : ''}`),
+    vids.length ? h('div', {}, h('p', { class: 'note key' }, `Orange line: this channel’s usual${d.baseline?.method ? ` (${d.baseline.method})` : ''}`),
       vids.map(v => { const r = num(v.vs_usual); return h('div', { class: 'vid' },
         h('div', {}, a(v.url, v.title || 'Untitled video'), h('div', { class: 'note' }, `${v.format === 'short' ? 'Short, ' : ''}${day(v.published_at)}, ${big(v.views)} views, ${big(v.likes)} likes, ${big(v.comments)} comments`)),
         h('div', { class: 'vs', 'aria-hidden': 'true' }, r != null && h('i', { style: { width: `${r / max * 100}%` } }), h('u', { style: { left: `${100 / max}%` } })),
-        h('div', { class: 'vl' }, r == null ? 'Not enough older videos to compare' : `${r.toFixed(1)}x your usual${v.still_growing ? ' so far' : ''}`)); }))
+        h('div', { class: 'vl' }, r == null ? 'Not enough older videos to compare' : `${r.toFixed(1)}x usual${v.still_growing ? ' so far' : ''}`)); }))
       : empty('No recent videos', 'The latest uploads appear here after the next refresh.'));
 }
 

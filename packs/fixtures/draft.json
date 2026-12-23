@@ -5,17 +5,17 @@
       "story_id": "claude-code-64-subagents",
       "video": {
         "title": "Claude Code Can Now Run 64 Agents at Once. Should You?",
-        "thumbnail_text": "64 AGENTS?!",
-        "hook": "Claude Code used to stop at 20 helpers running at once. The default is now 64. That sounds great until you see what it can do to your usage. Here's when more agents help, and when they just burn money."
+        "thumbnail_text": "64 AT ONCE",
+        "hook": "Claude Code used to stop at 20 helpers running at once. The default is now 64. More helpers can finish some jobs sooner, but each one uses your plan. Here's when it's worth it, and when it isn't."
       },
       "short_script": {
-        "text": "Claude Code can now run 64 agents at the same time. The old default was 20. Think of subagents as helpers, each with one job. They're great for work that splits cleanly, like checking a folder of files. They're a waste when every step depends on the last one. And every helper uses up your plan. So start small. Ask for three agents, check the results, then add more."
+        "text": "Claude Code can now run 64 agents at the same time. The old default was 20. Think of subagents as helpers, each with one job. They're great for work that splits cleanly, like checking a folder of files. They don't help when every step depends on the last one. And every helper uses up your plan. So start small. Ask for three agents, check the results, then add more."
       },
       "carousel": {
         "slides": [
           {
             "heading": "Claude Code now runs 64 agents at once",
-            "body": "The default used to be 20. Here's how to use that without burning through your plan."
+            "body": "The default used to be 20. Here's how to use that without using up your plan too fast."
           },
           {
             "heading": "What a subagent is",
@@ -43,7 +43,7 @@
           }
         ]
       },
-      "x_post": "Claude Code's default limit on subagents running at once went from 20 to 64.\n\nBefore you go wild: every one of them uses your plan.\n\nTo set your own ceiling, use CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS. Start with 3 on a job that splits cleanly.",
+      "x_post": "Claude Code's default limit on subagents running at once went from 20 to 64.\n\nKeep in mind that each one uses your plan.\n\nTo set your own ceiling, use CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS. Start with 3 on a job that splits cleanly.",
       "sources": [
         "https://code.claude.com/docs/en/changelog"
       ],
@@ -64,12 +64,12 @@
     {
       "story_id": "deepseek-flash-1214-computer-use",
       "video": {
-        "title": "DeepSeek's Open Model Can Use Your Computer. Here's the Setup",
-        "thumbnail_text": "IT CLICKS FOR YOU",
+        "title": "DeepSeek's Open Model Can Use Your Computer. What to Know First",
+        "thumbnail_text": "IT SEES YOUR SCREEN",
         "hook": "DeepSeek just updated its open model so it can read your screen and work your computer. It also plugs into Claude Code. Here's what it can do, what it costs, and what to keep it away from."
       },
       "short_script": {
-        "text": "An open AI model can now use your computer for you. It's DeepSeek's new Flash update. It reads the screen, then clicks and types. It works inside tools you may already have, including Claude Code and Codex. The weights are free to download, or you can pay for the API. But this thing controls a real computer. So keep it away from your bank and your email, and start with one boring task."
+        "text": "An open AI model can now use your computer for you. It's DeepSeek's new Flash update. It reads the screen, then clicks and types. It works inside tools you may already have, including Claude Code and Codex. The weights are free to download, or you can pay for the API. But it controls a real computer. So keep it away from your bank and your email, and start with one small task."
       },
       "carousel": {
         "slides": [
@@ -99,7 +99,7 @@
           },
           {
             "heading": "Start here",
-            "body": "Pick one dull, low-stakes task, like renaming files. Watch it work the whole way through."
+            "body": "Pick one small, low-stakes task, like renaming files. Watch it work the whole way through."
           }
         ]
       },
@@ -151,7 +151,7 @@
       "story_id": "gemini-helium-launch",
       "video": {
         "title": "Gemini Helium: Same Price, Fewer Tokens. Is It Worth Switching?",
-        "thumbnail_text": "SAME PRICE. LESS WASTE.",
+        "thumbnail_text": "SAME PRICE, FEWER TOKENS",
         "hook": "Google replaced its mid-tier AI model after just five weeks. The price didn't move, but Google says the new one does the same work with far fewer tokens. Here's who should switch, and who can ignore it."
       },
       "short_script": {

@@ -3,8 +3,8 @@
  "generated_at": "2026-12-23T13:23:24Z",
  "channel": {
   "id": "sample",
-  "title": "Chase AI",
-  "handle": "@Chase-H-AI",
+  "title": "Sample channel",
+  "handle": "@sample",
   "subscribers": 12300,
   "total_views": 456000,
   "video_count": 78

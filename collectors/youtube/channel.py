@@ -57,7 +57,9 @@ def collect(channel, yt, now, config):
         usual[kind] = round(median(views)) if len(views) >= config["baseline_min_videos"] else None
 
     latest = []
-    for v in videos[:config["latest_videos"]]:
+    # The same number of each, or frequent Shorts would push the long videos out.
+    for v in [v for v in videos if sum(o["format"] == v["format"] and o["published_at"] > v["published_at"]
+                                       for o in videos) < config["latest_per_format"]]:
         base = usual[v["format"]]
         ratio = round(v["views"] / base, 2) if base and v["views"] is not None else None
         latest.append({**v, "vs_usual": ratio, "still_growing": not settled(v)})
@@ -66,6 +68,7 @@ def collect(channel, yt, now, config):
     return {
         "channel": {"id": channel["id"], "title": channel["snippet"]["title"],
                     "handle": channel["snippet"].get("customUrl") or config["channel_handle"],
+                    "is_example": bool(config.get("channel_is_example")),
                     "subscribers": None if stats.get("hiddenSubscriberCount") else to_int(stats.get("subscriberCount")),
                     "total_views": to_int(stats.get("viewCount")), "video_count": to_int(stats.get("videoCount"))},
         "baseline": {"method": f"Median views of up to {config['baseline_videos']} recent videos at least "

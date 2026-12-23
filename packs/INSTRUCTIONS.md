@@ -23,11 +23,9 @@ These are the steps for the Claude run that writes packs on each refresh. It run
 - `confidence` is `confirmed` when a primary source or a news outlet's own reporting backs the main claim. It is `reported` when only X posts do, and then the hook, script and X post must say who is claiming it ("@handle says").
 - A company's own benchmark is a claim: write "Google says" or "in DeepSeek's tests".
 
-## Who it is for
+## Voice
 
-Chase AI (@Chase-H-AI) teaches AI tools, mostly Claude Code, to people who are not career developers: creators, marketers and small-business owners. Answer their question: what can I do with this now, and is it worth my time?
-
-The voice is direct, practical and slightly irreverent. Short sentences. Name the frustration, then the fix. Explain any jargon in a few words. Say who should skip it when that is true.
+Read `packs/VOICE.md` and write every pack to it. These rules hold whatever the voice is.
 
 Never:
 - say or imply that the creator tested, built or used something. Write "here's how it works", not "I tried it".

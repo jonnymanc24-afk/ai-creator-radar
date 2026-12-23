@@ -7,13 +7,19 @@ from matching import is_about, query_from_title
 from youtube_api import ApiError
 
 
-def coverage_strength(count, views):
-    """0 = nothing on YouTube, 1 = saturated. Half from video count, half from views."""
-    return 0.5 * (1 - math.exp(-count / 8)) + 0.5 * views / (views + 100_000)
+def watched(views):
+    """How many videos people are really watching. YouTube fills up with automated
+    videos nobody sees, so one counts in full only from 500 views."""
+    return sum(min(1, (v or 0) / 500) for v in views)
 
 
-def gap(heat, count, views):
-    strength = coverage_strength(count, views)
+def coverage_strength(views):
+    """0 = nothing on YouTube, 1 = saturated. Half from watched videos, half from views."""
+    total = sum(v or 0 for v in views)
+    return 0.5 * (1 - math.exp(-watched(views) / 8)) + 0.5 * total / (total + 100_000)
+
+
+def gap(heat, strength):
     level = "open" if strength < 0.25 else "narrow" if strength < 0.6 else "covered"
     score = None if heat is None else round(max(0, min(100, heat)) * (1 - strength))
     return score, level
@@ -32,11 +38,11 @@ def unknown(story, previous, note, now):
     """No fresh answer. Reuse a recent one, marked stale, or say null. Never report 0."""
     old = previous.get(story["id"])
     checked = parse_time(old.get("checked_at")) if old else None
-    if checked and old.get("video_count") is not None and now - checked < timedelta(hours=36):
-        score, level = gap(story.get("heat"), old["video_count"], old["total_views"])
+    if checked and old.get("strength") is not None and now - checked < timedelta(hours=36):
+        score, level = gap(story.get("heat"), old["strength"])
         return {**old, "gap_score": score, "gap_level": level, "stale": True, "note": note}
     return {"story_id": story["id"], "video_count": None, "total_views": None, "newest_video_at": None,
-            "top_videos": [], "gap_score": None, "gap_level": None, "checked_at": None,
+            "top_videos": [], "official_videos": [], "strength": None, "gap_score": None, "gap_level": None, "checked_at": None,
             "stale": False, "note": note}
 
 
@@ -67,7 +73,7 @@ def measure(story, yt, now, config, my_channel_id=None):
                 matched[vid] = v
         # A full page that is mostly on topic means there is more we did not count.
         more = more or (len(ids) == 50 and sum(i in matched for i in ids) >= 25)
-        if len(matched) >= config["enough_videos"]:
+        if watched(to_int(v.get("statistics", {}).get("viewCount")) for v in matched.values()) >= config["enough_videos"]:
             break
 
     videos = [{"id": vid, "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
@@ -75,11 +81,15 @@ def measure(story, yt, now, config, my_channel_id=None):
                "views": to_int(v.get("statistics", {}).get("viewCount")),
                "published_at": v["snippet"]["publishedAt"]} for vid, v in matched.items()]
     videos.sort(key=lambda v: v["views"] or 0, reverse=True)
-    views = sum(v["views"] or 0 for v in videos)
-    score, level = gap(story.get("heat"), len(videos), views)
-    return {"story_id": story["id"], "video_count": len(videos), "total_views": views,
+    # A company announcing its own product is not creator coverage.
+    official = [v for v in videos if v["channel"] in config["official_channels"]]
+    videos = [v for v in videos if v not in official]
+    views = [v["views"] for v in videos]
+    strength = round(coverage_strength(views), 3)
+    score, level = gap(story.get("heat"), strength)
+    return {"story_id": story["id"], "video_count": len(videos), "total_views": sum(v or 0 for v in views),
             "newest_video_at": max((v["published_at"] for v in videos), default=None),
-            "top_videos": videos[:5], "gap_score": score, "gap_level": level,
+            "top_videos": videos[:5], "official_videos": official[:3], "strength": strength, "gap_score": score, "gap_level": level,
             "checked_at": iso(now), "stale": False, "note": note,
             "count_is_minimum": more, "queries_used": used, "searched_since": iso(since),
             # Searched with words guessed from the headline, so a zero is less certain.

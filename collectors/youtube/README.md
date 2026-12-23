@@ -17,14 +17,18 @@ Sent as the header `X-Goog-Api-Key` to `www.googleapis.com`, never in a URL.
 YouTube allows 100 searches a day by default. A run makes at most 40 (`max_searches_per_run`), retries included, so two runs use at most 80. The hottest stories are searched first. Everything else costs a few units of a separate 10,000 a day.
 
 ## How the gap score works
-- Search from 48 hours before the story was first seen on X (at most 14 days back). A second query runs only if the first finds fewer than 3 matching videos.
+- Search from 48 hours before the story was first seen on X (at most 14 days back). A second query runs only if the first finds fewer than 3 watched videos.
 - Count only videos whose title and opening description match the query's own words. YouTube pads results with unrelated videos.
-- `strength = half * (1 - e^(-videos/8)) + half * views/(views + 100,000)`
+- A video counts in full from 500 views and in proportion below that, because YouTube fills with automated videos nobody watches. `video_count` still shows them all.
+- Videos from the companies themselves (`official_channels` in config.json) are listed in `official_videos` and not counted: they are not creator coverage.
+- `strength = half * (1 - e^(-watched videos/8)) + half * views/(views + 100,000)`
 - `gap_score = heat * (1 - strength)`
 - `gap_level` depends on YouTube alone: open below 0.25, narrow below 0.6, covered above. A quiet story can be "open" with a low score, so rank by `gap_score`.
 
 ## Extra fields
-Coverage: `checked_at`, `stale` (reused from a run under 36 hours old), `note` (what went wrong), `count_is_minimum` (show "30+"), `low_confidence` (the story had no `youtube_queries`), `on_my_channel`, `queries_used`, `searched_since`.
+Channel: `channel_handle` in config.json sets the tracked channel. While it is someone else's, keep `channel_is_example` true, so the page says so.
+
+Coverage: `checked_at`, `stale` (reused from a run under 36 hours old), `note` (what went wrong), `count_is_minimum` (show "30+"), `low_confidence` (the story had no `youtube_queries`), `on_my_channel`, `official_videos`, `strength`, `queries_used`, `searched_since`.
 **If `video_count` is null the story could not be checked. Show "not checked", never a gap.**
 
-Channel: each video has `format` ("video" or "short", by length, since the API has no Shorts flag) and `still_growing` (under 7 days old, so a `vs_usual` below 1.0 is not yet a verdict). Shorts are compared with `baseline.shorts_median_views`, long videos with `baseline.median_views`. With fewer than 5 settled videos of a format, the comparison is null.
+Channel: `latest_videos` holds the newest 6 long videos and the newest 6 Shorts, newest first. Each has `format` ("video" or "short", by length, since the API has no Shorts flag) and `still_growing` (under 7 days old, so a `vs_usual` below 1.0 is not yet a verdict). Shorts are compared with `baseline.shorts_median_views`, long videos with `baseline.median_views`. With fewer than 5 settled videos of a format, the comparison is null.

@@ -8,7 +8,7 @@ from urllib.parse import parse_qs, urlparse
 
 from collect import HERE, REFRESH, Failed
 from common import iso, read_json
-from coverage import gap
+from coverage import coverage_strength, gap
 from channel import seconds
 from matching import is_about
 from youtube_api import YouTube
@@ -89,8 +89,14 @@ class RunTest(unittest.TestCase):
         self.assertEqual((got["sora"]["video_count"], got["sora"]["gap_level"]), (20, "covered"))
         self.assertEqual(list(got), ["voice", "sora"])
 
+    def test_company_announcement_is_not_creator_coverage(self):
+        fake = FakeYouTube({"kimi k3": [video("o", "Kimi K3", 900000, 2, channel="OpenAI")]})
+        _, got = self.go(fake, [story("k", 50, "kimi k3")])
+        self.assertEqual((got["k"]["video_count"], got["k"]["gap_score"]), (0, 50))
+        self.assertEqual(len(got["k"]["official_videos"]), 1)
+
     def test_second_query_only_when_first_finds_little(self):
-        many = [video(f"m{i}", "Kimi K3 tested", 10, 2) for i in range(3)]
+        many = [video(f"m{i}", "Kimi K3 tested", 900, 2) for i in range(3)]
         self.go(FakeYouTube({"kimi k3": many}), [story("k", 50, "kimi k3", "moonshot kimi")])
         self.assertEqual(self.yt.searches, 1)
         _, got = self.go(FakeYouTube({"kimi k3": many[:1], "moonshot kimi": many[:2]}),
@@ -161,16 +167,19 @@ class UnitTest(unittest.TestCase):
                ("claude code skills", "My favourite Claude Code skill"), ("sora | veo 4", "Veo 4 tested"),
                ("claude code voice mode", "Claude Code's Voice Mode is wild")]
         no = [("claude opus 5.6", "Claude Opus 5.5 review"), ("claude code voice mode", "Plan mode in Claude Code"),
-              ("gemini 4", "Best AI news this week")]
+              ("gemini 4", "Best AI news this week"),
+              ("claude code to antigravity", "Claude Opus is insane"), ("gpt-6.3 sol", "Opus 5.6 vs GPT-6.3 Astra"),
+              ("gpt-6.3 luna", "Los misterios de la luna")]
         for q, t in yes:
             self.assertTrue(is_about(q, t, ""), (q, t))
         for q, t in no:
             self.assertFalse(is_about(q, t, ""), (q, t))
 
     def test_gap_and_duration(self):
-        self.assertEqual(gap(70, 0, 0), (70, "open"))
-        self.assertEqual(gap(None, 0, 0), (None, "open"))
-        self.assertGreater(gap(80, 2, 3000)[0], gap(80, 10, 200000)[0])
+        self.assertEqual(gap(70, coverage_strength([])), (70, "open"))
+        self.assertEqual(gap(None, 0), (None, "open"))
+        self.assertEqual(gap(80, coverage_strength([15] * 40))[1], "open")       # many, but nobody watches
+        self.assertEqual(gap(80, coverage_strength([20000] * 10))[1], "covered")
         self.assertEqual((seconds("PT1H2M3S"), seconds("P0D"), seconds("PT45S")), (3723, 0, 45))
 
 
