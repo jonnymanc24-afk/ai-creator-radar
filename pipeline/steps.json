@@ -1,0 +1,9 @@
+{
+  "staleAfterHours": 8,
+  "keepRuns": 60,
+  "steps": [
+    { "name": "claude_code", "run": ["node", "pipeline/claude_code.mjs"], "writes": ["claude_code.json"] },
+    { "name": "channel", "run": ["python3", "collectors/youtube/collect.py", "channel"], "writes": ["channel.json"] },
+    { "name": "coverage", "run": ["python3", "collectors/youtube/collect.py", "coverage"], "writes": ["coverage.json"] }
+  ]
+}

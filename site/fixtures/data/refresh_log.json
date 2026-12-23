@@ -1,0 +1,165 @@
+{
+ "sample": true,
+ "runs": [
+  {
+   "started_at": "2026-12-23T13:17:24Z",
+   "finished_at": "2026-12-23T13:23:24Z",
+   "status": "ok",
+   "steps": [
+    {
+     "name": "x",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "claude_code",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "channel",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "coverage",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "packs",
+     "status": "ok",
+     "note": null
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-23T01:17:24Z",
+   "finished_at": "2026-12-23T01:23:24Z",
+   "status": "ok",
+   "steps": [
+    {
+     "name": "x",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "claude_code",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "channel",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "coverage",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "packs",
+     "status": "ok",
+     "note": null
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-22T13:17:24Z",
+   "finished_at": "2026-12-22T13:23:24Z",
+   "status": "partial",
+   "steps": [
+    {
+     "name": "x",
+     "status": "stale",
+     "note": "Sample note: the computer was asleep, so the last scan was kept"
+    },
+    {
+     "name": "claude_code",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "channel",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "coverage",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "packs",
+     "status": "ok",
+     "note": null
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-22T01:17:24Z",
+   "finished_at": "2026-12-22T01:23:24Z",
+   "status": "ok",
+   "steps": [
+    {
+     "name": "x",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "claude_code",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "channel",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "coverage",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "packs",
+     "status": "ok",
+     "note": null
+    }
+   ]
+  },
+  {
+   "started_at": "2026-12-21T13:17:24Z",
+   "finished_at": "2026-12-21T13:23:24Z",
+   "status": "failed",
+   "steps": [
+    {
+     "name": "x",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "claude_code",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "channel",
+     "status": "ok",
+     "note": null
+    },
+    {
+     "name": "coverage",
+     "status": "failed",
+     "note": null
+    },
+    {
+     "name": "packs",
+     "status": "failed",
+     "note": null
+    }
+   ]
+  }
+ ]
+}

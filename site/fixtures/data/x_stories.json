@@ -1,0 +1,302 @@
+{
+ "sample": true,
+ "generated_at": "2026-12-23T13:23:24Z",
+ "stories": [
+  {
+   "id": "sample-coding-agent-runs-overnight",
+   "title": "A coding agent ran overnight and shipped 40 fixes",
+   "summary": "A small team shared the full log of an unattended agent working through its bug list. People are arguing over how many fixes needed a human.",
+   "first_seen_at": "2026-12-23T07:23:24Z",
+   "heat": 96,
+   "x": {
+    "posts": 1577,
+    "likes": 70690,
+    "reposts": 10513,
+    "replies": 5694,
+    "views": 4100000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-23T08:23:24Z",
+     "likes": 22778,
+     "reposts": 2929,
+     "views": 683333
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-23T08:23:24Z",
+     "likes": 7593,
+     "reposts": 976,
+     "views": 227778
+    }
+   ]
+  },
+  {
+   "id": "sample-open-model-on-a-phone",
+   "title": "An open model that fits on a phone now writes working apps",
+   "summary": "Demos show it building small apps with no connection. Most replies ask which phones can run it.",
+   "first_seen_at": "2026-12-23T03:23:24Z",
+   "heat": 88,
+   "x": {
+    "posts": 1115,
+    "likes": 50000,
+    "reposts": 7436,
+    "replies": 4028,
+    "views": 2900000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-23T04:23:24Z",
+     "likes": 16111,
+     "reposts": 2071,
+     "views": 483333
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-23T04:23:24Z",
+     "likes": 5370,
+     "reposts": 690,
+     "views": 161111
+    }
+   ]
+  },
+  {
+   "id": "sample-prompt-files-leak",
+   "title": "A studio published every prompt file it uses",
+   "summary": "The files show how one studio splits work between planning and building. Copies are spreading quickly.",
+   "first_seen_at": "2026-12-22T23:23:24Z",
+   "heat": 79,
+   "x": {
+    "posts": 654,
+    "likes": 29310,
+    "reposts": 4359,
+    "replies": 2361,
+    "views": 1700000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-23T00:23:24Z",
+     "likes": 9444,
+     "reposts": 1214,
+     "views": 283333
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-23T00:23:24Z",
+     "likes": 3148,
+     "reposts": 405,
+     "views": 94444
+    }
+   ]
+  },
+  {
+   "id": "sample-voice-cloning-consent",
+   "title": "Voice tools add a consent check before cloning",
+   "summary": "A new check asks the speaker to read a sentence aloud. Creators are testing how strict it is.",
+   "first_seen_at": "2026-12-22T19:23:24Z",
+   "heat": 64,
+   "x": {
+    "posts": 462,
+    "likes": 20690,
+    "reposts": 3077,
+    "replies": 1667,
+    "views": 1200000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-22T20:23:24Z",
+     "likes": 6667,
+     "reposts": 857,
+     "views": 200000
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-22T20:23:24Z",
+     "likes": 2222,
+     "reposts": 286,
+     "views": 66667
+    }
+   ]
+  },
+  {
+   "id": "sample-price-cut",
+   "title": "A model provider halves its prices",
+   "summary": "The cut applies to its mid-size model from today.",
+   "first_seen_at": "2026-12-22T12:23:24Z",
+   "heat": 71,
+   "x": {
+    "posts": 846,
+    "likes": 37931,
+    "reposts": 5641,
+    "replies": 3056,
+    "views": 2200000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-22T13:23:24Z",
+     "likes": 12222,
+     "reposts": 1571,
+     "views": 366667
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-22T13:23:24Z",
+     "likes": 4074,
+     "reposts": 524,
+     "views": 122222
+    }
+   ]
+  },
+  {
+   "id": "sample-video-model",
+   "title": "A new video model holds a character across shots",
+   "summary": "Side-by-side clips are everywhere, and so are the reviews.",
+   "first_seen_at": "2026-12-21T22:23:24Z",
+   "heat": 83,
+   "x": {
+    "posts": 1269,
+    "likes": 56897,
+    "reposts": 8462,
+    "replies": 4583,
+    "views": 3300000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-21T23:23:24Z",
+     "likes": 18333,
+     "reposts": 2357,
+     "views": 550000
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-21T23:23:24Z",
+     "likes": 6111,
+     "reposts": 786,
+     "views": 183333
+    }
+   ]
+  },
+  {
+   "id": "sample-small-plugin",
+   "title": "A small plugin adds keyboard shortcuts to a chat app",
+   "summary": "Few people have noticed it yet.",
+   "first_seen_at": "2026-12-23T05:23:24Z",
+   "heat": 22,
+   "x": {
+    "posts": 15,
+    "likes": 655,
+    "reposts": 97,
+    "replies": 53,
+    "views": 38000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-23T06:23:24Z",
+     "likes": 211,
+     "reposts": 27,
+     "views": 6333
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-23T06:23:24Z",
+     "likes": 70,
+     "reposts": 9,
+     "views": 2111
+    }
+   ]
+  },
+  {
+   "id": "sample-unchecked",
+   "title": "A story YouTube could not be checked for",
+   "summary": "Shows how a failed check looks.",
+   "first_seen_at": "2026-12-23T09:23:24Z",
+   "heat": 58,
+   "x": {
+    "posts": 346,
+    "likes": 15517,
+    "reposts": 2308,
+    "replies": 1250,
+    "views": 900000
+   },
+   "youtube_queries": [
+    "sample query"
+   ],
+   "top_posts": [
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_builder",
+     "text": "Sample post: here is the full log, unedited.",
+     "posted_at": "2026-12-23T10:23:24Z",
+     "likes": 5000,
+     "reposts": 643,
+     "views": 150000
+    },
+    {
+     "url": "https://x.com/",
+     "author_handle": "sample_reader",
+     "text": "Sample post: tried it myself and got a different result.",
+     "posted_at": "2026-12-23T10:23:24Z",
+     "likes": 1667,
+     "reposts": 214,
+     "views": 50000
+    }
+   ]
+  }
+ ]
+}

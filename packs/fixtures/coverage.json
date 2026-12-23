@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "note": "SAMPLE for development. The news is real, from the sources in draft.json. Heat, gap and video figures are made up.",
+  "generated_at": "2026-12-23T14:05:00Z",
+  "stories": [
+    {
+      "story_id": "claude-code-64-subagents",
+      "video_count": null,
+      "total_views": null,
+      "newest_video_at": null,
+      "top_videos": [],
+      "gap_score": 88,
+      "gap_level": "open"
+    },
+    {
+      "story_id": "gemini-helium-launch",
+      "video_count": null,
+      "total_views": null,
+      "newest_video_at": null,
+      "top_videos": [],
+      "gap_score": 61,
+      "gap_level": "narrow"
+    },
+    {
+      "story_id": "deepseek-flash-1214-computer-use",
+      "video_count": null,
+      "total_views": null,
+      "newest_video_at": null,
+      "top_videos": [],
+      "gap_score": 74,
+      "gap_level": "open"
+    },
+    {
+      "story_id": "sample-covered-story",
+      "video_count": null,
+      "total_views": null,
+      "newest_video_at": null,
+      "top_videos": [],
+      "gap_score": 12,
+      "gap_level": "covered"
+    }
+  ]
+}

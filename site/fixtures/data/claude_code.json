@@ -1,0 +1,40 @@
+{
+ "sample": true,
+ "generated_at": "2026-12-23T13:23:24Z",
+ "releases": [
+  {
+   "version": "Sample release 4",
+   "published_at": "2026-12-22T18:23:24Z",
+   "url": "https://github.com/anthropics/claude-code/releases",
+   "highlights": [
+    "Sample highlight: what changed, in one line",
+    "Sample highlight: a fix people asked for"
+   ]
+  },
+  {
+   "version": "Sample release 3",
+   "published_at": "2026-12-19T20:23:24Z",
+   "url": "https://github.com/anthropics/claude-code/releases",
+   "highlights": [
+    "Sample highlight: what changed, in one line"
+   ]
+  },
+  {
+   "version": "Sample release 2",
+   "published_at": "2026-12-16T22:23:24Z",
+   "url": "https://github.com/anthropics/claude-code/releases",
+   "highlights": [
+    "Sample highlight: what changed, in one line",
+    "Sample highlight: a fix people asked for"
+   ]
+  },
+  {
+   "version": "Sample release 1",
+   "published_at": "2026-12-14T00:23:24Z",
+   "url": "https://github.com/anthropics/claude-code/releases",
+   "highlights": [
+    "Sample highlight: what changed, in one line"
+   ]
+  }
+ ]
+}

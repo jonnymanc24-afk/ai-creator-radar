@@ -1,0 +1,392 @@
+{
+  "generated_at": "2026-12-23T14:26:58.851Z",
+  "stories": [
+    {
+      "id": "ai-executives-hiring-psychics",
+      "title": "AI executives are reportedly hiring psychics and astrologers",
+      "summary": "Widely shared posts say executives at OpenAI and Meta are reportedly hiring witches, astrologers and psychics for business guidance, such as choosing launch dates. The posts collected don't name the original report.",
+      "first_seen_at": "2026-12-22T20:22:04.447Z",
+      "x": {
+        "posts": 2,
+        "likes": 21884,
+        "reposts": 8315,
+        "replies": 1948,
+        "views": null
+      },
+      "heat": 86,
+      "top_posts": [
+        {
+          "url": "https://x.com/Polymarket/status/2135483129083359506",
+          "author_handle": "Polymarket",
+          "text": "JUST IN: Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race.",
+          "posted_at": "2026-12-22T21:10:27.988Z",
+          "likes": 18308,
+          "reposts": 7368,
+          "views": null
+        },
+        {
+          "url": "https://x.com/DailyLoud/status/2135470950749491492",
+          "author_handle": "DailyLoud",
+          "text": "Silicon Valley’s AI elite are reportedly hiring witches, psychics, and astrologers to help choose product launch dates, evaluate potential hires, and even improve the energy inside their offices. Some are turning to the supernatural for a competitive edge as AI continues to",
+          "posted_at": "2026-12-22T20:22:04.447Z",
+          "likes": 3576,
+          "reposts": 947,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "ai executives psychics",
+        "openai meta witches astrologers"
+      ]
+    },
+    {
+      "id": "mistral-discovery",
+      "title": "Mistral launches Mistral Discovery for open science",
+      "summary": "Mistral introduced Mistral Discovery, a research team building AI to speed up science in the open. It says a handful of AI companies currently decide which scientists get frontier AI.",
+      "first_seen_at": "2026-12-22T16:27:06.256Z",
+      "x": {
+        "posts": 2,
+        "likes": 21282,
+        "reposts": 3508,
+        "replies": 491,
+        "views": null
+      },
+      "heat": 82,
+      "top_posts": [
+        {
+          "url": "https://x.com/MistralAI/status/2135411818650534072",
+          "author_handle": "MistralAI",
+          "text": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. We believe this is highly unscientific and dangerous. Introducing Mistral Discovery, our new research team with one goal: build the AI that accelerates science, in the open,",
+          "posted_at": "2026-12-22T16:27:06.256Z",
+          "likes": 17670,
+          "reposts": 3077,
+          "views": null
+        },
+        {
+          "url": "https://x.com/arthurmensch/status/2135444083057242302",
+          "author_handle": "arthurmensch",
+          "text": "AI should accelerate science in the open, and become a shared platform where scientists from across the world make independent discoveries. We’re expanding Mistral Discovery for this purpose",
+          "posted_at": "2026-12-22T18:35:18.690Z",
+          "likes": 3612,
+          "reposts": 431,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "mistral discovery",
+        "mistral ai science"
+      ]
+    },
+    {
+      "id": "claude-3d-builds-beta",
+      "title": "Claude 3D Builds is in beta",
+      "summary": "Claude can now turn a description into a 3D object you can test in a simulation, then print or build yourself. Anthropic's example is a winged unicorn toy with working gears.",
+      "first_seen_at": "2026-12-22T22:08:44.483Z",
+      "x": {
+        "posts": 1,
+        "likes": 16672,
+        "reposts": 1720,
+        "replies": 537,
+        "views": null
+      },
+      "heat": 81,
+      "top_posts": [
+        {
+          "url": "https://x.com/claudeai/status/2135497794446372898",
+          "author_handle": "claudeai",
+          "text": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making: A winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap.",
+          "posted_at": "2026-12-22T22:08:44.483Z",
+          "likes": 16672,
+          "reposts": 1720,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "claude 3d builds",
+        "claude 3d printing"
+      ]
+    },
+    {
+      "id": "xqc-claude-game-copy",
+      "title": "Indie developer says xQc copied his game using Claude",
+      "summary": "An indie developer says streamer xQc copied his unreleased game, Basement to the Sky, after playing the Steam demo. The post says xQc turned to Claude less than 15 minutes after joking about stealing it.",
+      "first_seen_at": "2026-12-22T12:07:06.610Z",
+      "x": {
+        "posts": 1,
+        "likes": 16602,
+        "reposts": 1103,
+        "replies": 414,
+        "views": null
+      },
+      "heat": 77,
+      "top_posts": [
+        {
+          "url": "https://x.com/Pirat_Nation/status/2135346388993020101",
+          "author_handle": "Pirat_Nation",
+          "text": "An indie developer says xQc copied his unreleased game after playing its demo on Steam. During a livestream, the Twitch streamer opened the Steam page for Basement to the Sky and joked, \"What if I stole this guy's game?´´ Less than 15 minutes later, he used Claude AI to create",
+          "posted_at": "2026-12-22T12:07:06.610Z",
+          "likes": 16602,
+          "reposts": 1103,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "xqc basement to the sky",
+        "xqc claude game"
+      ]
+    },
+    {
+      "id": "chatgpt-financial-services-upgrade",
+      "title": "ChatGPT for Financial Services gets GPT-6.3 Astra and new research tools",
+      "summary": "OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, more precise financial search and richer built-in data.",
+      "first_seen_at": "2026-12-22T20:02:55.055Z",
+      "x": {
+        "posts": 1,
+        "likes": 9327,
+        "reposts": 1315,
+        "replies": 417,
+        "views": null
+      },
+      "heat": 76,
+      "top_posts": [
+        {
+          "url": "https://x.com/OpenAI/status/2135466129850249397",
+          "author_handle": "OpenAI",
+          "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis. With Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate",
+          "posted_at": "2026-12-22T20:02:55.055Z",
+          "likes": 9327,
+          "reposts": 1315,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "chatgpt for financial services",
+        "gpt-6.3 astra finance"
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-game-development",
+      "title": "OpenAI shows GPT-Ada building games",
+      "summary": "OpenAI says it built two games in two weeks with GPT-Ada, the first model in its OpenAI Voyager program, and calls the model world-class at game development.",
+      "first_seen_at": "2026-12-22T22:01:14.339Z",
+      "x": {
+        "posts": 1,
+        "likes": 7999,
+        "reposts": 754,
+        "replies": 726,
+        "views": null
+      },
+      "heat": 75,
+      "top_posts": [
+        {
+          "url": "https://x.com/OpenAI/status/2135495906405532006",
+          "author_handle": "OpenAI",
+          "text": "GPT-Ada is world-class at game development. In just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program. Faster prototyping allows developers to have more time to explore their creative ideas in parallel. https:// openai.com/index/next-gen er",
+          "posted_at": "2026-12-22T22:01:14.339Z",
+          "likes": 7999,
+          "reposts": 754,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "gpt-ada game development",
+        "openai voyager program",
+        "gpt-ada"
+      ]
+    },
+    {
+      "id": "claude-artifacts-camera-microphone",
+      "title": "Claude artifacts can now use your camera and microphone",
+      "summary": "Claude artifacts can now ask for camera and microphone access, so they can respond to movement, voice and music. It is on web and desktop for all plans, and Enterprise has to opt in.",
+      "first_seen_at": "2026-12-22T21:08:14.581Z",
+      "x": {
+        "posts": 1,
+        "likes": 7803,
+        "reposts": 513,
+        "replies": 176,
+        "views": null
+      },
+      "heat": 73,
+      "top_posts": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+          "author_handle": "ClaudeDevs",
+          "text": "You can now use your camera and microphone in artifacts! Build apps that follow your movement, respond to your voice, react to music, and more. Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise).",
+          "posted_at": "2026-12-22T21:08:14.581Z",
+          "likes": 7803,
+          "reposts": 513,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "claude artifacts camera microphone",
+        "claude artifacts voice app"
+      ]
+    },
+    {
+      "id": "slop-sans-font",
+      "title": "Slop Sans is a font that underlines AI slop",
+      "summary": "Slop Sans is a 697 KB font that its makers say spots AI-written text and underlines it as you type. They say they distilled a 9B-parameter model into the font file itself.",
+      "first_seen_at": "2026-12-23T01:52:23.946Z",
+      "x": {
+        "posts": 1,
+        "likes": 6308,
+        "reposts": 547,
+        "replies": 164,
+        "views": null
+      },
+      "heat": 73,
+      "top_posts": [
+        {
+          "url": "https://x.com/michael_chomsky/status/2135554079753711864",
+          "author_handle": "michael_chomsky",
+          "text": "Introducing Slop Sans. A 697 KB font that detects AI slop and underlines it as you type. Inspired by @shuding , we distilled a 9B parameter model into OpenType positioning tables. The model encodes its predictions in the width of your text. The underlines work without a single",
+          "posted_at": "2026-12-23T01:52:23.946Z",
+          "likes": 6308,
+          "reposts": 547,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "slop sans font",
+        "font that detects ai writing"
+      ]
+    },
+    {
+      "id": "qwen-reasoning-core-experiment",
+      "title": "Researchers cut about 97% of a Qwen model's expert neurons",
+      "summary": "The authors say they removed about 97% of the mixture-of-experts neurons from a 35B Qwen model without retraining, keeping the ones that help it think. They suggest big models may be mostly memorised knowledge around a small reasoning core.",
+      "first_seen_at": "2026-12-22T02:27:58.802Z",
+      "x": {
+        "posts": 1,
+        "likes": 13904,
+        "reposts": 1216,
+        "replies": 448,
+        "views": null
+      },
+      "heat": 72,
+      "top_posts": [
+        {
+          "url": "https://x.com/shonuudle/status/2135200646123209096",
+          "author_handle": "shonuudle",
+          "text": "What if big AI models are mostly a giant memorized encyclopedia wrapped around a tiny \"reasoning core\"? We carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think. Some weird stuff happened (1/6)",
+          "posted_at": "2026-12-22T02:27:58.802Z",
+          "likes": 13904,
+          "reposts": 1216,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "qwen reasoning core",
+        "qwen 35b neurons removed"
+      ]
+    },
+    {
+      "id": "claude-code-to-antigravity",
+      "title": "Developers share moves from Claude Code to Google Antigravity",
+      "summary": "Posts are sharing Google's guide for moving from Claude Code to Antigravity. One user says they cancelled Claude Max for Google AI Ultra and had Claude Code write the handover instructions.",
+      "first_seen_at": "2026-12-22T17:49:52.723Z",
+      "x": {
+        "posts": 2,
+        "likes": 4019,
+        "reposts": 279,
+        "replies": 248,
+        "views": null
+      },
+      "heat": 67,
+      "top_posts": [
+        {
+          "url": "https://x.com/Saboo_Shubham_/status/2135432649523302544",
+          "author_handle": "Saboo_Shubham_",
+          "text": "Migrate from Claude Code to Antigravity. ps: Happy Holidays",
+          "posted_at": "2026-12-22T17:49:52.723Z",
+          "likes": 2446,
+          "reposts": 214,
+          "views": null
+        },
+        {
+          "url": "https://x.com/aaswaminathan01/status/2135474246608703556",
+          "author_handle": "aaswaminathan01",
+          "text": "Canceled my personal Claude Max subscription; replaced with Google AI Ultra 20TB. The most entertaining part was getting Claude Code to leave detailed instructions for Antigravity on how to manage my workflows",
+          "posted_at": "2026-12-22T20:35:10.241Z",
+          "likes": 1573,
+          "reposts": 65,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "claude code to antigravity",
+        "antigravity vs claude code",
+        "migrate claude code antigravity"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash-12gb-gpu",
+      "title": "DeepSeek V4.1 Flash runs on a 12 GB graphics card",
+      "summary": "Two developers say a compressed version of DeepSeek-V4.1-Flash-1214, a 763B-parameter model, now runs on a 12 GB GPU. Their benchmarks mostly used PCs with 32 GB or 64 GB of system memory.",
+      "first_seen_at": "2026-12-22T22:42:41.336Z",
+      "x": {
+        "posts": 2,
+        "likes": 2672,
+        "reposts": 353,
+        "replies": 180,
+        "views": null
+      },
+      "heat": 66,
+      "top_posts": [
+        {
+          "url": "https://x.com/coldniko/status/2135542838968365538",
+          "author_handle": "coldniko",
+          "text": "Deepseek V4.1 Flash 1214 is back to Strata With @mhelcig GSQ-RCO quants, you can run Deepseek fast with just 12 GB of GPU VRAM. Truly amazing quality for its size! Benchmarks below were tested mostly on systems with 64GB or 32GB of system memory and a BF16 PLE table. More",
+          "posted_at": "2026-12-23T01:07:43.934Z",
+          "likes": 1395,
+          "reposts": 232,
+          "views": null
+        },
+        {
+          "url": "https://x.com/mhelcig/status/2135506337626792162",
+          "author_handle": "mhelcig",
+          "text": "Two days until Christmas, and another GSQ-RCO model. Run DeepSeek-V4.1-Flash-1214, a 763B parameter model on a 12 GB GPU. Benchmarks and info below.",
+          "posted_at": "2026-12-22T22:42:41.336Z",
+          "likes": 1277,
+          "reposts": 121,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "deepseek v4.1 flash 12gb",
+        "run deepseek v4.1 flash locally"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-sol-luna-rumour",
+      "title": "Rumour: GPT-6.3 Sol, GPT-6.3 Luna and GPT Image 3 are on the way",
+      "summary": "One X account claims OpenAI is lining up GPT-6.3 Sol, GPT-6.3 Luna and GPT Image 3, some of them around Christmas. No OpenAI post confirming it was collected.",
+      "first_seen_at": "2026-12-23T11:37:57.936Z",
+      "x": {
+        "posts": 1,
+        "likes": 1580,
+        "reposts": 100,
+        "replies": 139,
+        "views": null
+      },
+      "heat": 65,
+      "top_posts": [
+        {
+          "url": "https://x.com/TokenGremlin/status/2135701442388168760",
+          "author_handle": "TokenGremlin",
+          "text": "ChatGPT users, good news (get ready!). OpenAI is lining up a massive wave of updates and some of these will be our Christmas surprises: - GPT-6.3 Sol, GPT-6.3 Luna, and GPT Image 3 are on the way. With GPT-5.6 Sol retiring today, Sol is already past testing and Luna is moving",
+          "posted_at": "2026-12-23T11:37:57.936Z",
+          "likes": 1580,
+          "reposts": 100,
+          "views": null
+        }
+      ],
+      "youtube_queries": [
+        "gpt-6.3 sol",
+        "gpt-6.3 luna",
+        "gpt image 3"
+      ]
+    }
+  ]
+}

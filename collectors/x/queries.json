@@ -1,0 +1,11 @@
+{
+  "window_hours": 36,
+  "searches": [
+    { "name": "claude-code", "q": "(\"Claude Code\" OR from:claudeai OR from:ClaudeDevs OR from:AnthropicAI) min_faves:300 lang:en -filter:replies" },
+    { "name": "openai", "q": "(OpenAI OR ChatGPT OR Codex OR from:OpenAIDevs) min_faves:1000 lang:en -filter:replies" },
+    { "name": "google-xai-meta", "q": "(Gemini OR \"Google AI\" OR DeepMind OR Grok OR \"Meta AI\") AI min_faves:1000 lang:en -filter:replies" },
+    { "name": "coding-agents", "q": "(\"AI agent\" OR \"AI agents\" OR \"coding agent\" OR MCP OR Cursor) min_faves:300 lang:en -filter:replies" },
+    { "name": "launches", "q": "(AI OR LLM) (launch OR launches OR introducing OR released OR \"now available\" OR leaked) min_faves:1000 lang:en -filter:replies" },
+    { "name": "open-models", "q": "(\"open source\" OR \"open weights\" OR DeepSeek OR Qwen OR Kimi OR Mistral) (AI OR model) min_faves:300 lang:en -filter:replies" }
+  ]
+}
