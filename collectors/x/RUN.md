@@ -1,6 +1,6 @@
 # X collector: run steps
 
-Follow these steps from this folder. They need the Claude desktop app's browser pane, signed in to X.
+Follow these steps from this folder. They need a browser that Claude can use and that is signed in to X: Claude in Chrome, or the Claude desktop app's browser pane.
 
 ## Rules
 
@@ -13,9 +13,9 @@ Follow these steps from this folder. They need the Claude desktop app's browser 
 
 1. Delete any files left in `out/raw/`, then run `node build.mjs urls`. It prints one search per line: a name and an address.
 2. For each search, one at a time and only once:
-   - Open the address in the browser pane.
-   - Run the whole of `extract.js`, unchanged, with the browser pane's JavaScript tool.
-   - Save the returned JSON, unchanged, as `out/raw/<name>.json`. Each post has a checksum, so a miscopied post is rejected later.
+   - Open the address in the signed-in browser, in a tab of your own.
+   - Run the whole of `extract.js`, unchanged, with that browser's JavaScript tool.
+   - Save the result as `out/raw/<name>.json`, keeping `status` and `read_at`. Keep the posts that belong to a story under step 4 and drop the rest. Copy each kept row exactly. Its last value is a checksum, so a miscopied row is rejected later.
    - If the status is `signed_out`, save it, skip the other searches and go to step 5. If it is `x_error`, save it and move on without retrying.
 3. Run `node build.mjs check`. It lists the usable posts from the last 36 hours.
 4. Group the posts into stories and write `out/draft.json`:
@@ -30,4 +30,4 @@ Follow these steps from this folder. They need the Claude desktop app's browser 
    - Write the title and summary only from the posts, in plain English. Say who claims it, and call a rumour a rumour.
    - Give 2 or 3 `youtube_queries`: short phrases a person would type to find a video on it.
 5. Run `node build.mjs stories`. It works out the numbers and writes `out/x_stories.json` and `out/run.json`. If it reports a draft mistake, fix `draft.json` and run it again. Never edit the raw files to get past a check.
-6. Report the status line it printed.
+6. Close the tab you opened and report the status line it printed.

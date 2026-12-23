@@ -3,7 +3,7 @@
 ```
 Creator's PC (app open, awake)           Public repo, main branch            Cloud scheduled task
 6:40 AM / 4:40 PM Central                                                    7:12 AM / 5:12 PM Central
-read X in the signed-in browser pane --> inbox/x_stories.json  ----------->  start: take X, release news, YouTube
+read X in the signed-in browser      --> inbox/x_stories.json  ----------->  start: take X, release news, YouTube
 (send_x.mjs pushes that one file)                                            Claude writes data/packs.json
                                          data/ + docs/  <------------------  finish + publish
                                               |

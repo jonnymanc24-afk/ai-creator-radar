@@ -24,12 +24,17 @@ const fail = (reason) => {
 const { window_hours, searches } = json(join(here, 'queries.json'));
 const cmd = process.argv[2];
 
-export function checksum(p) {
+// Must match checksum() in extract.js.
+function checksum(row) {
   let h = 2166136261;
-  for (const c of JSON.stringify([p.url, p.posted_at, p.text, p.likes, p.reposts, p.replies, p.views])) {
-    h = Math.imul(h ^ c.codePointAt(0), 16777619) >>> 0;
-  }
+  for (const c of JSON.stringify(row)) h = Math.imul(h ^ c.codePointAt(0), 16777619) >>> 0;
   return h.toString(16);
+}
+
+function toPost([url, text, likes, reposts, replies, views]) {
+  const [, author_handle, id] = /^https:\/\/x\.com\/([^/]+)\/status\/(\d+)$/.exec(url);
+  const posted_at = new Date(Number((BigInt(id) >> 22n) + 1288834974657n)).toISOString();
+  return { url, author_handle, text, posted_at, likes, reposts, replies, views };
 }
 
 function loadPosts() {
@@ -43,15 +48,16 @@ function loadPosts() {
     if (!(age < 6)) { searchLog.push({ name, status: 'stale', posts: 0 }); continue; }
     readTimes.push(r.read_at);
     let bad = 0;
-    for (const p of r.posts) {
-      if (checksum(p) !== p.sum) { bad++; continue; }
+    for (const row of r.posts) {
+      if (row.length !== 7 || checksum(row.slice(0, 6)) !== row[6]) { bad++; continue; }
+      const p = toPost(row);
       if (Date.parse(r.read_at) - Date.parse(p.posted_at) > window_hours * 36e5) continue;
       const old = posts.get(p.url);
       if (!old || (p.likes ?? -1) > (old.likes ?? -1)) posts.set(p.url, p);
     }
     searchLog.push({ name, status: r.status, posts: r.posts.length, ...(bad && { rejected_bad_copy: bad }) });
   }
-  if (searchLog.some((s) => s.status === 'signed_out')) fail('X is signed out in the browser pane');
+  if (searchLog.some((s) => s.status === 'signed_out')) fail('X is signed out in the browser');
   if (!posts.size) fail('no usable posts: ' + JSON.stringify(searchLog));
   return { posts, searchLog, readAt: readTimes.sort().at(-1) };
 }

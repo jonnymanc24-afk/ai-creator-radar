@@ -1,14 +1,15 @@
 {
   "runs": [
     {
-      "started_at": "2026-12-23T14:27:22.051Z",
-      "finished_at": "2026-12-23T14:27:23.338Z",
+      "started_at": "2026-12-23T14:28:34.628Z",
+      "finished_at": "2026-12-23T14:28:36.130Z",
       "status": "partial",
       "steps": [
         {
           "name": "x",
-          "status": "missing",
-          "note": "No X data has arrived from the PC yet"
+          "status": "ok",
+          "note": "Read under an hour ago",
+          "data_from": "2026-12-23T14:26:58.851Z"
         },
         {
           "name": "claude_code",

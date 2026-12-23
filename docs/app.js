@@ -135,6 +135,10 @@ const videoCount = c => c.count_is_minimum ? `${big(c.video_count)}+ videos` : c
 function gapList(list) {
   if (!data.x_stories) return $('list').replaceChildren(h('li', {}, missingBox('x_stories', 'Stories from X')));
   if (!list.length) return $('list').replaceChildren(h('li', {}, empty('Nothing took off on X', 'The scan ran and found no stories worth listing.')));
+  // X hides view counts in signed-in searches. Without them X shows its heat, on its own 0-100 scale, since likes and views can't share one.
+  const views = list.some(x => num(x.x.views) != null);
+  $('gaps-note').textContent = views ? 'Bars compare views on X with views on YouTube for the same story.'
+    : 'X bars show heat: likes, reposts and replies, with newer posts counting more. YouTube bars show views.';
   const top = Math.max(1, ...list.flatMap(x => [num(x.x.views) ?? 0, num(x.cov?.total_views) ?? 0]));
   const track = (cls, v, text) => h('span', { class: 'track ' + cls }, num(v) != null && h('i', { style: { width: `${v / top * 52}%` } }), h('span', {}, text));
   $('list').replaceChildren(...list.map((x, i) => h('li', { class: 'row', 'data-l': x.level, 'data-id': x.id },
@@ -142,7 +146,8 @@ function gapList(list) {
       h('span', { class: 'rank' }, i + 1), h('h3', {}, x.title || 'Untitled story'),
       h('span', { class: 'score' }, x.score ?? '?', h('small', {}, LEVEL[x.level] || 'Not checked')),
       h('span', { class: 'duel' },
-        h('span', {}, 'X'), track('', x.x.views, num(x.x.views) == null ? 'Views unknown' : `${big(x.x.views)} views`),
+        h('span', {}, 'X'), views ? track('', x.x.views, num(x.x.views) == null ? 'Views unknown' : `${big(x.x.views)} views`)
+          : track('', num(x.heat) == null ? null : x.heat / 100 * top, num(x.x.likes) == null ? 'Likes unknown' : `${big(x.x.likes)} likes`),
         h('span', {}, 'YouTube'), track('yt', x.cov?.total_views, !x.cov ? 'Not checked yet' : x.cov.video_count === 0 ? 'No videos' : `${big(x.cov.total_views)}, ${videoCount(x.cov)}`)),
       (x.pack || x.cov?.on_my_channel) && h('span', { class: 'ready' }, [x.pack && 'Content pack ready', x.cov?.on_my_channel && 'Already on your channel'].filter(Boolean).join('. '))))));
 }
@@ -175,7 +180,7 @@ function detail(x) {
     x.summary && h('p', {}, x.summary),
     ts(x.first_seen_at) != null && h('p', { class: 'note' }, 'First seen on X ', ago(x.first_seen_at)),
     pack(x),
-    Object.values(x.x).some(v => num(v) != null) && h('dl', { class: 'facts' }, fact('Posts', x.x.posts), fact('Likes', x.x.likes), fact('Reposts', x.x.reposts), fact('Replies', x.x.replies), fact('Views', x.x.views)),
+    Object.values(x.x).some(v => num(v) != null) && h('dl', { class: 'facts' }, fact('Posts', x.x.posts), fact('Likes', x.x.likes), fact('Reposts', x.x.reposts), fact('Replies', x.x.replies), num(x.x.views) != null && fact('Views', x.x.views)),
     h('div', { class: 'ev' },
       h('div', {}, h('h4', {}, 'Top posts on X'), posts.length ? h('ul', { class: 'links' }, posts.map(p => h('li', {}, p.text || 'Post text unavailable', h('small', {}, a(p.url, '@' + String(p.author_handle || 'unknown').replace(/^@/, '')), `, ${big(p.likes)} likes, `, ago(p.posted_at))))) : h('p', { class: 'note' }, 'No posts were saved for this story.')),
       h('div', {}, h('h4', {}, 'On YouTube so far'),
