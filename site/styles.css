@@ -31,7 +31,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 /* header */
 .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
-h1{font-size:21px;font-weight:700}
+h1{font-size:26px;font-weight:700}
+.greeting{margin-top:-6px;padding-bottom:18px}
 .health{font-size:13px;text-align:right}
 .health::before,.feeds li::before,.state::before{content:"";display:inline-block;width:9px;height:9px;margin-right:7px;border:2px solid var(--ink);background:var(--ink)}
 [data-s=late]::before{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)!important}

@@ -286,6 +286,12 @@ function render(changed) {
   for (const [id, ks] of Object.entries(TAGS)) { $(id).querySelector('.tag')?.remove(); if (ks.some(k => data[k]?.sample)) $(id).append(h('span', { class: 'tag' }, 'Sample')); }
   freshness();
 }
+function greet() {                        // by the clock on the device that is reading
+  const hr = new Date().getHours();
+  $('greeting').textContent = hr >= 4 && hr < 12 ? 'Sir, here is your morning recap. Wake up and grind, successful day ahead of you.'
+    : hr >= 12 && hr < 17 ? 'Sir, here is your afternoon recap. Keep up the grind, successful day ahead of you.'
+    : 'Sir, here is your evening recap. Rest up, then grind, successful day ahead of you tomorrow.';
+}
 async function load() {
   const changed = new Set();
   await Promise.all(FEEDS.map(async ([k, , list]) => {
@@ -299,7 +305,7 @@ async function load() {
   if (changed.size) render(changed);
 }
 wide.addEventListener('change', showPicked);
-addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
-setInterval(freshness, 6e4); setInterval(load, 6e5);
-load();
+addEventListener('visibilitychange', () => { if (!document.hidden) { greet(); load(); } });
+setInterval(() => { greet(); freshness(); }, 6e4); setInterval(load, 6e5);
+greet(); load();
 }
