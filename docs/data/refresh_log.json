@@ -1,6 +1,39 @@
 {
   "runs": [
     {
+      "started_at": "2026-12-23T23:12:35.839Z",
+      "finished_at": "2026-12-23T23:13:02.266Z",
+      "status": "partial",
+      "steps": [
+        {
+          "name": "x",
+          "status": "stale",
+          "note": "PC has not sent X data for 9 hours; showing the last read",
+          "data_from": "2026-12-23T14:26:58.851Z"
+        },
+        {
+          "name": "claude_code",
+          "status": "ok",
+          "note": "10 releases, newest 2.1.357"
+        },
+        {
+          "name": "channel",
+          "status": "ok",
+          "note": "12 latest videos compared"
+        },
+        {
+          "name": "coverage",
+          "status": "ok",
+          "note": "12 of 12 stories checked with 20 searches"
+        },
+        {
+          "name": "packs",
+          "status": "ok",
+          "note": "5 of 5 top gaps have a pack"
+        }
+      ]
+    },
+    {
       "started_at": "2026-12-23T14:42:18.202Z",
       "finished_at": "2026-12-23T14:42:19.308Z",
       "status": "ok",
