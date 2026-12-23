@@ -1,0 +1,211 @@
+{
+ "sample": true,
+ "generated_at": "2026-12-23T13:23:24Z",
+ "stories": [
+  {
+   "story_id": "sample-coding-agent-runs-overnight",
+   "video_count": 0,
+   "total_views": 0,
+   "newest_video_at": null,
+   "gap_score": 97,
+   "gap_level": "open",
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": []
+  },
+  {
+   "story_id": "sample-open-model-on-a-phone",
+   "video_count": 2,
+   "total_views": 8400,
+   "newest_video_at": "2026-12-23T11:23:24Z",
+   "gap_score": 89,
+   "gap_level": "open",
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": [
+    {
+     "id": "sample0",
+     "title": "Sample video 1 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 4200,
+     "published_at": "2026-12-23T11:23:24Z"
+    },
+    {
+     "id": "sample1",
+     "title": "Sample video 2 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 2800,
+     "published_at": "2026-12-23T07:23:24Z"
+    }
+   ]
+  },
+  {
+   "story_id": "sample-prompt-files-leak",
+   "video_count": 3,
+   "total_views": 21000,
+   "newest_video_at": "2026-12-23T11:23:24Z",
+   "gap_score": 81,
+   "gap_level": "open",
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": [
+    {
+     "id": "sample0",
+     "title": "Sample video 1 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 10500,
+     "published_at": "2026-12-23T11:23:24Z"
+    },
+    {
+     "id": "sample1",
+     "title": "Sample video 2 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 7000,
+     "published_at": "2026-12-23T07:23:24Z"
+    },
+    {
+     "id": "sample2",
+     "title": "Sample video 3 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 5250,
+     "published_at": "2026-12-23T03:23:24Z"
+    }
+   ]
+  },
+  {
+   "story_id": "sample-voice-cloning-consent",
+   "video_count": 9,
+   "total_views": 240000,
+   "newest_video_at": "2026-12-23T11:23:24Z",
+   "gap_score": 52,
+   "gap_level": "narrow",
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": [
+    {
+     "id": "sample0",
+     "title": "Sample video 1 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 120000,
+     "published_at": "2026-12-23T11:23:24Z"
+    },
+    {
+     "id": "sample1",
+     "title": "Sample video 2 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 80000,
+     "published_at": "2026-12-23T07:23:24Z"
+    },
+    {
+     "id": "sample2",
+     "title": "Sample video 3 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 60000,
+     "published_at": "2026-12-23T03:23:24Z"
+    }
+   ]
+  },
+  {
+   "story_id": "sample-price-cut",
+   "video_count": 14,
+   "total_views": 610000,
+   "newest_video_at": "2026-12-23T11:23:24Z",
+   "gap_score": 44,
+   "gap_level": "narrow",
+   "on_my_channel": true,
+   "count_is_minimum": false,
+   "top_videos": [
+    {
+     "id": "sample0",
+     "title": "Sample video 1 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 305000,
+     "published_at": "2026-12-23T11:23:24Z"
+    },
+    {
+     "id": "sample1",
+     "title": "Sample video 2 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 203333,
+     "published_at": "2026-12-23T07:23:24Z"
+    },
+    {
+     "id": "sample2",
+     "title": "Sample video 3 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 152500,
+     "published_at": "2026-12-23T03:23:24Z"
+    }
+   ]
+  },
+  {
+   "story_id": "sample-video-model",
+   "video_count": 61,
+   "total_views": 2900000,
+   "newest_video_at": "2026-12-23T11:23:24Z",
+   "gap_score": 12,
+   "gap_level": "covered",
+   "on_my_channel": false,
+   "count_is_minimum": true,
+   "top_videos": [
+    {
+     "id": "sample0",
+     "title": "Sample video 1 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 1450000,
+     "published_at": "2026-12-23T11:23:24Z"
+    },
+    {
+     "id": "sample1",
+     "title": "Sample video 2 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 966667,
+     "published_at": "2026-12-23T07:23:24Z"
+    },
+    {
+     "id": "sample2",
+     "title": "Sample video 3 about this story",
+     "channel": "Sample channel",
+     "url": "https://www.youtube.com/",
+     "views": 725000,
+     "published_at": "2026-12-23T03:23:24Z"
+    }
+   ]
+  },
+  {
+   "story_id": "sample-small-plugin",
+   "video_count": 0,
+   "total_views": 0,
+   "newest_video_at": null,
+   "gap_score": 22,
+   "gap_level": "open",
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": []
+  },
+  {
+   "story_id": "sample-unchecked",
+   "video_count": null,
+   "total_views": null,
+   "newest_video_at": null,
+   "gap_score": null,
+   "gap_level": null,
+   "on_my_channel": false,
+   "count_is_minimum": false,
+   "top_videos": []
+  }
+ ]
+}

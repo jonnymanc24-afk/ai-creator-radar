@@ -1,0 +1,79 @@
+{
+ "sample": true,
+ "generated_at": "2026-12-23T13:23:24Z",
+ "channel": {
+  "id": "sample",
+  "title": "Chase AI",
+  "handle": "@Chase-H-AI",
+  "subscribers": 12300,
+  "total_views": 456000,
+  "video_count": 78
+ },
+ "baseline": {
+  "method": "middle value of recent videos",
+  "median_views": 5000,
+  "shorts_median_views": 1800
+ },
+ "latest_videos": [
+  {
+   "id": "sample0",
+   "title": "Sample upload 1",
+   "url": "https://www.youtube.com/",
+   "published_at": "2026-12-22T08:23:24Z",
+   "views": 12000,
+   "likes": 480,
+   "comments": 57,
+   "vs_usual": 2.4,
+   "format": "video",
+   "still_growing": true
+  },
+  {
+   "id": "sample1",
+   "title": "Sample upload 2",
+   "url": "https://www.youtube.com/",
+   "published_at": "2026-12-19T10:23:24Z",
+   "views": 4000,
+   "likes": 160,
+   "comments": 19,
+   "vs_usual": 0.8,
+   "format": "video",
+   "still_growing": true
+  },
+  {
+   "id": "sample2",
+   "title": "Sample upload 3",
+   "url": "https://www.youtube.com/",
+   "published_at": "2026-12-16T12:23:24Z",
+   "views": 5500,
+   "likes": 220,
+   "comments": 26,
+   "vs_usual": 1.1,
+   "format": "video",
+   "still_growing": false
+  },
+  {
+   "id": "sample3",
+   "title": "Sample upload 4",
+   "url": "https://www.youtube.com/",
+   "published_at": "2026-12-13T14:23:24Z",
+   "views": 900,
+   "likes": 36,
+   "comments": 4,
+   "vs_usual": 0.5,
+   "format": "short",
+   "still_growing": false
+  },
+  {
+   "id": "sample4",
+   "title": "Sample upload 5",
+   "url": "https://www.youtube.com/",
+   "published_at": "2026-12-23T09:23:24Z",
+   "views": 300,
+   "likes": 12,
+   "comments": 1,
+   "vs_usual": null,
+   "format": "video",
+   "still_growing": true
+  }
+ ]
+}

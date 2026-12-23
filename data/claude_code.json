@@ -1,0 +1,115 @@
+{
+  "generated_at": "2026-12-23T14:27:22.728Z",
+  "releases": [
+    {
+      "version": "2.1.357",
+      "published_at": "2026-12-23T02:55:03.622Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21357",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "change_count": 1
+    },
+    {
+      "version": "2.1.356",
+      "published_at": "2026-12-22T18:39:24.378Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21356",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "change_count": 1
+    },
+    {
+      "version": "2.1.355",
+      "published_at": "2026-12-22T05:44:20.272Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21355",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "change_count": 1
+    },
+    {
+      "version": "2.1.354",
+      "published_at": "2026-12-21T18:16:34.665Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21354",
+      "highlights": [
+        "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+        "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)",
+        "Added sending local files to connectors that support it (terminal, VS Code, desktop app; not `-p`). Claude asks before the first file to each. On Team and Enterprise, an owner turns on File transfers",
+        "Added saving files that connectors offer, in `connector-downloads` under `~/.claude/projects` (terminal, VS Code, desktop app; not `-p`). On Team and Enterprise, an owner turns on File transfers"
+      ],
+      "change_count": 160
+    },
+    {
+      "version": "2.1.353",
+      "published_at": "2026-12-18T17:37:34.129Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21353",
+      "highlights": [
+        "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+        "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+        "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off",
+        "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers",
+        "Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers"
+      ],
+      "change_count": 137
+    },
+    {
+      "version": "2.1.352",
+      "published_at": "2026-12-17T15:32:57.374Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+      "highlights": [
+        "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request",
+        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+        "Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options",
+        "Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories",
+        "Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports"
+      ],
+      "change_count": 112
+    },
+    {
+      "version": "2.1.351",
+      "published_at": "2026-12-16T22:48:43.441Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21351",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "change_count": 1
+    },
+    {
+      "version": "2.1.350",
+      "published_at": "2026-12-16T19:16:30.877Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21350",
+      "highlights": [
+        "Bug fixes and reliability improvements"
+      ],
+      "change_count": 1
+    },
+    {
+      "version": "2.1.349",
+      "published_at": "2026-12-16T15:17:50.010Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21349",
+      "highlights": [
+        "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+        "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`",
+        "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+        "Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results",
+        "Improved auto mode, when connected to Anthropic directly, to also ask you about a command it blocked in a subagent, once the subagent has finished"
+      ],
+      "change_count": 87
+    },
+    {
+      "version": "2.1.348",
+      "published_at": "2026-12-15T17:10:04.356Z",
+      "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+      "highlights": [
+        "Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image",
+        "Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it",
+        "Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting",
+        "Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)",
+        "Added a note field to permission prompts in screen reader mode. Select an option, then press Tab"
+      ],
+      "change_count": 104
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "sample": true,
+  "note": "SAMPLE for development. The news is real, from the sources in draft.json. Heat, gap and video figures are made up.",
+  "generated_at": "2026-12-23T14:00:00Z",
+  "stories": [
+    {
+      "id": "claude-code-64-subagents",
+      "title": "Claude Code raises its default subagent limit to 64",
+      "summary": "The default number of subagents that can run at once went from 20 to 64.",
+      "first_seen_at": null,
+      "x": {
+        "posts": null,
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "views": null
+      },
+      "heat": 82,
+      "top_posts": [],
+      "youtube_queries": [
+        "Claude Code raises its default subagent limit to 64"
+      ]
+    },
+    {
+      "id": "gemini-helium-launch",
+      "title": "Google launches Gemini Helium",
+      "summary": "A mid-tier model for coding agents at the same price as Gemini Hydrogen.",
+      "first_seen_at": null,
+      "x": {
+        "posts": null,
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "views": null
+      },
+      "heat": 90,
+      "top_posts": [],
+      "youtube_queries": [
+        "Google launches Gemini Helium"
+      ]
+    },
+    {
+      "id": "deepseek-flash-1214-computer-use",
+      "title": "DeepSeek V4.1-Flash-1214 can operate a computer",
+      "summary": "Open-weights update with better computer use that works inside Claude Code.",
+      "first_seen_at": null,
+      "x": {
+        "posts": null,
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "views": null
+      },
+      "heat": 76,
+      "top_posts": [],
+      "youtube_queries": [
+        "DeepSeek V4.1-Flash-1214 can operate a computer"
+      ]
+    },
+    {
+      "id": "sample-covered-story",
+      "title": "Sample story YouTube already covers",
+      "summary": "Made up, to show that covered stories get no pack.",
+      "first_seen_at": null,
+      "x": {
+        "posts": null,
+        "likes": null,
+        "reposts": null,
+        "replies": null,
+        "views": null
+      },
+      "heat": 95,
+      "top_posts": [],
+      "youtube_queries": [
+        "Sample story YouTube already covers"
+      ]
+    }
+  ]
+}

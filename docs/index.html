@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Creator Radar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI stories taking off on X that YouTube has not covered yet, each with a ready-to-make content pack.">
+<meta name="theme-color" content="#dcdfd9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171a1b'/%3E%3Cpath d='M4 25a12 12 0 0 1 24 0' fill='none' stroke='%23dcdfd9' stroke-width='2.5'/%3E%3Ccircle cx='21' cy='11' r='5' fill='%23ff5a00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=Saira+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="sample" class="sample" hidden><b>Sample data.</b> These stories, posts and numbers are made up to show the layout.</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <h1>AI Creator Radar</h1>
+    <p id="health" class="health" role="status">Loading</p>
+  </div>
+  <div class="wrap hero">
+    <div class="lead">
+      <h2 id="headline">Reading the latest scan</h2>
+      <p id="subline"></p>
+    </div>
+    <div class="scope" id="scope"></div>
+  </div>
+  <div class="wrap"><ul class="feeds" id="feeds" aria-label="Data freshness"></ul></div>
+</header>
+
+<main>
+  <section class="wrap gaps" aria-labelledby="gaps-h">
+    <div class="listcol">
+      <h2 id="gaps-h">Gaps, widest first</h2>
+      <p class="note" id="gaps-note">Bars compare views on X with views on YouTube for the same story.</p>
+      <ol id="list" class="list"></ol>
+    </div>
+    <div id="side" class="side"></div>
+  </section>
+
+  <section class="band" aria-labelledby="chan-h">
+    <div class="wrap">
+      <h2 id="chan-h">Your channel</h2>
+      <div id="channel"></div>
+    </div>
+  </section>
+
+  <section class="wrap pair">
+    <div aria-labelledby="cc-h" role="region">
+      <h2 id="cc-h">Claude Code releases</h2>
+      <div id="releases"></div>
+    </div>
+    <div aria-labelledby="log-h" role="region">
+      <h2 id="log-h">Refresh log</h2>
+      <div id="log"></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Refreshes twice a day. X is only ever read. Times are shown in your time zone.</footer>
+<noscript><p class="wrap">This page needs JavaScript to load its data.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

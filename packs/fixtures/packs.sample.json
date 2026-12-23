@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-12-23T14:22:18.608Z",
+  "sample": true,
+  "packs": [
+    {
+      "story_id": "claude-code-64-subagents",
+      "video": {
+        "title": "Claude Code Can Now Run 64 Agents at Once. Should You?",
+        "thumbnail_text": "64 AGENTS?!",
+        "hook": "Claude Code used to stop at 20 helpers running at once. The default is now 64. That sounds great until you see what it can do to your usage. Here's when more agents help, and when they just burn money."
+      },
+      "short_script": {
+        "text": "Claude Code can now run 64 agents at the same time. The old default was 20. Think of subagents as helpers, each with one job. They're great for work that splits cleanly, like checking a folder of files. They're a waste when every step depends on the last one. And every helper uses up your plan. So start small. Ask for three agents, check the results, then add more.",
+        "seconds": 27
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "Claude Code now runs 64 agents at once",
+            "body": "The default used to be 20. Here's how to use that without burning through your plan."
+          },
+          {
+            "heading": "What a subagent is",
+            "body": "A helper Claude starts for one job. It works on its own, then reports back."
+          },
+          {
+            "heading": "When more helps",
+            "body": "The work splits into separate pieces. Think one agent per file, page or competitor."
+          },
+          {
+            "heading": "When more hurts",
+            "body": "Each step needs the last one's answer. Extra agents just wait, or guess."
+          },
+          {
+            "heading": "The catch",
+            "body": "Every agent uses your plan. More agents at once means you can hit your limit sooner."
+          },
+          {
+            "heading": "How to set your own limit",
+            "body": "Set CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS to the number you want. Low-memory machines get 32 by default."
+          },
+          {
+            "heading": "Try this today",
+            "body": "Pick one job that splits into three parts. Ask Claude Code to use three subagents, then compare."
+          }
+        ]
+      },
+      "x_post": "Claude Code's default limit on subagents running at once went from 20 to 64.\n\nBefore you go wild: every one of them uses your plan.\n\nTo set your own ceiling, use CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS. Start with 3 on a job that splits cleanly.",
+      "sources": [
+        "https://code.claude.com/docs/en/changelog"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "The default limit rose from 20 to 64, or 32 on low-memory machines.",
+          "source": "https://code.claude.com/docs/en/changelog",
+          "quote": "Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less"
+        },
+        {
+          "claim": "The limit can be changed with a setting.",
+          "source": "https://code.claude.com/docs/en/changelog",
+          "quote": "set `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` to choose another"
+        }
+      ],
+      "written_at": "2026-12-23T14:22:18.540Z",
+      "story_key": "2bea8b314a0c"
+    },
+    {
+      "story_id": "deepseek-flash-1214-computer-use",
+      "video": {
+        "title": "DeepSeek's Open Model Can Use Your Computer. Here's the Setup",
+        "thumbnail_text": "IT CLICKS FOR YOU",
+        "hook": "DeepSeek just updated its open model so it can read your screen and work your computer. It also plugs into Claude Code. Here's what it can do, what it costs, and what to keep it away from."
+      },
+      "short_script": {
+        "text": "An open AI model can now use your computer for you. It's DeepSeek's new Flash update. It reads the screen, then clicks and types. It works inside tools you may already have, including Claude Code and Codex. The weights are free to download, or you can pay for the API. But this thing controls a real computer. So keep it away from your bank and your email, and start with one boring task.",
+        "seconds": 28
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "An open model that uses your computer",
+            "body": "DeepSeek's latest Flash update reads the screen and operates the machine for you."
+          },
+          {
+            "heading": "What's new",
+            "body": "DeepSeek says this version brings major improvements to long computer tasks."
+          },
+          {
+            "heading": "Where it runs",
+            "body": "DeepSeek lists Claude Code, Codex, OpenCode and its own DeepSeek Harness."
+          },
+          {
+            "heading": "What it costs",
+            "body": "Off-peak, the API is $0.15 per million input tokens and $0.60 per million output. Peak hours cost more."
+          },
+          {
+            "heading": "Is it the best?",
+            "body": "No. In DeepSeek's own tests it scores 83.3 on OSWorld, a computer-use test. Claude Opus 5.5 gets 87.2."
+          },
+          {
+            "heading": "Before you turn it on",
+            "body": "It acts on a real computer. Keep it away from banking, email and anything you can't undo."
+          },
+          {
+            "heading": "Start here",
+            "body": "Pick one dull, low-stakes task, like renaming files. Watch it work the whole way through."
+          }
+        ]
+      },
+      "x_post": "DeepSeek's new open-weights Flash model can operate a computer, and it works inside Claude Code.\n\nOff-peak API price: $0.15 per million tokens in, $0.60 out.\n\nIt still trails Claude Opus 5.5 on OSWorld in DeepSeek's own numbers, 83.3 to 87.2.",
+      "sources": [
+        "https://api-docs.deepseek.com/news/news261214/",
+        "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "This version improves long computer tasks.",
+          "source": "https://api-docs.deepseek.com/news/news261214/",
+          "quote": "V4.1-Flash-1214 brings major improvements to long-horizon computer use."
+        },
+        {
+          "claim": "It works in several agent tools.",
+          "source": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+          "quote": "DeepSeek's changelog lists support in frameworks including DeepSeek Harness, Codex, Claude Code, and OpenCode."
+        },
+        {
+          "claim": "The weights are open.",
+          "source": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+          "quote": "The weights are open under the MIT license on Hugging Face and ModelScope."
+        },
+        {
+          "claim": "Off-peak API price.",
+          "source": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+          "quote": "costs $0.15 per million input tokens and $0.60 per million output tokens off-peak"
+        },
+        {
+          "claim": "OSWorld score.",
+          "source": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+          "quote": "OSWorld V2.1 to 83.3 (from 74.9)"
+        },
+        {
+          "claim": "Claude Opus 5.5 scores higher.",
+          "source": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+          "quote": "Opus 5.5 leads OSWorld with 87.2."
+        },
+        {
+          "claim": "It can see the screen and work the computer.",
+          "source": "https://api-docs.deepseek.com/news/news261214/",
+          "quote": "it can read your screen, operate your computer in the background and complete complex tasks for you."
+        }
+      ],
+      "written_at": "2026-12-23T14:22:18.540Z",
+      "story_key": "814dc26be47f"
+    },
+    {
+      "story_id": "gemini-helium-launch",
+      "video": {
+        "title": "Gemini Helium: Same Price, Fewer Tokens. Is It Worth Switching?",
+        "thumbnail_text": "SAME PRICE. LESS WASTE.",
+        "hook": "Google replaced its mid-tier AI model after just five weeks. The price didn't move, but Google says the new one does the same work with far fewer tokens. Here's who should switch, and who can ignore it."
+      },
+      "short_script": {
+        "text": "Google's new AI model costs the same but should make your bill smaller. It's called Gemini Helium. You pay by the token, which is a small chunk of text. Google says Helium matches the old model's best score with over 40% fewer output tokens. Fewer tokens, smaller bill. If you only chat in the Gemini app, you can skip this. If you run agents, test one real job on both and compare the cost.",
+        "seconds": 29
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "Same price, smaller bill?",
+            "body": "Google's new Gemini Helium costs what the last model did. The savings are somewhere else."
+          },
+          {
+            "heading": "You pay by the token",
+            "body": "A token is a small chunk of text. The more the model writes, the more you pay."
+          },
+          {
+            "heading": "What changed",
+            "body": "Google says Helium matches Hydrogen's best score with more than 40% fewer output tokens."
+          },
+          {
+            "heading": "What that means for coding",
+            "body": "In Google's own tests, the estimated cost of coding fell 20% to 30% at the medium thinking level."
+          },
+          {
+            "heading": "Where it fits",
+            "body": "Google pitches it as the helper: a bigger model makes the plan, and Helium does the steps."
+          },
+          {
+            "heading": "Who can skip it",
+            "body": "If you only chat in the Gemini app, token prices don't touch you."
+          },
+          {
+            "heading": "Do this first",
+            "body": "Run one real job on your current model and on Helium. Compare the cost and the result."
+          }
+        ]
+      },
+      "x_post": "Gemini Helium costs the same per token as the model it replaces: $1.50 per million in, $7.50 out.\n\nThe saving is in how much it writes. Google says it needs over 40% fewer output tokens to match the old model's best score.\n\nTest it on one real job before you switch.",
+      "sources": [
+        "https://thenewstack.io/google-gemini-helium-model/"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "The price matches Hydrogen's.",
+          "source": "https://thenewstack.io/google-gemini-helium-model/",
+          "quote": "Helium costs $1.50 per million input tokens and $7.50 per million output tokens, the same as Hydrogen."
+        },
+        {
+          "claim": "Google says it needs fewer output tokens.",
+          "source": "https://thenewstack.io/google-gemini-helium-model/",
+          "quote": "Helium matches Hydrogen's best intelligence score with more than 40% fewer output tokens."
+        },
+        {
+          "claim": "Google's estimate of coding cost.",
+          "source": "https://thenewstack.io/google-gemini-helium-model/",
+          "quote": "Helium also brought the estimated cost of using it for coding down by 20% to 30% at its medium thinking level."
+        },
+        {
+          "claim": "Google's intended role for it.",
+          "source": "https://thenewstack.io/google-gemini-helium-model/",
+          "quote": "Google is positioning it for use as a sub-agent, with a larger model like Gemini Neon handling the planning"
+        },
+        {
+          "claim": "Hydrogen was five weeks old.",
+          "source": "https://thenewstack.io/google-gemini-helium-model/",
+          "quote": "a model the company only released five weeks ago"
+        }
+      ],
+      "written_at": "2026-12-23T14:22:18.540Z",
+      "story_key": "fab67736ef7d"
+    }
+  ]
+}
