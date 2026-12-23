@@ -218,7 +218,7 @@ const PANES = {
 };
 function pack(x) {
   if (!x.pack) return problem.packs || !data.packs ? missingBox('packs', 'Content packs') : empty('No content pack for this story', 'Packs are written for the top gaps only.');
-  const keys = Object.keys(PANES), box = h('div'), src = arr(x.pack.sources).filter(link);
+  const keys = Object.keys(PANES), box = h('div'), all = h('div', {}, box), src = arr(x.pack.sources).filter(link);
   function draw(focus) {
     const tabs = h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Content pack' }, keys.map(k => h('button', { type: 'button', role: 'tab', id: 'tab-' + k, 'aria-controls': 'pane', 'aria-selected': String(k === tab), tabindex: k === tab ? 0 : -1,
       onclick: () => { tab = k; draw(true); },
@@ -227,12 +227,12 @@ function pack(x) {
     if (focus) box.querySelector('[aria-selected=true]').focus({ preventScroll: true });
   }
   draw();
-  if (x.pack.confidence === 'reported') box.prepend(h('p', { class: 'warn' }, h('b', {}, 'Not confirmed. '), 'Only posts on X back this story so far. Check it before you record.'));
+  if (x.pack.confidence === 'reported') all.prepend(h('p', { class: 'warn' }, h('b', {}, 'Not confirmed. '), 'The main claim is not confirmed. Check it before you record.'));
   const facts = arr(x.pack.facts);
-  if (facts.length) box.append(h('details', { class: 'run facts-list' }, h('summary', {}, h('span', {}, `Fact check, ${count(facts.length, 'claim', 'claims')}`)),
+  if (facts.length) all.append(h('details', { class: 'run facts-list' }, h('summary', {}, h('span', {}, `Fact check, ${count(facts.length, 'claim', 'claims')}`)),
     h('ul', {}, facts.map(f => h('li', {}, f.claim, f.quote && h('q', {}, f.quote), link(f.source) && a(f.source, new URL(f.source).hostname.replace(/^www\./, '')))))));
-  if (src.length) box.append(h('p', { class: 'src' }, 'Sources: ', src.map(u => a(u, new URL(u).hostname.replace(/^www\./, '')))));
-  return box;
+  if (src.length) all.append(h('p', { class: 'src' }, 'Sources: ', src.map(u => a(u, new URL(u).hostname.replace(/^www\./, '')))));
+  return all;
 }
 
 /* ---- channel ---- */
