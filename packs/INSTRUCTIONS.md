@@ -20,7 +20,7 @@ These are the steps for the Claude run that writes packs on each refresh. It run
 - If two sources disagree on a detail, use the primary source, or leave the detail out.
 - Record what you will use in `facts`. `quote` is copied exactly from the source, 200 characters at most. Every number in the pack must appear in one of these quotes, in the same digits. The check enforces this.
 - Do not calculate new numbers, such as "3x cheaper", unless a source states them.
-- `confidence` is `confirmed` when a primary source or a news outlet's own reporting backs the main claim. It is `reported` when only X posts do, and then the hook, script and X post must say who is claiming it ("@handle says").
+- `confidence` is `confirmed` when a primary source or a news outlet's own reporting backs the main claim. It is `reported` when only X posts do, or when outlets carry a claim the people involved have not confirmed. Then the hook, script and X post must say who is claiming it ("@handle says").
 - A company's own benchmark is a claim: write "Google says" or "in DeepSeek's tests".
 
 ## Voice

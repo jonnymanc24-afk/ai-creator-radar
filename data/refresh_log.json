@@ -1,9 +1,9 @@
 {
   "runs": [
     {
-      "started_at": "2026-12-23T14:39:50.707Z",
-      "finished_at": "2026-12-23T14:39:51.783Z",
-      "status": "partial",
+      "started_at": "2026-12-23T14:42:18.202Z",
+      "finished_at": "2026-12-23T14:42:19.308Z",
+      "status": "ok",
       "steps": [
         {
           "name": "x",
@@ -28,41 +28,8 @@
         },
         {
           "name": "packs",
-          "status": "failed",
-          "note": "The writing step did not run"
-        }
-      ]
-    },
-    {
-      "started_at": "2026-12-23T14:28:34.628Z",
-      "finished_at": "2026-12-23T14:28:36.130Z",
-      "status": "partial",
-      "steps": [
-        {
-          "name": "x",
           "status": "ok",
-          "note": "Read under an hour ago",
-          "data_from": "2026-12-23T14:26:58.851Z"
-        },
-        {
-          "name": "claude_code",
-          "status": "ok",
-          "note": "10 releases, newest 2.1.357"
-        },
-        {
-          "name": "channel",
-          "status": "failed",
-          "note": "Step failed; no data yet"
-        },
-        {
-          "name": "coverage",
-          "status": "failed",
-          "note": "Step failed; no data yet"
-        },
-        {
-          "name": "packs",
-          "status": "skipped",
-          "note": "Waiting for X and YouTube data"
+          "note": "5 of 5 top gaps have a pack"
         }
       ]
     }
