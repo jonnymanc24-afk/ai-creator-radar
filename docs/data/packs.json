@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:12:57.758Z",
+  "generated_at": "2026-12-24T23:13:31.327Z",
   "packs": [
     {
       "story_id": "mistral-discovery",
@@ -313,74 +313,109 @@
       "story_key": "77f1ac6dd3bc"
     },
     {
-      "story_id": "ai-executives-hiring-psychics",
+      "story_id": "chatgpt-financial-services-upgrade",
       "video": {
-        "title": "Are AI Executives Really Hiring Psychics? What the Report Says",
-        "thumbnail_text": "WITCHES IN AI?",
-        "hook": "You may have seen the posts saying OpenAI and Meta executives are hiring witches. There's a real Business Insider report behind them, but it proves less than the posts claim. Here's who is claiming what, and what isn't confirmed."
+        "title": "ChatGPT for Financial Services: What's New and Who Can Use It",
+        "thumbnail_text": "NOT FOR EVERYONE",
+        "hook": "OpenAI just upgraded the version of ChatGPT it sells to banks and investment firms. It can shortlist companies and compare loan offers sent by email. Here's what's new, who can get it, and why most people can skip it."
       },
       "short_script": {
-        "text": "Are AI executives hiring witches? Not so fast. The story comes from Business Insider. Astrologers and psychics told it they have clients at big tech companies, including OpenAI and Meta. But the companies haven't confirmed it. And when OpenAI's Sam Altman was asked, he wondered if it was fake news. So treat it as a claim, not a fact. Before you share a wild AI story, find the original report first.",
-        "seconds": 27
+        "text": "There's a ChatGPT made for banks, and it just got an upgrade. It now runs on GPT-6.3 Astra. A new tool called Company Screeners builds a shortlist of companies that fit what an investor is looking for. Bankers can also forward loan offers by email and compare them. The catch: it's a separate plan for financial institutions. If you work at one, ask your OpenAI account team about access. Everyone else can skip it.",
+        "seconds": 29
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Are AI executives hiring psychics?",
-            "body": "The posts are everywhere. Here's what the reporting supports, and what it doesn't."
+            "heading": "ChatGPT for finance teams, upgraded",
+            "body": "OpenAI has added a new model and new research tools to ChatGPT for Financial Services."
           },
           {
-            "heading": "Where it comes from",
-            "body": "A Business Insider report, picked up by other sites and then by large X accounts."
+            "heading": "Find companies faster",
+            "body": "Company Screeners builds a shortlist of companies that match an investor's criteria."
           },
           {
-            "heading": "Who is making the claim",
-            "body": "Mostly the astrologers and psychics themselves. They say they have clients at big tech companies."
+            "heading": "Compare loan offers by email",
+            "body": "Bankers can forward a lender's original and revised term sheets, the pages that set out a deal's main terms."
           },
           {
-            "heading": "What isn't shown",
-            "body": "TechStartups says the reporting doesn't establish that senior OpenAI or Meta executives personally hire witches."
+            "heading": "Better search and more data",
+            "body": "OpenAI built a new search index for financial information. The data includes private company profiles from Grata."
           },
           {
-            "heading": "What the companies say",
-            "body": "Digital Trends says none of them have publicly confirmed it. Sam Altman asked, \"is this fake news?\""
+            "heading": "How good is it?",
+            "body": "In OpenAI's own test of banking tasks, GPT-6.3 Astra averaged 50.9%. That leaves plenty for people to check."
           },
           {
-            "heading": "Before you share a story like this",
-            "body": "Find the first report. Check who is speaking. Look for a reply from the company."
+            "heading": "Who can get it",
+            "body": "Financial institutions, including banks. It's a separate plan, not part of a personal ChatGPT account."
+          },
+          {
+            "heading": "What to do next",
+            "body": "Work at a financial firm? Ask your OpenAI account team about access. If not, you can skip this one."
           }
         ]
       },
-      "x_post": "The \"AI executives are hiring witches\" story is thinner than the posts suggest.\n\nIt traces back to a Business Insider report. Much of it rests on what psychics say about their own clients.\n\nThe companies haven't confirmed it. Sam Altman's reply: \"is this fake news?\"",
+      "x_post": "OpenAI's ChatGPT for Financial Services now has Company Screeners, which shortlist companies that match an investor's criteria.\n\nIn OpenAI's own banking test, its GPT-6.3 Astra model averaged 50.9%, so outputs still need checking.\n\nIt's a separate plan for financial institutions.",
       "sources": [
-        "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-        "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/"
+        "https://openai.com/index/chatgpt-financial-services-updates/",
+        "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+        "https://x.com/OpenAI/status/2135466129850249397"
       ],
-      "confidence": "reported",
+      "confidence": "confirmed",
       "facts": [
         {
-          "claim": "The reporting has a clear limit.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "The reporting does not establish that senior executives at OpenAI or Meta personally hire witches"
+          "claim": "The upgrade and its model.",
+          "source": "https://x.com/OpenAI/status/2135466129850249397",
+          "quote": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis."
         },
         {
-          "claim": "Sam Altman questioned the story.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "is this fake news? is there actually an AI company inviting in astrologers?"
+          "claim": "What Company Screeners does.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria."
         },
         {
-          "claim": "The companies have not confirmed it.",
-          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/",
-          "quote": "None of the companies have publicly confirmed the reported arrangements"
+          "claim": "Comparing term sheets by email.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "Email with ChatGPT lets investment bankers forward a lender's original and revised term sheets"
         },
         {
-          "claim": "Business Insider is the original source, quoting practitioners.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "The tech bros are hiring witches"
+          "claim": "The new search index.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "We've built a new financial search index on the same infrastructure that powers ChatGPT's web search."
+        },
+        {
+          "claim": "Private company data.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "Grata Intelligence provides private company profiles, ownership information, and revenue estimates."
+        },
+        {
+          "claim": "The result in OpenAI's own test.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "GPT‑6.3 Astra scored 50.9% on average"
+        },
+        {
+          "claim": "Who it is for.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "ChatGPT for Financial Services is available today to financial institutions, including banks"
+        },
+        {
+          "claim": "It is a separate plan.",
+          "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "quote": "a separate ChatGPT plan for financial institutions, built on ChatGPT Enterprise"
+        },
+        {
+          "claim": "How to ask for access.",
+          "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "quote": "Contact OpenAI Sales or your existing OpenAI account team to discuss your organization's needs, pricing, and access."
+        },
+        {
+          "claim": "Outputs need checking.",
+          "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "quote": "Check important information against the supporting sources, review outputs before using them in client materials"
         }
       ],
-      "written_at": "2026-12-23T14:41:35.093Z",
-      "story_key": "a4d6ea9dbaf7"
+      "written_at": "2026-12-24T23:12:51.253Z",
+      "story_key": "a90db8f39ef3"
     }
   ]
 }
