@@ -1,121 +1,58 @@
 {
-  "generated_at": "2026-12-23T23:12:38Z",
+  "generated_at": "2026-12-24T13:12:37Z",
   "stories": [
     {
-      "story_id": "ai-executives-hiring-psychics",
-      "video_count": 14,
-      "total_views": 1576,
-      "newest_video_at": "2026-12-23T22:00:06Z",
-      "top_videos": [
-        {
-          "id": "2PJOPojKh40",
-          "title": "Did OpenAI and Meta Hire Witches? Not Exactly. It's Weirder. #astrology #chatgpt #meta",
-          "channel": "Christian Velitchkov",
-          "url": "https://www.youtube.com/watch?v=2PJOPojKh40",
-          "views": 1118,
-          "published_at": "2026-12-22T23:38:17Z"
-        },
-        {
-          "id": "Fjo1_f1SCmg",
-          "title": "Psychic Ghost Hunter Logan Taylor on Hulu's 'Living for the Dead'",
-          "channel": "11:11 UNSCRIPTED TV by Logan Taylor",
-          "url": "https://www.youtube.com/watch?v=Fjo1_f1SCmg",
-          "views": 164,
-          "published_at": "2026-12-23T16:32:39Z"
-        },
-        {
-          "id": "w81RkBveHDk",
-          "title": "Tech Is Hiring Witches? What Was Actually Reported About OpenAI",
-          "channel": "It Worked Yesterday",
-          "url": "https://www.youtube.com/watch?v=w81RkBveHDk",
-          "views": 100,
-          "published_at": "2026-12-23T20:18:47Z"
-        },
-        {
-          "id": "Joi1esFJRTU",
-          "title": "OpenAI Team Debated Having NO Aquarius ♒ AI Labs & Witches, Astrologers #OpenAI #Astrology #Shorts",
-          "channel": "Clips Unleashed - Tech",
-          "url": "https://www.youtube.com/watch?v=Joi1esFJRTU",
-          "views": 46,
-          "published_at": "2026-12-23T04:37:50Z"
-        },
-        {
-          "id": "6j7OkXU6520",
-          "title": "Is Silicon Valley Hiring WITCHES? 🔮 #ai #openai #localai #coding #anthropic",
-          "channel": "Codec",
-          "url": "https://www.youtube.com/watch?v=6j7OkXU6520",
-          "views": 42,
-          "published_at": "2026-12-23T12:20:00Z"
-        }
-      ],
-      "official_videos": [],
-      "strength": 0.114,
-      "gap_score": 76,
-      "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
-      "stale": false,
-      "note": null,
-      "count_is_minimum": false,
-      "queries_used": [
-        "ai executives psychics",
-        "openai meta witches astrologers"
-      ],
-      "searched_since": "2026-12-20T20:22:04Z",
-      "low_confidence": false,
-      "on_my_channel": false
-    },
-    {
       "story_id": "mistral-discovery",
-      "video_count": 48,
-      "total_views": 695,
-      "newest_video_at": "2026-12-23T23:00:09Z",
+      "video_count": 34,
+      "total_views": 898,
+      "newest_video_at": "2026-12-24T10:30:04Z",
       "top_videos": [
         {
           "id": "cNyrRODqn3I",
           "title": "Mistral Discovery puts frontier AI in scientists' hands #shorts",
           "channel": "Tech Recap Today",
           "url": "https://www.youtube.com/watch?v=cNyrRODqn3I",
-          "views": 263,
+          "views": 367,
           "published_at": "2026-12-23T11:11:12Z"
-        },
-        {
-          "id": "ql12jSw8ab0",
-          "title": "Mistral Discovery: a new AI science team and a 42/42 math score",
-          "channel": "token",
-          "url": "https://www.youtube.com/watch?v=ql12jSw8ab0",
-          "views": 88,
-          "published_at": "2026-12-23T08:00:05Z"
-        },
-        {
-          "id": "w5R6DSuGX8w",
-          "title": "Mistral Discovery: Open-Weight Science AI That Matches Claude for Under $1",
-          "channel": "Mr and Mrs Linux",
-          "url": "https://www.youtube.com/watch?v=w5R6DSuGX8w",
-          "views": 56,
-          "published_at": "2026-12-22T23:30:14Z"
         },
         {
           "id": "Rtb-DW2Ladk",
           "title": "Mistral Discovery: Open AI for Scientists, With CERN #Shorts",
           "channel": "Ai Future Stories ",
           "url": "https://www.youtube.com/watch?v=Rtb-DW2Ladk",
-          "views": 49,
+          "views": 74,
           "published_at": "2026-12-23T16:17:47Z"
         },
         {
-          "id": "CbM2I3vtfDE",
-          "title": "Mistral Discovery: Open AI Hits 42/42 on Math Olympiad for Under $1 #Shorts",
-          "channel": "Daily AI Drop",
-          "url": "https://www.youtube.com/watch?v=CbM2I3vtfDE",
-          "views": 37,
-          "published_at": "2026-12-23T04:40:13Z"
+          "id": "w5R6DSuGX8w",
+          "title": "Mistral Discovery: Open-Weight Science AI That Matches Claude for Under $1",
+          "channel": "Mr and Mrs Linux",
+          "url": "https://www.youtube.com/watch?v=w5R6DSuGX8w",
+          "views": 71,
+          "published_at": "2026-12-22T23:30:14Z"
+        },
+        {
+          "id": "1_yn7WS_quw",
+          "title": "Who Gets the Smartest AI for Science? Mistral Opens a New Science Lab",
+          "channel": "avatar leo chun",
+          "url": "https://www.youtube.com/watch?v=1_yn7WS_quw",
+          "views": 67,
+          "published_at": "2026-12-23T19:08:20Z"
+        },
+        {
+          "id": "ZVReO64NcSc",
+          "title": "Mistral Discovery: Can AI Learn the Rules of Physics?",
+          "channel": "You Code IT",
+          "url": "https://www.youtube.com/watch?v=ZVReO64NcSc",
+          "views": 51,
+          "published_at": "2026-12-23T09:57:00Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.083,
-      "gap_score": 75,
+      "strength": 0.105,
+      "gap_score": 73,
       "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": true,
@@ -129,56 +66,56 @@
     },
     {
       "story_id": "claude-artifacts-camera-microphone",
-      "video_count": 6,
-      "total_views": 15,
-      "newest_video_at": "2026-12-23T20:49:34Z",
+      "video_count": 12,
+      "total_views": 157,
+      "newest_video_at": "2026-12-24T09:23:10Z",
       "top_videos": [
         {
-          "id": "wHXsQGlFgKQ",
-          "title": "Claude Artifacts Can Now Use Your Camera and Mic",
-          "channel": "Token Tales by Tanvir",
-          "url": "https://www.youtube.com/watch?v=wHXsQGlFgKQ",
-          "views": 7,
-          "published_at": "2026-12-23T12:00:22Z"
+          "id": "NNg3FnIX_IA",
+          "title": "Claude Artifacts",
+          "channel": "BizSkill",
+          "url": "https://www.youtube.com/watch?v=NNg3FnIX_IA",
+          "views": 44,
+          "published_at": "2026-12-23T18:26:22Z"
+        },
+        {
+          "id": "-MW57RT3WJ4",
+          "title": "Can Claude See You Now? Artifacts Got Camera Access",
+          "channel": "The AI Playbook",
+          "url": "https://www.youtube.com/watch?v=-MW57RT3WJ4",
+          "views": 33,
+          "published_at": "2026-12-24T03:30:10Z"
+        },
+        {
+          "id": "8CHUJRx6sy0",
+          "title": "শরীর নাড়লেই গেম চলবে! 😱 Claude FREE Camera #Shorts",
+          "channel": "Skill by Woalid",
+          "url": "https://www.youtube.com/watch?v=8CHUJRx6sy0",
+          "views": 19,
+          "published_at": "2026-12-24T02:08:40Z"
         },
         {
           "id": "GSuBYfc8BqE",
           "title": "Claude Artifacts Can Now Use Camera + Mic",
           "channel": "AI Varsity",
           "url": "https://www.youtube.com/watch?v=GSuBYfc8BqE",
-          "views": 4,
+          "views": 15,
           "published_at": "2026-12-23T16:11:08Z"
         },
         {
-          "id": "3SzFf2JEVrU",
-          "title": "Claude Can Now SEE and HEAR You! Camera + Mic Explained #Shorts",
-          "channel": "AI Explained World",
-          "url": "https://www.youtube.com/watch?v=3SzFf2JEVrU",
-          "views": 3,
-          "published_at": "2026-12-23T20:49:34Z"
-        },
-        {
-          "id": "8MzLl4FryW8",
-          "title": "Claude Apps Can Now SEE and HEAR You — Artifacts Get Camera + Mic",
-          "channel": "AI Edge Daily",
-          "url": "https://www.youtube.com/watch?v=8MzLl4FryW8",
-          "views": 1,
-          "published_at": "2026-12-23T18:17:49Z"
-        },
-        {
-          "id": "zYIXDbg7Omk",
-          "title": "Claude Artifacts Unlocks FREE Camera & Mic! Opus 5.6 Motion Snowboard Game Snowbody + 4 Ideas",
-          "channel": "AiGoodBro",
-          "url": "https://www.youtube.com/watch?v=zYIXDbg7Omk",
-          "views": 0,
-          "published_at": "2026-12-23T20:43:52Z"
+          "id": "9dmTn96kqmk",
+          "title": "GLM-5.4 Is Open And FREE — 754B Model, ChatGPT Dot, Claude Camera",
+          "channel": "The AI Signal",
+          "url": "https://www.youtube.com/watch?v=9dmTn96kqmk",
+          "views": 15,
+          "published_at": "2026-12-24T03:45:22Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.002,
-      "gap_score": 73,
+      "strength": 0.02,
+      "gap_score": 72,
       "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": false,
@@ -191,80 +128,33 @@
       "on_my_channel": false
     },
     {
-      "story_id": "slop-sans-font",
-      "video_count": 4,
-      "total_views": 47,
-      "newest_video_at": "2026-12-23T20:30:27Z",
-      "top_videos": [
-        {
-          "id": "yly1BCOaOHM",
-          "title": "AI Slop Is Destroying Design!!! (CERN, 2012) #Shorts",
-          "channel": "Certified Human Slop",
-          "url": "https://www.youtube.com/watch?v=yly1BCOaOHM",
-          "views": 34,
-          "published_at": "2026-12-23T01:39:29Z"
-        },
-        {
-          "id": "j9bBDZODegY",
-          "title": "Cambridge Kidney Cancer AI + 4 New AI Tools + 5-Sample Personal Writing Style Trick",
-          "channel": "Rinkesh Agarrwal",
-          "url": "https://www.youtube.com/watch?v=j9bBDZODegY",
-          "views": 5,
-          "published_at": "2026-12-21T03:24:41Z"
-        },
-        {
-          "id": "EYgl54o7jbw",
-          "title": "Slop Sans: A Font That Underlines AI Clichés as You Type",
-          "channel": "Sadra Majidi",
-          "url": "https://www.youtube.com/watch?v=EYgl54o7jbw",
-          "views": 4,
-          "published_at": "2026-12-23T11:30:34Z"
-        },
-        {
-          "id": "YPyZ5vFtM4k",
-          "title": "A 697 KB font that underlines AI clichés",
-          "channel": "Root Cause",
-          "url": "https://www.youtube.com/watch?v=YPyZ5vFtM4k",
-          "views": 4,
-          "published_at": "2026-12-23T20:30:27Z"
-        }
-      ],
-      "official_videos": [],
-      "strength": 0.006,
-      "gap_score": 73,
-      "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
-      "stale": false,
-      "note": null,
-      "count_is_minimum": false,
-      "queries_used": [
-        "slop sans font",
-        "font that detects ai writing"
-      ],
-      "searched_since": "2026-12-21T01:52:23Z",
-      "low_confidence": false,
-      "on_my_channel": false
-    },
-    {
       "story_id": "qwen-reasoning-core-experiment",
-      "video_count": 1,
-      "total_views": 86,
-      "newest_video_at": "2026-12-22T06:00:13Z",
+      "video_count": 2,
+      "total_views": 114,
+      "newest_video_at": "2026-12-24T06:00:26Z",
       "top_videos": [
         {
           "id": "nuYT5uQgesM",
           "title": "Qwen 3.8 27B and Qwen3 30B on Five Machines: Loculus Core (Local AI)",
           "channel": "Loculus Core Engine",
           "url": "https://www.youtube.com/watch?v=nuYT5uQgesM",
-          "views": 86,
+          "views": 104,
           "published_at": "2026-12-22T06:00:13Z"
+        },
+        {
+          "id": "XC2WD8MB2sU",
+          "title": "Qwen 4 and a 177B Model on Five Machines: Loculus Core (Local AI)",
+          "channel": "Loculus Core Engine",
+          "url": "https://www.youtube.com/watch?v=XC2WD8MB2sU",
+          "views": 10,
+          "published_at": "2026-12-24T06:00:26Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.011,
+      "strength": 0.015,
       "gap_score": 71,
       "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": false,
@@ -277,41 +167,151 @@
       "on_my_channel": false
     },
     {
+      "story_id": "slop-sans-font",
+      "video_count": 8,
+      "total_views": 399,
+      "newest_video_at": "2026-12-24T10:39:23Z",
+      "top_videos": [
+        {
+          "id": "yly1BCOaOHM",
+          "title": "AI Slop Is Destroying Design!!! (CERN, 2012) #Shorts",
+          "channel": "Certified Human Slop",
+          "url": "https://www.youtube.com/watch?v=yly1BCOaOHM",
+          "views": 108,
+          "published_at": "2026-12-23T01:39:29Z"
+        },
+        {
+          "id": "YWLJ01KadOQ",
+          "title": "Шрифт Slop Sans ловит нейрослоп и подчёркивает его красным",
+          "channel": "probkagpt",
+          "url": "https://www.youtube.com/watch?v=YWLJ01KadOQ",
+          "views": 92,
+          "published_at": "2026-12-24T08:13:01Z"
+        },
+        {
+          "id": "9QPt3O_WSTY",
+          "title": "خط أحمر تحت عبارات الذكاء الاصطناعي؟ جرّبنا Slop Sans بأنفسنا",
+          "channel": "TechScope",
+          "url": "https://www.youtube.com/watch?v=9QPt3O_WSTY",
+          "views": 89,
+          "published_at": "2026-12-24T09:08:29Z"
+        },
+        {
+          "id": "YPyZ5vFtM4k",
+          "title": "A 697 KB font that underlines AI clichés",
+          "channel": "Root Cause",
+          "url": "https://www.youtube.com/watch?v=YPyZ5vFtM4k",
+          "views": 86,
+          "published_at": "2026-12-23T20:30:27Z"
+        },
+        {
+          "id": "EYgl54o7jbw",
+          "title": "Slop Sans: A Font That Underlines AI Clichés as You Type",
+          "channel": "Sadra Majidi",
+          "url": "https://www.youtube.com/watch?v=EYgl54o7jbw",
+          "views": 12,
+          "published_at": "2026-12-23T11:30:34Z"
+        }
+      ],
+      "official_videos": [],
+      "strength": 0.049,
+      "gap_score": 69,
+      "gap_level": "open",
+      "checked_at": "2026-12-24T13:12:37Z",
+      "stale": false,
+      "note": null,
+      "count_is_minimum": false,
+      "queries_used": [
+        "slop sans font",
+        "font that detects ai writing"
+      ],
+      "searched_since": "2026-12-21T01:52:23Z",
+      "low_confidence": false,
+      "on_my_channel": false
+    },
+    {
+      "story_id": "ai-executives-hiring-psychics",
+      "video_count": 14,
+      "total_views": 5836,
+      "newest_video_at": "2026-12-24T04:07:20Z",
+      "top_videos": [
+        {
+          "id": "VSO-tP1ahRk",
+          "title": "Tech executives hire psychics and witches to look for AI answers",
+          "channel": "FOX 2 Detroit",
+          "url": "https://www.youtube.com/watch?v=VSO-tP1ahRk",
+          "views": 3576,
+          "published_at": "2026-12-24T04:07:20Z"
+        },
+        {
+          "id": "2PJOPojKh40",
+          "title": "Did OpenAI and Meta Hire Witches? Not Exactly. It's Weirder. #astrology #chatgpt #meta",
+          "channel": "Christian Velitchkov",
+          "url": "https://www.youtube.com/watch?v=2PJOPojKh40",
+          "views": 1242,
+          "published_at": "2026-12-22T23:38:17Z"
+        },
+        {
+          "id": "Fjo1_f1SCmg",
+          "title": "Psychic Ghost Hunter Logan Taylor on Hulu's 'Living for the Dead'",
+          "channel": "11:11 UNSCRIPTED TV by Logan Taylor",
+          "url": "https://www.youtube.com/watch?v=Fjo1_f1SCmg",
+          "views": 376,
+          "published_at": "2026-12-23T16:32:39Z"
+        },
+        {
+          "id": "w81RkBveHDk",
+          "title": "Tech Is Hiring Witches? What Was Actually Reported About OpenAI",
+          "channel": "It Worked Yesterday",
+          "url": "https://www.youtube.com/watch?v=w81RkBveHDk",
+          "views": 213,
+          "published_at": "2026-12-23T20:18:47Z"
+        },
+        {
+          "id": "kxCLcBbvLMM",
+          "title": "Why Is Silicon Valley Consulting Witches? | OpenAI, Meta & Astrology",
+          "channel": "Pastor Ron Ruben",
+          "url": "https://www.youtube.com/watch?v=kxCLcBbvLMM",
+          "views": 111,
+          "published_at": "2026-12-23T22:00:06Z"
+        }
+      ],
+      "official_videos": [],
+      "strength": 0.226,
+      "gap_score": 67,
+      "gap_level": "open",
+      "checked_at": "2026-12-24T13:12:37Z",
+      "stale": false,
+      "note": null,
+      "count_is_minimum": false,
+      "queries_used": [
+        "ai executives psychics",
+        "openai meta witches astrologers"
+      ],
+      "searched_since": "2026-12-20T20:22:04Z",
+      "low_confidence": false,
+      "on_my_channel": false
+    },
+    {
       "story_id": "chatgpt-financial-services-upgrade",
-      "video_count": 27,
-      "total_views": 4928,
-      "newest_video_at": "2026-12-23T22:02:38Z",
+      "video_count": 20,
+      "total_views": 4956,
+      "newest_video_at": "2026-12-24T12:13:22Z",
       "top_videos": [
         {
           "id": "0PI9Oii_1fw",
           "title": "Personal Finance AI Manager with GPT Astra 6.3 with Prompt",
           "channel": "The Cutting Edge School",
           "url": "https://www.youtube.com/watch?v=0PI9Oii_1fw",
-          "views": 4480,
+          "views": 4563,
           "published_at": "2026-12-21T04:23:40Z"
-        },
-        {
-          "id": "JK82iZL9F84",
-          "title": "OpenAI Upgrades ChatGPT for Financial Services With GPT-6.3 Astra",
-          "channel": "SideByte",
-          "url": "https://www.youtube.com/watch?v=JK82iZL9F84",
-          "views": 164,
-          "published_at": "2026-12-22T23:57:55Z"
-        },
-        {
-          "id": "AhcYGFiQefc",
-          "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
-          "channel": "Notable Byte - Tech and AI",
-          "url": "https://www.youtube.com/watch?v=AhcYGFiQefc",
-          "views": 79,
-          "published_at": "2026-12-23T02:24:44Z"
         },
         {
           "id": "AQW7EzZ3pCo",
           "title": "OpenAI Upgrades Financial ChatGPT With GPT-6.3 Astra Model and New Tools",
           "channel": "Max Herrera",
           "url": "https://www.youtube.com/watch?v=AQW7EzZ3pCo",
-          "views": 65,
+          "views": 102,
           "published_at": "2026-12-22T23:20:13Z"
         },
         {
@@ -319,8 +319,24 @@
           "title": "What's new in ChatGPT for Financial Services? GPT-6.3 Astra (Dec 23, 2026)",
           "channel": "Most Asked AI",
           "url": "https://www.youtube.com/watch?v=jiPQLo1tAqQ",
-          "views": 29,
+          "views": 100,
           "published_at": "2026-12-23T19:08:30Z"
+        },
+        {
+          "id": "CJgkNPtRwGU",
+          "title": "OpenAI Updates ChatGPT for Financial Services With GPT-6.3 Astra and New Tools #Shorts",
+          "channel": "AI Wire Room",
+          "url": "https://www.youtube.com/watch?v=CJgkNPtRwGU",
+          "views": 54,
+          "published_at": "2026-12-23T15:00:22Z"
+        },
+        {
+          "id": "YmM4rj3tVqw",
+          "title": "ChatGPT for Financial Services: 50.9% on banking tasks",
+          "channel": "Northernaut AI",
+          "url": "https://www.youtube.com/watch?v=YmM4rj3tVqw",
+          "views": 24,
+          "published_at": "2026-12-22T22:16:56Z"
         }
       ],
       "official_videos": [
@@ -329,17 +345,17 @@
           "title": "What's new in ChatGPT for Financial Services",
           "channel": "OpenAI",
           "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-          "views": 201581,
+          "views": 235386,
           "published_at": "2026-12-22T19:47:14Z"
         }
       ],
-      "strength": 0.129,
-      "gap_score": 66,
+      "strength": 0.124,
+      "gap_score": 67,
       "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
-      "count_is_minimum": true,
+      "count_is_minimum": false,
       "queries_used": [
         "chatgpt for financial services",
         "gpt-6.3 astra finance"
@@ -350,8 +366,8 @@
     },
     {
       "story_id": "openai-gpt-6-3-sol-luna-rumour",
-      "video_count": 11,
-      "total_views": 3119,
+      "video_count": 10,
+      "total_views": 6721,
       "newest_video_at": "2026-12-23T20:00:09Z",
       "top_videos": [
         {
@@ -359,70 +375,131 @@
           "title": "免费 AI 和付费 AI 差多少？Sonnet 5.6 对 Opus 5.6、GPT-6.3 Astra、GPT-6.2 Sol",
           "channel": "与 AI 共进化",
           "url": "https://www.youtube.com/watch?v=xGU5lEupBw4",
-          "views": 2392,
+          "views": 3126,
           "published_at": "2026-12-23T13:54:12Z"
         },
         {
-          "id": "zDGV239R3FE",
-          "title": "GPT 6.3 Astra, Claude haiku 5.5, Gemini4 Hydrogen, GPT 6 Luna for FREE",
-          "channel": "Ali Raza AX",
-          "url": "https://www.youtube.com/watch?v=zDGV239R3FE",
-          "views": 216,
-          "published_at": "2026-12-22T05:47:39Z"
+          "id": "77uzHi8rBdw",
+          "title": "Use GPT-6.3 Astra & 6.2 Sol for FREE! (VS Code + Killo Setup)",
+          "channel": "BuildWithAI",
+          "url": "https://www.youtube.com/watch?v=77uzHi8rBdw",
+          "views": 3049,
+          "published_at": "2026-12-23T11:30:01Z"
         },
         {
-          "id": "Nk-5tYPEjys",
-          "title": "کدام GPT را انتخاب کنیم؟ Luna، Terra، Sol یا Astra؟ #Shorts",
-          "channel": "mohammad kaveh",
-          "url": "https://www.youtube.com/watch?v=Nk-5tYPEjys",
-          "views": 121,
-          "published_at": "2026-12-22T13:06:45Z"
-        },
-        {
-          "id": "1barFZhT7Qs",
-          "title": "GPT-6.3 Astra vs GPT-6 Luna: 80x the price, and it shows",
-          "channel": "Clash of AI",
-          "url": "https://www.youtube.com/watch?v=1barFZhT7Qs",
-          "views": 105,
-          "published_at": "2026-12-22T16:00:25Z"
+          "id": "uIyRZm8e2co",
+          "title": "GPT-6.3 Astra vs GPT-6.2 Sol: 340 Customers, 93 Walked Out",
+          "channel": "Robodrom AI",
+          "url": "https://www.youtube.com/watch?v=uIyRZm8e2co",
+          "views": 195,
+          "published_at": "2026-12-22T16:00:11Z"
         },
         {
           "id": "82XVvR7oqJc",
           "title": "4 GPT-6 Models Compared for AI OCR: Luna, Terra, Sol & Astra – Which One Should You Choose?",
           "channel": "Tech Expert Tutorials",
           "url": "https://www.youtube.com/watch?v=82XVvR7oqJc",
-          "views": 93,
+          "views": 122,
           "published_at": "2026-12-22T12:00:19Z"
+        },
+        {
+          "id": "KECyudMGnX8",
+          "title": "OpenAI GPT-6.3 Astra vs Sol vs Luna Explained in 12 Seconds #aiagents #chatgpt #ai",
+          "channel": "Headron",
+          "url": "https://www.youtube.com/watch?v=KECyudMGnX8",
+          "views": 97,
+          "published_at": "2026-12-22T01:44:15Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.147,
-      "gap_score": 55,
+      "strength": 0.192,
+      "gap_score": 53,
       "gap_level": "open",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": false,
       "queries_used": [
-        "gpt-6.3 sol",
-        "gpt-6.3 luna"
+        "gpt-6.3 sol"
       ],
       "searched_since": "2026-12-21T11:37:57Z",
       "low_confidence": false,
       "on_my_channel": false
     },
     {
+      "story_id": "deepseek-v4-1-flash-12gb-gpu",
+      "video_count": 7,
+      "total_views": 15512,
+      "newest_video_at": "2026-12-24T12:27:04Z",
+      "top_videos": [
+        {
+          "id": "BQs79brAD2A",
+          "title": "5 倍加速，12GB 显卡就能跑！DeepSeek-V4.1-Flash-1214 Strata版 AI 大模型一键本地部署｜ 7480 亿参数，100 万上下文，支持图片识别！",
+          "channel": "X超哥",
+          "url": "https://www.youtube.com/watch?v=BQs79brAD2A",
+          "views": 5303,
+          "published_at": "2026-12-24T00:00:21Z"
+        },
+        {
+          "id": "xm3dWI22i6s",
+          "title": "Running Native 552B DeepSeek V4.1 Flash 1214: 12GB 3060 vs Dual-GPU 256GB vs 512GB Zero-SSD",
+          "channel": "FridayAI",
+          "url": "https://www.youtube.com/watch?v=xm3dWI22i6s",
+          "views": 3985,
+          "published_at": "2026-12-22T12:00:26Z"
+        },
+        {
+          "id": "_ut78cHmYg8",
+          "title": "【Strata 0.2.40】DeepSeek V4.1 Flash 1214が復活｜VRAM 12GBのグラボで動く仕組みと速さ・必要なSSDとメモリ【ゆっくり解説】",
+          "channel": "カピバラAIニュース速報【ゆっくり解説】",
+          "url": "https://www.youtube.com/watch?v=_ut78cHmYg8",
+          "views": 3367,
+          "published_at": "2026-12-23T03:31:32Z"
+        },
+        {
+          "id": "ypnovfFX_As",
+          "title": "Strata 重磅更新！性能暴涨，RTX 3060 竟反超 4090？12GB 显存也能跑 DeepSeek-V4.1-Flash-1214，实测揭晓真相！| 零度解说",
+          "channel": "零度解说",
+          "url": "https://www.youtube.com/watch?v=ypnovfFX_As",
+          "views": 2645,
+          "published_at": "2026-12-24T12:27:04Z"
+        },
+        {
+          "id": "RRA94yKnNk8",
+          "title": "DeepSeek V4.1 Flash 1214, Opus 5.5와 코딩 평가에서 엇갈린 결과 #Shorts",
+          "channel": "모노로그",
+          "url": "https://www.youtube.com/watch?v=RRA94yKnNk8",
+          "views": 155,
+          "published_at": "2026-12-22T03:30:18Z"
+        }
+      ],
+      "official_videos": [],
+      "strength": 0.28,
+      "gap_score": 48,
+      "gap_level": "narrow",
+      "checked_at": "2026-12-24T13:12:37Z",
+      "stale": false,
+      "note": null,
+      "count_is_minimum": false,
+      "queries_used": [
+        "deepseek v4.1 flash 12gb"
+      ],
+      "searched_since": "2026-12-20T22:42:41Z",
+      "low_confidence": false,
+      "on_my_channel": false
+    },
+    {
       "story_id": "claude-code-to-antigravity",
-      "video_count": 26,
-      "total_views": 14961,
-      "newest_video_at": "2026-12-23T21:00:23Z",
+      "video_count": 31,
+      "total_views": 22465,
+      "newest_video_at": "2026-12-24T12:40:06Z",
       "top_videos": [
         {
           "id": "fNANSWXFi_c",
           "title": "AI Agents Rooms are CRAZY! (Claude Code + Antigravity, Free & Open Source)",
           "channel": "AICodeKing",
           "url": "https://www.youtube.com/watch?v=fNANSWXFi_c",
-          "views": 4556,
+          "views": 5540,
           "published_at": "2026-12-23T10:19:39Z"
         },
         {
@@ -430,39 +507,39 @@
           "title": "再见 Claude Code！一键接入 Antigravity",
           "channel": "AI智见录",
           "url": "https://www.youtube.com/watch?v=jQuYR9WUJSA",
-          "views": 3466,
+          "views": 5137,
           "published_at": "2026-12-23T11:41:03Z"
-        },
-        {
-          "id": "hIfcJtuncxg",
-          "title": "Claude Code took 4x the tokens of Antigravity",
-          "channel": "Robert Ta",
-          "url": "https://www.youtube.com/watch?v=hIfcJtuncxg",
-          "views": 2311,
-          "published_at": "2026-12-20T18:11:39Z"
         },
         {
           "id": "QlVMKKBOtfs",
           "title": "Claude Code ₹2000 vs Antigravity ₹0! Edit Reels FREE with Google Antigravity in 4 Steps! #freeai",
           "channel": "Kushal Arora",
           "url": "https://www.youtube.com/watch?v=QlVMKKBOtfs",
-          "views": 2200,
+          "views": 2364,
           "published_at": "2026-12-20T19:08:55Z"
+        },
+        {
+          "id": "hIfcJtuncxg",
+          "title": "Claude Code took 4x the tokens of Antigravity",
+          "channel": "Robert Ta",
+          "url": "https://www.youtube.com/watch?v=hIfcJtuncxg",
+          "views": 2111,
+          "published_at": "2026-12-20T18:11:39Z"
         },
         {
           "id": "phEPS1f7itU",
           "title": "Claude Code vs Codex vs Antigravity: Same Job, 3 Agents | The Build Club · Film 47",
           "channel": "AI Systems Decoded",
           "url": "https://www.youtube.com/watch?v=phEPS1f7itU",
-          "views": 1157,
+          "views": 2105,
           "published_at": "2026-12-22T02:00:36Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.37,
-      "gap_score": 42,
+      "strength": 0.485,
+      "gap_score": 35,
       "gap_level": "narrow",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": true,
@@ -474,80 +551,25 @@
       "on_my_channel": false
     },
     {
-      "story_id": "deepseek-v4-1-flash-12gb-gpu",
-      "video_count": 19,
-      "total_views": 38281,
-      "newest_video_at": "2026-12-23T13:24:01Z",
-      "top_videos": [
-        {
-          "id": "R1dqfT0EhfQ",
-          "title": "DeepSeek V4.1 Flash 1214 on AMD Ryzen AI Halo with 192GB | Gufo, Loom and DwarfStar",
-          "channel": "Donato Capitella",
-          "url": "https://www.youtube.com/watch?v=R1dqfT0EhfQ",
-          "views": 19671,
-          "published_at": "2026-12-21T20:06:27Z"
-        },
-        {
-          "id": "zYX5XedXdRg",
-          "title": "How to Run a 250GB AI Model on a 24GB GPU #deepseek #rtx4090 #ai",
-          "channel": "Better Stack",
-          "url": "https://www.youtube.com/watch?v=zYX5XedXdRg",
-          "views": 8304,
-          "published_at": "2026-12-21T21:00:37Z"
-        },
-        {
-          "id": "xm3dWI22i6s",
-          "title": "Running Native 552B DeepSeek V4.1 Flash 1214: 12GB 3060 vs Dual-GPU 256GB vs 512GB Zero-SSD",
-          "channel": "FridayAI",
-          "url": "https://www.youtube.com/watch?v=xm3dWI22i6s",
-          "views": 3178,
-          "published_at": "2026-12-22T12:00:26Z"
-        },
-        {
-          "id": "_ut78cHmYg8",
-          "title": "【Strata 0.2.40】DeepSeek V4.1 Flash 1214が復活｜VRAM 12GBのグラボで動く仕組みと速さ・必要なSSDとメモリ【ゆっくり解説】",
-          "channel": "カピバラAIニュース速報【ゆっくり解説】",
-          "url": "https://www.youtube.com/watch?v=_ut78cHmYg8",
-          "views": 3028,
-          "published_at": "2026-12-23T03:31:32Z"
-        },
-        {
-          "id": "h8J9yLRY2qY",
-          "title": "Mistral 5 Flash vs DeepSeek V4.1 Flash 1214 – 24 Visual Tests | AI Arena",
-          "channel": "Qosmic AI Arena",
-          "url": "https://www.youtube.com/watch?v=h8J9yLRY2qY",
-          "views": 2010,
-          "published_at": "2026-12-21T20:15:40Z"
-        }
-      ],
-      "official_videos": [],
-      "strength": 0.466,
-      "gap_score": 35,
-      "gap_level": "narrow",
-      "checked_at": "2026-12-23T23:12:38Z",
-      "stale": false,
-      "note": null,
-      "count_is_minimum": false,
-      "queries_used": [
-        "deepseek v4.1 flash 12gb",
-        "run deepseek v4.1 flash locally"
-      ],
-      "searched_since": "2026-12-20T22:42:41Z",
-      "low_confidence": false,
-      "on_my_channel": false
-    },
-    {
       "story_id": "xqc-claude-game-copy",
-      "video_count": 38,
-      "total_views": 116236,
-      "newest_video_at": "2026-12-23T22:53:30Z",
+      "video_count": 39,
+      "total_views": 147005,
+      "newest_video_at": "2026-12-24T12:19:05Z",
       "top_videos": [
+        {
+          "id": "2fDneVBsglc",
+          "title": "xQc Said He'd Feel Terrible. Then He Did It.",
+          "channel": "Celebrity Downfalls",
+          "url": "https://www.youtube.com/watch?v=2fDneVBsglc",
+          "views": 27740,
+          "published_at": "2026-12-23T16:00:13Z"
+        },
         {
           "id": "-dDFoEcbqsQ",
           "title": "\"Why is this guy mad?\" xQc responds after indie dev accuses him of copying a game with AI",
           "channel": "Stream Centric",
           "url": "https://www.youtube.com/watch?v=-dDFoEcbqsQ",
-          "views": 21741,
+          "views": 22987,
           "published_at": "2026-12-22T11:46:03Z"
         },
         {
@@ -555,39 +577,31 @@
           "title": "Indie Game Developers are PISSED OFF at xQc",
           "channel": "QNDZY",
           "url": "https://www.youtube.com/watch?v=pNp4XpfMtSc",
-          "views": 20691,
+          "views": 21915,
           "published_at": "2026-12-22T20:24:09Z"
-        },
-        {
-          "id": "EAeOduigA7c",
-          "title": "XQC ACCUSÉ DE COPIER UN JEU AVEC L’IA, IL RETROUVE CE POST SUR REDDIT",
-          "channel": "Psyhodelik",
-          "url": "https://www.youtube.com/watch?v=EAeOduigA7c",
-          "views": 10719,
-          "published_at": "2026-12-23T10:31:47Z"
         },
         {
           "id": "F7Kn4YAmUPc",
           "title": "xQc Cloned a Solo Dev's Game With AI Live | Basement to the Sky",
           "channel": "milkman69",
           "url": "https://www.youtube.com/watch?v=F7Kn4YAmUPc",
-          "views": 8170,
+          "views": 8956,
           "published_at": "2026-12-22T21:42:13Z"
         },
         {
-          "id": "FtW5ifV5rPc",
-          "title": "Indie Dev CALLS OUT xQc For Cloning His Game With AI...?!",
-          "channel": "Kazahana",
-          "url": "https://www.youtube.com/watch?v=FtW5ifV5rPc",
-          "views": 7777,
-          "published_at": "2026-12-22T16:28:55Z"
+          "id": "37CDkMv4jz4",
+          "title": "Streamer xQc Loved Basement to the Sky. Then He Cloned It With AI.",
+          "channel": "Quick Save",
+          "url": "https://www.youtube.com/watch?v=37CDkMv4jz4",
+          "views": 8907,
+          "published_at": "2026-12-23T11:00:04Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.753,
-      "gap_score": 19,
+      "strength": 0.786,
+      "gap_score": 16,
       "gap_level": "covered",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": true,
@@ -601,15 +615,15 @@
     {
       "story_id": "openai-gpt-ada-game-development",
       "video_count": 35,
-      "total_views": 650325,
-      "newest_video_at": "2026-12-23T19:55:38Z",
+      "total_views": 717733,
+      "newest_video_at": "2026-12-24T10:57:27Z",
       "top_videos": [
         {
           "id": "QQ_brzQK_IM",
           "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
           "channel": "BetterWay",
           "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
-          "views": 354892,
+          "views": 357129,
           "published_at": "2026-12-21T16:47:09Z"
         },
         {
@@ -617,7 +631,7 @@
           "title": "OpenAI GPT-Ada – 17 Crazy Things People Are Already Doing",
           "channel": "JavaScript King",
           "url": "https://www.youtube.com/watch?v=I8qJ2ecP1Uo",
-          "views": 92112,
+          "views": 97825,
           "published_at": "2026-12-22T14:25:04Z"
         },
         {
@@ -625,7 +639,7 @@
           "title": "GPT-Ada | #1 for Code to Video on Higgsfield Arena",
           "channel": "Higgsfield AI",
           "url": "https://www.youtube.com/watch?v=gdy1ziOBVvQ",
-          "views": 69738,
+          "views": 76598,
           "published_at": "2026-12-21T23:27:35Z"
         },
         {
@@ -633,23 +647,23 @@
           "title": "Claude Opus 5.6 Is Finally Out!! Opus vs OpenAI’s GPT-Ada is next level",
           "channel": "Noetic | AI",
           "url": "https://www.youtube.com/watch?v=WL5ZfSO9irA",
-          "views": 35171,
+          "views": 38719,
           "published_at": "2026-12-23T00:25:47Z"
         },
         {
-          "id": "yj5XC_OWgg8",
-          "title": "GPT-Ada just dropped... it's absolutely INSANE",
-          "channel": "Nikandr Surkov",
-          "url": "https://www.youtube.com/watch?v=yj5XC_OWgg8",
-          "views": 21029,
-          "published_at": "2026-12-22T05:20:32Z"
+          "id": "8hgptynuL7Q",
+          "title": "OpenAI SOLVED AI Game Development? (GPT-Ada)",
+          "channel": "Code Monkey",
+          "url": "https://www.youtube.com/watch?v=8hgptynuL7Q",
+          "views": 35981,
+          "published_at": "2026-12-23T19:55:08Z"
         }
       ],
       "official_videos": [],
       "strength": 0.909,
       "gap_score": 7,
       "gap_level": "covered",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": true,
@@ -662,16 +676,16 @@
     },
     {
       "story_id": "claude-3d-builds-beta",
-      "video_count": 45,
-      "total_views": 1109708,
-      "newest_video_at": "2026-12-23T22:19:33Z",
+      "video_count": 48,
+      "total_views": 1463636,
+      "newest_video_at": "2026-12-24T11:35:16Z",
       "top_videos": [
         {
           "id": "IVl_aaBqCnU",
           "title": "Anthropic Just Launched Claude 3D Builds (Everything You Need to Know)",
           "channel": "Bart Slodyczka",
           "url": "https://www.youtube.com/watch?v=IVl_aaBqCnU",
-          "views": 617750,
+          "views": 710641,
           "published_at": "2026-12-22T08:20:26Z"
         },
         {
@@ -679,7 +693,7 @@
           "title": "Claude just launched 3D Builds!",
           "channel": "Roberto Nickson",
           "url": "https://www.youtube.com/watch?v=iGMdqJ69whc",
-          "views": 189391,
+          "views": 268455,
           "published_at": "2026-12-21T19:54:58Z"
         },
         {
@@ -687,31 +701,31 @@
           "title": "Claude 3D Builds Is Here: No CAD Software Required!",
           "channel": "DraftID",
           "url": "https://www.youtube.com/watch?v=CFPYDmrS4f4",
-          "views": 60335,
+          "views": 70725,
           "published_at": "2026-12-22T09:14:45Z"
+        },
+        {
+          "id": "7kM3cBEQQS4",
+          "title": "Anthropic Just Dropped Claude 3D Builds (Explained)",
+          "channel": "Bart Slodyczka",
+          "url": "https://www.youtube.com/watch?v=7kM3cBEQQS4",
+          "views": 60655,
+          "published_at": "2026-12-22T23:52:19Z"
         },
         {
           "id": "JAK_xEmRack",
           "title": "Opus 5.6 + 3D Builds Just Reinvented Web Design (Full Breakdown)",
           "channel": "Chase AI",
           "url": "https://www.youtube.com/watch?v=JAK_xEmRack",
-          "views": 46668,
+          "views": 60248,
           "published_at": "2026-12-23T02:55:56Z"
-        },
-        {
-          "id": "YqgWfLtSefw",
-          "title": "Oprócz nowego Opusa 5.6 mamy 3D Builds ! I to jest szok jak działa ! #claude #3D #Cad #ai #premiera",
-          "channel": "poCADuchy",
-          "url": "https://www.youtube.com/watch?v=YqgWfLtSefw",
-          "views": 36802,
-          "published_at": "2026-12-22T13:30:44Z"
         }
       ],
       "official_videos": [],
-      "strength": 0.949,
-      "gap_score": 4,
+      "strength": 0.962,
+      "gap_score": 3,
       "gap_level": "covered",
-      "checked_at": "2026-12-23T23:12:38Z",
+      "checked_at": "2026-12-24T13:12:37Z",
       "stale": false,
       "note": null,
       "count_is_minimum": true,

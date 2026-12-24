@@ -1,76 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:13:02.238Z",
+  "generated_at": "2026-12-24T13:12:57.758Z",
   "packs": [
-    {
-      "story_id": "ai-executives-hiring-psychics",
-      "video": {
-        "title": "Are AI Executives Really Hiring Psychics? What the Report Says",
-        "thumbnail_text": "WITCHES IN AI?",
-        "hook": "You may have seen the posts saying OpenAI and Meta executives are hiring witches. There's a real Business Insider report behind them, but it proves less than the posts claim. Here's who is claiming what, and what isn't confirmed."
-      },
-      "short_script": {
-        "text": "Are AI executives hiring witches? Not so fast. The story comes from Business Insider. Astrologers and psychics told it they have clients at big tech companies, including OpenAI and Meta. But the companies haven't confirmed it. And when OpenAI's Sam Altman was asked, he wondered if it was fake news. So treat it as a claim, not a fact. Before you share a wild AI story, find the original report first.",
-        "seconds": 27
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "Are AI executives hiring psychics?",
-            "body": "The posts are everywhere. Here's what the reporting supports, and what it doesn't."
-          },
-          {
-            "heading": "Where it comes from",
-            "body": "A Business Insider report, picked up by other sites and then by large X accounts."
-          },
-          {
-            "heading": "Who is making the claim",
-            "body": "Mostly the astrologers and psychics themselves. They say they have clients at big tech companies."
-          },
-          {
-            "heading": "What isn't shown",
-            "body": "TechStartups says the reporting doesn't establish that senior OpenAI or Meta executives personally hire witches."
-          },
-          {
-            "heading": "What the companies say",
-            "body": "Digital Trends says none of them have publicly confirmed it. Sam Altman asked, \"is this fake news?\""
-          },
-          {
-            "heading": "Before you share a story like this",
-            "body": "Find the first report. Check who is speaking. Look for a reply from the company."
-          }
-        ]
-      },
-      "x_post": "The \"AI executives are hiring witches\" story is thinner than the posts suggest.\n\nIt traces back to a Business Insider report. Much of it rests on what psychics say about their own clients.\n\nThe companies haven't confirmed it. Sam Altman's reply: \"is this fake news?\"",
-      "sources": [
-        "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-        "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/"
-      ],
-      "confidence": "reported",
-      "facts": [
-        {
-          "claim": "The reporting has a clear limit.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "The reporting does not establish that senior executives at OpenAI or Meta personally hire witches"
-        },
-        {
-          "claim": "Sam Altman questioned the story.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "is this fake news? is there actually an AI company inviting in astrologers?"
-        },
-        {
-          "claim": "The companies have not confirmed it.",
-          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/",
-          "quote": "None of the companies have publicly confirmed the reported arrangements"
-        },
-        {
-          "claim": "Business Insider is the original source, quoting practitioners.",
-          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
-          "quote": "The tech bros are hiring witches"
-        }
-      ],
-      "written_at": "2026-12-23T14:41:35.093Z",
-      "story_key": "a4d6ea9dbaf7"
-    },
     {
       "story_id": "mistral-discovery",
       "video": {
@@ -215,6 +145,85 @@
       "story_key": "8260af78d929"
     },
     {
+      "story_id": "qwen-reasoning-core-experiment",
+      "video": {
+        "title": "They Removed 97% of a Qwen Model's Expert Neurons. It Still Works?",
+        "thumbnail_text": "97% REMOVED",
+        "hook": "@shonuudle on X says they removed about 97% of the expert neurons from an AI model, and it can still work through problems. If that holds up, smaller AI could run on ordinary computers. Here's what they did, and why it's too early to celebrate."
+      },
+      "short_script": {
+        "text": "What if most of an AI model is just memory? @shonuudle on X says they removed about 97% of the expert neurons in a Qwen model. They kept the parts that help it think. They say it forgets trivia, but it can still use a calculator to catch its own mistakes. It's early, rough work, with no standard test scores yet. So don't switch tools over this. Just remember the idea.",
+        "seconds": 28
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "Is most of an AI just memory?",
+            "body": "@shonuudle thinks it might be, and tried cutting the memory out of a Qwen model."
+          },
+          {
+            "heading": "What they say they did",
+            "body": "@shonuudle says they removed about 97% of its expert neurons, with no retraining."
+          },
+          {
+            "heading": "What are expert neurons?",
+            "body": "Some models are split into many small specialists. Only a few of them work on each word."
+          },
+          {
+            "heading": "What it lost",
+            "body": "Trivia, by their account. Asked for a random capital city, it says \"I don't know\"."
+          },
+          {
+            "heading": "What it kept",
+            "body": "They say it uses a calculator to catch its own bad mental math."
+          },
+          {
+            "heading": "Why to be careful",
+            "body": "The author calls it early and rough, and there are no standard benchmark scores yet."
+          },
+          {
+            "heading": "Why it could matter",
+            "body": "If others can repeat it, useful AI might need far less computer. Follow it, but don't plan around it."
+          }
+        ]
+      },
+      "x_post": "@shonuudle says they removed about 97% of the expert neurons from a 35B Qwen model, with no retraining, and it can still reason.\n\nIt forgets trivia, by their account.\n\nIt's early work with no standard benchmark scores yet, so treat it as an idea to watch, not a result.",
+      "sources": [
+        "https://x.com/shonuudle/status/2135200646123209096",
+        "https://xerj.org/science/reasoning-core-qwen-moe-pruning"
+      ],
+      "confidence": "reported",
+      "facts": [
+        {
+          "claim": "What the team says it removed.",
+          "source": "https://x.com/shonuudle/status/2135200646123209096",
+          "quote": "We carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think."
+        },
+        {
+          "claim": "It forgets trivia.",
+          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+          "quote": "Down under 3B params, it forgets trivia. Ask a random capital and it says 'I don't know' instead of making something up."
+        },
+        {
+          "claim": "It uses a calculator.",
+          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+          "quote": "it uses a calculator to catch its own bad mental math and opens tool manuals when stuck."
+        },
+        {
+          "claim": "There are no standard scores.",
+          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+          "quote": "No standard public benchmark scores for the core appear in the thread."
+        },
+        {
+          "claim": "The author's own caution.",
+          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+          "quote": "still super early and rough"
+        }
+      ],
+      "written_at": "2026-12-23T14:41:35.093Z",
+      "story_key": "628190a588b7"
+    },
+    {
       "story_id": "slop-sans-font",
       "video": {
         "title": "Slop Sans: The Font That Underlines AI Clichés as You Type",
@@ -304,83 +313,74 @@
       "story_key": "77f1ac6dd3bc"
     },
     {
-      "story_id": "qwen-reasoning-core-experiment",
+      "story_id": "ai-executives-hiring-psychics",
       "video": {
-        "title": "They Removed 97% of a Qwen Model's Expert Neurons. It Still Works?",
-        "thumbnail_text": "97% REMOVED",
-        "hook": "@shonuudle on X says they removed about 97% of the expert neurons from an AI model, and it can still work through problems. If that holds up, smaller AI could run on ordinary computers. Here's what they did, and why it's too early to celebrate."
+        "title": "Are AI Executives Really Hiring Psychics? What the Report Says",
+        "thumbnail_text": "WITCHES IN AI?",
+        "hook": "You may have seen the posts saying OpenAI and Meta executives are hiring witches. There's a real Business Insider report behind them, but it proves less than the posts claim. Here's who is claiming what, and what isn't confirmed."
       },
       "short_script": {
-        "text": "What if most of an AI model is just memory? @shonuudle on X says they removed about 97% of the expert neurons in a Qwen model. They kept the parts that help it think. They say it forgets trivia, but it can still use a calculator to catch its own mistakes. It's early, rough work, with no standard test scores yet. So don't switch tools over this. Just remember the idea.",
-        "seconds": 28
+        "text": "Are AI executives hiring witches? Not so fast. The story comes from Business Insider. Astrologers and psychics told it they have clients at big tech companies, including OpenAI and Meta. But the companies haven't confirmed it. And when OpenAI's Sam Altman was asked, he wondered if it was fake news. So treat it as a claim, not a fact. Before you share a wild AI story, find the original report first.",
+        "seconds": 27
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Is most of an AI just memory?",
-            "body": "@shonuudle thinks it might be, and tried cutting the memory out of a Qwen model."
+            "heading": "Are AI executives hiring psychics?",
+            "body": "The posts are everywhere. Here's what the reporting supports, and what it doesn't."
           },
           {
-            "heading": "What they say they did",
-            "body": "@shonuudle says they removed about 97% of its expert neurons, with no retraining."
+            "heading": "Where it comes from",
+            "body": "A Business Insider report, picked up by other sites and then by large X accounts."
           },
           {
-            "heading": "What are expert neurons?",
-            "body": "Some models are split into many small specialists. Only a few of them work on each word."
+            "heading": "Who is making the claim",
+            "body": "Mostly the astrologers and psychics themselves. They say they have clients at big tech companies."
           },
           {
-            "heading": "What it lost",
-            "body": "Trivia, by their account. Asked for a random capital city, it says \"I don't know\"."
+            "heading": "What isn't shown",
+            "body": "TechStartups says the reporting doesn't establish that senior OpenAI or Meta executives personally hire witches."
           },
           {
-            "heading": "What it kept",
-            "body": "They say it uses a calculator to catch its own bad mental math."
+            "heading": "What the companies say",
+            "body": "Digital Trends says none of them have publicly confirmed it. Sam Altman asked, \"is this fake news?\""
           },
           {
-            "heading": "Why to be careful",
-            "body": "The author calls it early and rough, and there are no standard benchmark scores yet."
-          },
-          {
-            "heading": "Why it could matter",
-            "body": "If others can repeat it, useful AI might need far less computer. Follow it, but don't plan around it."
+            "heading": "Before you share a story like this",
+            "body": "Find the first report. Check who is speaking. Look for a reply from the company."
           }
         ]
       },
-      "x_post": "@shonuudle says they removed about 97% of the expert neurons from a 35B Qwen model, with no retraining, and it can still reason.\n\nIt forgets trivia, by their account.\n\nIt's early work with no standard benchmark scores yet, so treat it as an idea to watch, not a result.",
+      "x_post": "The \"AI executives are hiring witches\" story is thinner than the posts suggest.\n\nIt traces back to a Business Insider report. Much of it rests on what psychics say about their own clients.\n\nThe companies haven't confirmed it. Sam Altman's reply: \"is this fake news?\"",
       "sources": [
-        "https://x.com/shonuudle/status/2135200646123209096",
-        "https://xerj.org/science/reasoning-core-qwen-moe-pruning"
+        "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
+        "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/"
       ],
       "confidence": "reported",
       "facts": [
         {
-          "claim": "What the team says it removed.",
-          "source": "https://x.com/shonuudle/status/2135200646123209096",
-          "quote": "We carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think."
+          "claim": "The reporting has a clear limit.",
+          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
+          "quote": "The reporting does not establish that senior executives at OpenAI or Meta personally hire witches"
         },
         {
-          "claim": "It forgets trivia.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "Down under 3B params, it forgets trivia. Ask a random capital and it says 'I don't know' instead of making something up."
+          "claim": "Sam Altman questioned the story.",
+          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
+          "quote": "is this fake news? is there actually an AI company inviting in astrologers?"
         },
         {
-          "claim": "It uses a calculator.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "it uses a calculator to catch its own bad mental math and opens tool manuals when stuck."
+          "claim": "The companies have not confirmed it.",
+          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/",
+          "quote": "None of the companies have publicly confirmed the reported arrangements"
         },
         {
-          "claim": "There are no standard scores.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "No standard public benchmark scores for the core appear in the thread."
-        },
-        {
-          "claim": "The author's own caution.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "still super early and rough"
+          "claim": "Business Insider is the original source, quoting practitioners.",
+          "source": "https://techstartups.com/2026/12/22/executives-at-openai-meta-are-reportedly-hiring-witches-astrologers-and-psychics-for-business-guidance-amid-the-ai-race/",
+          "quote": "The tech bros are hiring witches"
         }
       ],
       "written_at": "2026-12-23T14:41:35.093Z",
-      "story_key": "628190a588b7"
+      "story_key": "a4d6ea9dbaf7"
     }
   ]
 }
