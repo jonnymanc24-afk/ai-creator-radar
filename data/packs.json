@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:13:31.327Z",
+  "generated_at": "2026-12-25T13:13:12.118Z",
   "packs": [
     {
       "story_id": "mistral-discovery",
@@ -74,75 +74,6 @@
       ],
       "written_at": "2026-12-23T14:41:35.093Z",
       "story_key": "4050fdc2f5f9"
-    },
-    {
-      "story_id": "claude-artifacts-camera-microphone",
-      "video": {
-        "title": "Claude Artifacts Can Now See and Hear You. What to Build First",
-        "thumbnail_text": "IT CAN SEE YOU",
-        "hook": "The small apps you make inside Claude can now use your camera and microphone. That means apps that follow your hands, answer your voice or react to music. Here's how it works, what to build first, and the permission to check."
-      },
-      "short_script": {
-        "text": "Claude can now build apps that see and hear you. They're called artifacts, small apps Claude makes inside your chat. Now they can use your camera and your microphone. So you could ask for a game you steer by moving, or lights that react to music. Each app has to ask you first. It works on the web and on desktop. Try this: ask Claude for a drawing app you control with your hand.",
-        "seconds": 28
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "Claude apps can now see and hear",
-            "body": "Artifacts, the small apps Claude builds in a chat, can use your camera and microphone."
-          },
-          {
-            "heading": "What that makes possible",
-            "body": "Apps that follow your movement, respond to your voice or react to music."
-          },
-          {
-            "heading": "Where it works",
-            "body": "Web and desktop, on all plans. Enterprise teams have to opt in first."
-          },
-          {
-            "heading": "You stay in control",
-            "body": "Each artifact asks for access first. If you don't know who made it, say no."
-          },
-          {
-            "heading": "Idea: hands-free timer",
-            "body": "Ask for a kitchen timer you start and stop with your voice."
-          },
-          {
-            "heading": "Idea: music visuals",
-            "body": "Ask for shapes that move with whatever song is playing in the room."
-          },
-          {
-            "heading": "Try it now",
-            "body": "Open Claude and type: build an artifact that lets me draw by moving my hand on camera."
-          }
-        ]
-      },
-      "x_post": "Claude artifacts can now use your camera and microphone.\n\nThat opens up apps that follow your movement, respond to your voice or react to music.\n\nEach one asks for access first. It's on web and desktop for all plans, and Enterprise has to opt in.",
-      "sources": [
-        "https://x.com/ClaudeDevs/status/2135482569533657371",
-        "https://emergent.fm/news/628"
-      ],
-      "confidence": "confirmed",
-      "facts": [
-        {
-          "claim": "What artifacts can now do.",
-          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
-          "quote": "Build apps that follow your movement, respond to your voice, react to music, and more."
-        },
-        {
-          "claim": "Permission, platforms and plans.",
-          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
-          "quote": "Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise)."
-        },
-        {
-          "claim": "A news site reports the same.",
-          "source": "https://emergent.fm/news/628",
-          "quote": "Claude artifacts can now use your camera and microphone on web and desktop"
-        }
-      ],
-      "written_at": "2026-12-23T14:41:35.093Z",
-      "story_key": "8260af78d929"
     },
     {
       "story_id": "qwen-reasoning-core-experiment",
@@ -222,6 +153,75 @@
       ],
       "written_at": "2026-12-23T14:41:35.093Z",
       "story_key": "628190a588b7"
+    },
+    {
+      "story_id": "claude-artifacts-camera-microphone",
+      "video": {
+        "title": "Claude Artifacts Can Now See and Hear You. What to Build First",
+        "thumbnail_text": "IT CAN SEE YOU",
+        "hook": "The small apps you make inside Claude can now use your camera and microphone. That means apps that follow your hands, answer your voice or react to music. Here's how it works, what to build first, and the permission to check."
+      },
+      "short_script": {
+        "text": "Claude can now build apps that see and hear you. They're called artifacts, small apps Claude makes inside your chat. Now they can use your camera and your microphone. So you could ask for a game you steer by moving, or lights that react to music. Each app has to ask you first. It works on the web and on desktop. Try this: ask Claude for a drawing app you control with your hand.",
+        "seconds": 28
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "Claude apps can now see and hear",
+            "body": "Artifacts, the small apps Claude builds in a chat, can use your camera and microphone."
+          },
+          {
+            "heading": "What that makes possible",
+            "body": "Apps that follow your movement, respond to your voice or react to music."
+          },
+          {
+            "heading": "Where it works",
+            "body": "Web and desktop, on all plans. Enterprise teams have to opt in first."
+          },
+          {
+            "heading": "You stay in control",
+            "body": "Each artifact asks for access first. If you don't know who made it, say no."
+          },
+          {
+            "heading": "Idea: hands-free timer",
+            "body": "Ask for a kitchen timer you start and stop with your voice."
+          },
+          {
+            "heading": "Idea: music visuals",
+            "body": "Ask for shapes that move with whatever song is playing in the room."
+          },
+          {
+            "heading": "Try it now",
+            "body": "Open Claude and type: build an artifact that lets me draw by moving my hand on camera."
+          }
+        ]
+      },
+      "x_post": "Claude artifacts can now use your camera and microphone.\n\nThat opens up apps that follow your movement, respond to your voice or react to music.\n\nEach one asks for access first. It's on web and desktop for all plans, and Enterprise has to opt in.",
+      "sources": [
+        "https://x.com/ClaudeDevs/status/2135482569533657371",
+        "https://emergent.fm/news/628"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "What artifacts can now do.",
+          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
+          "quote": "Build apps that follow your movement, respond to your voice, react to music, and more."
+        },
+        {
+          "claim": "Permission, platforms and plans.",
+          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
+          "quote": "Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise)."
+        },
+        {
+          "claim": "A news site reports the same.",
+          "source": "https://emergent.fm/news/628",
+          "quote": "Claude artifacts can now use your camera and microphone on web and desktop"
+        }
+      ],
+      "written_at": "2026-12-23T14:41:35.093Z",
+      "story_key": "8260af78d929"
     },
     {
       "story_id": "slop-sans-font",

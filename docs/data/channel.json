@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T23:12:39Z",
+  "generated_at": "2026-12-25T13:12:46Z",
   "channel": {
     "id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
     "title": "Chase AI",
     "handle": "@chase-h-ai",
     "is_example": true,
     "subscribers": 203000,
-    "total_views": 24585305,
+    "total_views": 24631866,
     "video_count": 853
   },
   "baseline": {
     "method": "Median views of up to 30 recent videos at least 7 days old. Shorts are compared only with Shorts.",
-    "median_views": 83992,
+    "median_views": 90236,
     "sample_size": 30,
-    "shorts_median_views": 17776,
+    "shorts_median_views": 14392,
     "shorts_sample_size": 30
   },
   "latest_videos": [
@@ -22,11 +22,11 @@
       "title": "If You Want To Edit With Claude, You Must Do This",
       "url": "https://www.youtube.com/watch?v=0oe__zdxjPc",
       "published_at": "2026-12-24T23:00:28Z",
-      "views": 27,
-      "likes": 8,
-      "comments": 0,
+      "views": 3593,
+      "likes": 167,
+      "comments": 3,
       "format": "short",
-      "vs_usual": 0.0,
+      "vs_usual": 0.25,
       "still_growing": true
     },
     {
@@ -34,11 +34,11 @@
       "title": "Building A Claude OS Is Easy (6 Steps)",
       "url": "https://www.youtube.com/watch?v=8_h3-uCBicQ",
       "published_at": "2026-12-24T21:30:17Z",
-      "views": 464,
-      "likes": 28,
-      "comments": 2,
+      "views": 7856,
+      "likes": 298,
+      "comments": 3,
       "format": "short",
-      "vs_usual": 0.03,
+      "vs_usual": 0.55,
       "still_growing": true
     },
     {
@@ -46,11 +46,11 @@
       "title": "I Blind Tested The World's BEST AI Models",
       "url": "https://www.youtube.com/watch?v=sJKr_hRTdeg",
       "published_at": "2026-12-23T17:46:57Z",
-      "views": 57974,
-      "likes": 734,
-      "comments": 95,
+      "views": 69231,
+      "likes": 874,
+      "comments": 105,
       "format": "video",
-      "vs_usual": 0.69,
+      "vs_usual": 0.77,
       "still_growing": true
     },
     {
@@ -58,11 +58,11 @@
       "title": "Opus 5.6 + 3D Builds Just Reinvented Web Design (Full Breakdown)",
       "url": "https://www.youtube.com/watch?v=JAK_xEmRack",
       "published_at": "2026-12-23T02:55:56Z",
-      "views": 69162,
-      "likes": 817,
-      "comments": 34,
+      "views": 76955,
+      "likes": 872,
+      "comments": 35,
       "format": "video",
-      "vs_usual": 0.82,
+      "vs_usual": 0.85,
       "still_growing": true
     },
     {
@@ -70,11 +70,11 @@
       "title": "Databricks Unity Gateway | 8 ways to manage your company’s AI",
       "url": "https://www.youtube.com/watch?v=2fBcXePYLlY",
       "published_at": "2026-12-21T21:41:13Z",
-      "views": 1604,
-      "likes": 26,
+      "views": 1695,
+      "likes": 28,
       "comments": 0,
       "format": "short",
-      "vs_usual": 0.09,
+      "vs_usual": 0.12,
       "still_growing": true
     },
     {
@@ -82,11 +82,11 @@
       "title": "Watch This Before You Use Opus Again (Helium and DeepSeek Are LEGIT)",
       "url": "https://www.youtube.com/watch?v=dvOIp3YK4gQ",
       "published_at": "2026-12-21T04:28:45Z",
-      "views": 58336,
-      "likes": 579,
-      "comments": 133,
+      "views": 58623,
+      "likes": 583,
+      "comments": 134,
       "format": "video",
-      "vs_usual": 0.69,
+      "vs_usual": 0.65,
       "still_growing": true
     },
     {
@@ -94,11 +94,11 @@
       "title": "My content workflow that has gotten by over 600k followers",
       "url": "https://www.youtube.com/watch?v=RUkxpXMkdMI",
       "published_at": "2026-12-20T19:15:31Z",
-      "views": 8974,
-      "likes": 291,
+      "views": 9159,
+      "likes": 296,
       "comments": 5,
       "format": "short",
-      "vs_usual": 0.5,
+      "vs_usual": 0.64,
       "still_growing": true
     },
     {
@@ -106,11 +106,11 @@
       "title": "C++ Is The New AI Video Cheat Code?",
       "url": "https://www.youtube.com/watch?v=rcYnE0O5hZ8",
       "published_at": "2026-12-19T01:30:01Z",
-      "views": 13575,
-      "likes": 319,
+      "views": 13714,
+      "likes": 322,
       "comments": 6,
       "format": "short",
-      "vs_usual": 0.76,
+      "vs_usual": 0.95,
       "still_growing": true
     },
     {
@@ -118,35 +118,35 @@
       "title": "Run Your Own Uncensored AI Model Offline (Free)",
       "url": "https://www.youtube.com/watch?v=pbovLBYDz5c",
       "published_at": "2026-12-18T09:45:16Z",
-      "views": 6556,
+      "views": 6629,
       "likes": 174,
       "comments": 8,
       "format": "short",
-      "vs_usual": 0.37,
-      "still_growing": true
+      "vs_usual": 0.46,
+      "still_growing": false
     },
     {
       "id": "bs5dZr_g2NU",
       "title": "This NEW Prompting Technique Will Make You Better Than 99% of Claude Users",
       "url": "https://www.youtube.com/watch?v=bs5dZr_g2NU",
       "published_at": "2026-12-18T00:57:35Z",
-      "views": 95068,
-      "likes": 1566,
+      "views": 96324,
+      "likes": 1581,
       "comments": 91,
       "format": "video",
-      "vs_usual": 1.13,
-      "still_growing": true
+      "vs_usual": 1.07,
+      "still_growing": false
     },
     {
       "id": "40fRFV6Yu4A",
       "title": "Stop Using One AI at a Time (Do This Instead)",
       "url": "https://www.youtube.com/watch?v=40fRFV6Yu4A",
       "published_at": "2026-12-16T17:11:04Z",
-      "views": 71335,
-      "likes": 1092,
+      "views": 71918,
+      "likes": 1103,
       "comments": 82,
       "format": "video",
-      "vs_usual": 0.85,
+      "vs_usual": 0.8,
       "still_growing": false
     },
     {
@@ -154,11 +154,11 @@
       "title": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
       "url": "https://www.youtube.com/watch?v=rhnN-UX8SOc",
       "published_at": "2026-12-16T01:31:35Z",
-      "views": 251376,
-      "likes": 2258,
+      "views": 251950,
+      "likes": 2259,
       "comments": 223,
       "format": "video",
-      "vs_usual": 2.99,
+      "vs_usual": 2.79,
       "still_growing": false
     }
   ]
