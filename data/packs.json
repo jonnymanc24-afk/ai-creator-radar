@@ -1,85 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:12:58.337Z",
+  "generated_at": "2026-12-26T23:13:33.232Z",
   "packs": [
-    {
-      "story_id": "mistral-discovery",
-      "video": {
-        "title": "Mistral Discovery: What Open AI for Science Means for You",
-        "thumbnail_text": "SCIENCE, IN THE OPEN",
-        "hook": "Mistral has a new team building AI for scientists, and it promises to show its work. It also claims its smallest model solved hard math problems on a student laptop. Here's what that means, and who can skip it."
-      },
-      "short_script": {
-        "text": "Mistral has started a science team, and it plans to work in the open. It's called Mistral Discovery. The company says it will share its methods, its data and the steps its models took. Its partners include the physics lab CERN. Mistral also says its smallest model solved four hard math problems on a student laptop. That's its own claim, so wait for outside checks. If you work in research, read the announcement. Everyone else can skip it for now.",
-        "seconds": 31
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "What is Mistral Discovery?",
-            "body": "A new team at Mistral, the AI company, building AI to speed up science in the open."
-          },
-          {
-            "heading": "Why it exists",
-            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
-          },
-          {
-            "heading": "What it says it will share",
-            "body": "Its methods, its datasets and its thinking traces, the steps a model writes out as it works."
-          },
-          {
-            "heading": "The laptop claim",
-            "body": "Mistral says its smallest model produced four solutions to Erdős problems, a famous set of math puzzles, for under $3."
-          },
-          {
-            "heading": "Who is involved",
-            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
-          },
-          {
-            "heading": "The catch",
-            "body": "The results come from Mistral itself. Outside checks matter before anyone relies on them."
-          },
-          {
-            "heading": "Is it for you?",
-            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
-          }
-        ]
-      },
-      "x_post": "Mistral says its new science team, Mistral Discovery, will release its methods, datasets and thinking traces so others can build on them.\n\nIts boldest claim: a small model produced four solutions to Erdős problems on a student laptop for under $3.",
-      "sources": [
-        "https://mistral.ai/news/mistral-discovery/",
-        "https://x.com/MistralAI/status/2135411818650534072"
-      ],
-      "confidence": "confirmed",
-      "facts": [
-        {
-          "claim": "What the team says it releases.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
-        },
-        {
-          "claim": "The laptop result, by Mistral's account.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "produced four solutions to Erdős problems on a student laptop for under $3"
-        },
-        {
-          "claim": "The partners.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
-        },
-        {
-          "claim": "Tools for scientists.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "open models and AI tools that scientists can build upon"
-        },
-        {
-          "claim": "Mistral's reason for doing it.",
-          "source": "https://x.com/MistralAI/status/2135411818650534072",
-          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
-        }
-      ],
-      "written_at": "2026-12-26T00:00:44.099Z",
-      "story_key": "4050fdc2f5f9"
-    },
     {
       "story_id": "claude-artifacts-camera-microphone",
       "video": {
@@ -229,14 +150,93 @@
       "story_key": "628190a588b7"
     },
     {
+      "story_id": "mistral-discovery",
+      "video": {
+        "title": "Mistral Discovery: What Open AI for Science Means for You",
+        "thumbnail_text": "SCIENCE, IN THE OPEN",
+        "hook": "Mistral has a new team building AI for scientists, and it promises to show its work. It also claims its smallest model solved hard math problems on a student laptop. Here's what that means, and who can skip it."
+      },
+      "short_script": {
+        "text": "Mistral has started a science team, and it plans to work in the open. It's called Mistral Discovery. The company says it will share its methods, its data and the steps its models took. Its partners include the physics lab CERN. Mistral also says its smallest model solved four hard math problems on a student laptop. That's its own claim, so wait for outside checks. If you work in research, read the announcement. Everyone else can skip it for now.",
+        "seconds": 31
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "What is Mistral Discovery?",
+            "body": "A new team at Mistral, the AI company, building AI to speed up science in the open."
+          },
+          {
+            "heading": "Why it exists",
+            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
+          },
+          {
+            "heading": "What it says it will share",
+            "body": "Its methods, its datasets and its thinking traces, the steps a model writes out as it works."
+          },
+          {
+            "heading": "The laptop claim",
+            "body": "Mistral says its smallest model produced four solutions to Erdős problems, a famous set of math puzzles, for under $3."
+          },
+          {
+            "heading": "Who is involved",
+            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
+          },
+          {
+            "heading": "The catch",
+            "body": "The results come from Mistral itself. Outside checks matter before anyone relies on them."
+          },
+          {
+            "heading": "Is it for you?",
+            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
+          }
+        ]
+      },
+      "x_post": "Mistral says its new science team, Mistral Discovery, will release its methods, datasets and thinking traces so others can build on them.\n\nIts boldest claim: a small model produced four solutions to Erdős problems on a student laptop for under $3.",
+      "sources": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://x.com/MistralAI/status/2135411818650534072"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "What the team says it releases.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
+        },
+        {
+          "claim": "The laptop result, by Mistral's account.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "produced four solutions to Erdős problems on a student laptop for under $3"
+        },
+        {
+          "claim": "The partners.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
+        },
+        {
+          "claim": "Tools for scientists.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "open models and AI tools that scientists can build upon"
+        },
+        {
+          "claim": "Mistral's reason for doing it.",
+          "source": "https://x.com/MistralAI/status/2135411818650534072",
+          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
+        }
+      ],
+      "written_at": "2026-12-26T00:00:44.099Z",
+      "story_key": "4050fdc2f5f9"
+    },
+    {
       "story_id": "chatgpt-financial-services-upgrade",
       "video": {
         "title": "ChatGPT for Financial Services: What's New and Who Can Use It",
         "thumbnail_text": "NOT FOR EVERYONE",
-        "hook": "OpenAI just upgraded the version of ChatGPT it sells to banks and investment firms. It can shortlist companies and compare loan offers sent by email. Here's what's new, who can get it, and why most people can skip it."
+        "hook": "OpenAI just upgraded the version of ChatGPT it sells to financial firms. It can shortlist companies and compare loan offers sent by email. Here's what's new, who can get it, and why most people can skip it."
       },
       "short_script": {
-        "text": "There's a ChatGPT made for banks, and it just got an upgrade. It now runs on GPT-6.3 Astra. A new tool called Company Screeners builds a shortlist of companies that fit what an investor is looking for. Bankers can also forward loan offers by email and compare them. The catch: it's a separate plan for financial institutions. If you work at one, ask your OpenAI account team about access. Everyone else can skip it.",
+        "text": "There's a ChatGPT made for financial firms, and it just got an upgrade. It now runs on GPT-6.3 Astra. A new tool called Company Screeners builds a shortlist of companies that fit what an investor is looking for. Bankers can also forward loan offers by email and compare them. The catch: it's a separate plan for financial institutions. If you work at one, ask your OpenAI account team about access. Everyone else can skip it.",
         "seconds": 29
       },
       "carousel": {
@@ -263,7 +263,7 @@
           },
           {
             "heading": "Who can get it",
-            "body": "Financial institutions, including banks. It's a separate plan, not part of a personal ChatGPT account."
+            "body": "Financial institutions. It's a separate plan, and access depends on the size and type of organization."
           },
           {
             "heading": "What to do next",
@@ -302,7 +302,7 @@
         {
           "claim": "Private company data.",
           "source": "https://openai.com/index/chatgpt-financial-services-updates/",
-          "quote": "Grata Intelligence provides private company profiles, ownership information, and revenue estimates."
+          "quote": "Grata Intelligence provides private company profiles, ownership information, and revenue estimates,"
         },
         {
           "claim": "The result in OpenAI's own test.",
@@ -310,14 +310,14 @@
           "quote": "GPT‑6.3 Astra scored 50.9% on average"
         },
         {
-          "claim": "Who it is for.",
-          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
-          "quote": "ChatGPT for Financial Services is available today to financial institutions, including banks"
-        },
-        {
           "claim": "It is a separate plan.",
           "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
-          "quote": "a separate ChatGPT plan for financial institutions, built on ChatGPT Enterprise"
+          "quote": "ChatGPT for Financial Services is a separate ChatGPT plan for financial institutions, built on ChatGPT Enterprise."
+        },
+        {
+          "claim": "Access depends on the organization.",
+          "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+          "quote": "Availability depends on the size and type of your organization, as well as applicable data-provider restrictions."
         },
         {
           "claim": "How to ask for access.",
@@ -330,7 +330,7 @@
           "quote": "Check important information against the supporting sources, review outputs before using them in client materials"
         }
       ],
-      "written_at": "2026-12-24T23:12:51.253Z",
+      "written_at": "2026-12-26T23:12:55.954Z",
       "story_key": "a90db8f39ef3"
     },
     {
