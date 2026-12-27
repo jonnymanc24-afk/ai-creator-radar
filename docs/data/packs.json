@@ -1,75 +1,6 @@
 {
-  "generated_at": "2026-12-26T23:13:33.232Z",
+  "generated_at": "2026-12-27T13:13:05.997Z",
   "packs": [
-    {
-      "story_id": "claude-artifacts-camera-microphone",
-      "video": {
-        "title": "Claude Artifacts Can Use Your Camera and Mic: What to Know",
-        "thumbnail_text": "IT CAN SEE YOU",
-        "hook": "The small apps you make in Claude can now use your camera and microphone. They can follow your movement, answer your voice or react to music. Here's how it works, three ideas to start with, and the permission to check."
-      },
-      "short_script": {
-        "text": "You can now ask Claude for an app that sees and hears you. Claude makes small apps called artifacts, and they can now use your camera and microphone. Think of a game you steer by moving, or shapes that react to music. Each artifact has to ask for access first, so say no if you don't trust who made it. It works on the web and on desktop. To start, ask Claude for a drawing app you control with your hand.",
-        "seconds": 31
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "Claude's small apps can see and hear",
-            "body": "Artifacts, the apps Claude builds from a chat, can now use your camera and microphone."
-          },
-          {
-            "heading": "What that allows",
-            "body": "Apps that follow your movement, respond to your voice or react to music."
-          },
-          {
-            "heading": "Where you can use it",
-            "body": "On web and desktop, on all plans. Enterprise teams have to opt in."
-          },
-          {
-            "heading": "Check before you allow it",
-            "body": "Each artifact asks for access first. If you don't know who made it, say no."
-          },
-          {
-            "heading": "Idea: a voice timer",
-            "body": "Ask for a kitchen timer you start and stop by speaking."
-          },
-          {
-            "heading": "Idea: music shapes",
-            "body": "Ask for shapes that move with the music playing in your room."
-          },
-          {
-            "heading": "Try this prompt",
-            "body": "Build an artifact that lets me draw by moving my hand in front of the camera."
-          }
-        ]
-      },
-      "x_post": "Claude artifacts can now ask for your camera and microphone, so the apps you make can follow movement, respond to your voice or react to music.\n\nIt's on web and desktop for all plans, with opt-in for Enterprise. Each artifact has to ask before it gets access.",
-      "sources": [
-        "https://x.com/ClaudeDevs/status/2135482569533657371",
-        "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone"
-      ],
-      "confidence": "confirmed",
-      "facts": [
-        {
-          "claim": "What artifacts can now do.",
-          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
-          "quote": "Build apps that follow your movement, respond to your voice, react to music, and more."
-        },
-        {
-          "claim": "Permission, platforms and plans.",
-          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
-          "quote": "Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise)."
-        },
-        {
-          "claim": "A news site reports the same.",
-          "source": "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
-          "quote": "Claude Artifacts can now request webcam and microphone access"
-        }
-      ],
-      "written_at": "2026-12-26T00:00:44.099Z",
-      "story_key": "8260af78d929"
-    },
     {
       "story_id": "qwen-reasoning-core-experiment",
       "video": {
@@ -150,83 +81,73 @@
       "story_key": "628190a588b7"
     },
     {
-      "story_id": "mistral-discovery",
+      "story_id": "claude-artifacts-camera-microphone",
       "video": {
-        "title": "Mistral Discovery: What Open AI for Science Means for You",
-        "thumbnail_text": "SCIENCE, IN THE OPEN",
-        "hook": "Mistral has a new team building AI for scientists, and it promises to show its work. It also claims its smallest model solved hard math problems on a student laptop. Here's what that means, and who can skip it."
+        "title": "Claude Artifacts Can Use Your Camera and Mic: What to Know",
+        "thumbnail_text": "IT CAN SEE YOU",
+        "hook": "The small apps you make in Claude can now use your camera and microphone. They can follow your movement, answer your voice or react to music. Here's how it works, three ideas to start with, and the permission to check."
       },
       "short_script": {
-        "text": "Mistral has started a science team, and it plans to work in the open. It's called Mistral Discovery. The company says it will share its methods, its data and the steps its models took. Its partners include the physics lab CERN. Mistral also says its smallest model solved four hard math problems on a student laptop. That's its own claim, so wait for outside checks. If you work in research, read the announcement. Everyone else can skip it for now.",
+        "text": "You can now ask Claude for an app that sees and hears you. Claude makes small apps called artifacts, and they can now use your camera and microphone. Think of a game you steer by moving, or shapes that react to music. Each artifact has to ask for access first, so say no if you don't trust who made it. It works on the web and on desktop. To start, ask Claude for a drawing app you control with your hand.",
         "seconds": 31
       },
       "carousel": {
         "slides": [
           {
-            "heading": "What is Mistral Discovery?",
-            "body": "A new team at Mistral, the AI company, building AI to speed up science in the open."
+            "heading": "Claude's small apps can see and hear",
+            "body": "Artifacts, the apps Claude builds from a chat, can now use your camera and microphone."
           },
           {
-            "heading": "Why it exists",
-            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
+            "heading": "What that allows",
+            "body": "Apps that follow your movement, respond to your voice or react to music."
           },
           {
-            "heading": "What it says it will share",
-            "body": "Its methods, its datasets and its thinking traces, the steps a model writes out as it works."
+            "heading": "Where you can use it",
+            "body": "On web and desktop, on all plans. Enterprise teams have to opt in."
           },
           {
-            "heading": "The laptop claim",
-            "body": "Mistral says its smallest model produced four solutions to Erdős problems, a famous set of math puzzles, for under $3."
+            "heading": "Check before you allow it",
+            "body": "Each artifact asks for access first. If you don't know who made it, say no."
           },
           {
-            "heading": "Who is involved",
-            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
+            "heading": "Idea: a voice timer",
+            "body": "Ask for a kitchen timer you start and stop by speaking."
           },
           {
-            "heading": "The catch",
-            "body": "The results come from Mistral itself. Outside checks matter before anyone relies on them."
+            "heading": "Idea: music shapes",
+            "body": "Ask for shapes that move with the music playing in your room."
           },
           {
-            "heading": "Is it for you?",
-            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
+            "heading": "Try this prompt",
+            "body": "Build an artifact that lets me draw by moving my hand in front of the camera."
           }
         ]
       },
-      "x_post": "Mistral says its new science team, Mistral Discovery, will release its methods, datasets and thinking traces so others can build on them.\n\nIts boldest claim: a small model produced four solutions to Erdős problems on a student laptop for under $3.",
+      "x_post": "Claude artifacts can now ask for your camera and microphone, so the apps you make can follow movement, respond to your voice or react to music.\n\nIt's on web and desktop for all plans, with opt-in for Enterprise. Each artifact has to ask before it gets access.",
       "sources": [
-        "https://mistral.ai/news/mistral-discovery/",
-        "https://x.com/MistralAI/status/2135411818650534072"
+        "https://x.com/ClaudeDevs/status/2135482569533657371",
+        "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone"
       ],
       "confidence": "confirmed",
       "facts": [
         {
-          "claim": "What the team says it releases.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
+          "claim": "What artifacts can now do.",
+          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
+          "quote": "Build apps that follow your movement, respond to your voice, react to music, and more."
         },
         {
-          "claim": "The laptop result, by Mistral's account.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "produced four solutions to Erdős problems on a student laptop for under $3"
+          "claim": "Permission, platforms and plans.",
+          "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
+          "quote": "Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise)."
         },
         {
-          "claim": "The partners.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
-        },
-        {
-          "claim": "Tools for scientists.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "open models and AI tools that scientists can build upon"
-        },
-        {
-          "claim": "Mistral's reason for doing it.",
-          "source": "https://x.com/MistralAI/status/2135411818650534072",
-          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
+          "claim": "A news site reports the same.",
+          "source": "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
+          "quote": "Claude Artifacts can now request webcam and microphone access"
         }
       ],
       "written_at": "2026-12-26T00:00:44.099Z",
-      "story_key": "4050fdc2f5f9"
+      "story_key": "8260af78d929"
     },
     {
       "story_id": "chatgpt-financial-services-upgrade",
@@ -332,6 +253,85 @@
       ],
       "written_at": "2026-12-26T23:12:55.954Z",
       "story_key": "a90db8f39ef3"
+    },
+    {
+      "story_id": "mistral-discovery",
+      "video": {
+        "title": "Mistral Discovery: What Open AI for Science Means for You",
+        "thumbnail_text": "SCIENCE, IN THE OPEN",
+        "hook": "Mistral has a new team building AI for scientists, and it promises to show its work. It also claims its smallest model solved hard math problems on a student laptop. Here's what that means, and who can skip it."
+      },
+      "short_script": {
+        "text": "Mistral has started a science team, and it plans to work in the open. It's called Mistral Discovery. The company says it will share its methods, its data and the steps its models took. Its partners include the physics lab CERN. Mistral also says its smallest model solved four hard math problems on a student laptop. That's its own claim, so wait for outside checks. If you work in research, read the announcement. Everyone else can skip it for now.",
+        "seconds": 31
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "What is Mistral Discovery?",
+            "body": "A new team at Mistral, the AI company, building AI to speed up science in the open."
+          },
+          {
+            "heading": "Why it exists",
+            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
+          },
+          {
+            "heading": "What it says it will share",
+            "body": "Its methods, its datasets and its thinking traces, the steps a model writes out as it works."
+          },
+          {
+            "heading": "The laptop claim",
+            "body": "Mistral says its smallest model produced four solutions to Erdős problems, a famous set of math puzzles, for under $3."
+          },
+          {
+            "heading": "Who is involved",
+            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
+          },
+          {
+            "heading": "The catch",
+            "body": "The results come from Mistral itself. Outside checks matter before anyone relies on them."
+          },
+          {
+            "heading": "Is it for you?",
+            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
+          }
+        ]
+      },
+      "x_post": "Mistral says its new science team, Mistral Discovery, will release its methods, datasets and thinking traces so others can build on them.\n\nIts boldest claim: a small model produced four solutions to Erdős problems on a student laptop for under $3.",
+      "sources": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://x.com/MistralAI/status/2135411818650534072"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "What the team says it releases.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
+        },
+        {
+          "claim": "The laptop result, by Mistral's account.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "produced four solutions to Erdős problems on a student laptop for under $3"
+        },
+        {
+          "claim": "The partners.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
+        },
+        {
+          "claim": "Tools for scientists.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "open models and AI tools that scientists can build upon"
+        },
+        {
+          "claim": "Mistral's reason for doing it.",
+          "source": "https://x.com/MistralAI/status/2135411818650534072",
+          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
+        }
+      ],
+      "written_at": "2026-12-26T00:00:44.099Z",
+      "story_key": "4050fdc2f5f9"
     },
     {
       "story_id": "slop-sans-font",
