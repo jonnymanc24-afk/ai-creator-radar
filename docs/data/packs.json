@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-27T23:12:56.350Z",
+  "generated_at": "2026-12-28T13:14:24.351Z",
   "packs": [
     {
       "story_id": "qwen-reasoning-core-experiment",
       "video": {
-        "title": "Is Most of an AI Model Just Memory? The 97% Qwen Experiment",
-        "thumbnail_text": "97% REMOVED",
-        "hook": "@shonuudle on X says they cut about 97% of the expert neurons from an AI model, and it can still work through problems. Here's what they say it kept, what it forgot, and why it's too early to rely on."
+        "title": "This Qwen Experiment Cut 97% of an AI's Expert Neurons",
+        "thumbnail_text": "WHAT'S LEFT?",
+        "hook": "@shonuudle on X says they removed about 97% of the expert neurons from an AI model, and what was left could still reason. Here's what they say it kept, what it lost, and why it isn't proven yet."
       },
       "short_script": {
-        "text": "How much of an AI model is just memory? @shonuudle on X says they removed about 97% of the expert neurons from a Qwen model, with no retraining. By their account, it forgets trivia, like capital cities. But it still uses a calculator to catch its own bad math. The author calls the work early and rough, and the thread shows no standard test scores. So there's nothing to switch to yet. Save the idea and watch for others repeating it.",
-        "seconds": 32
+        "text": "An AI model may be mostly memory, with a small thinking part inside. That's the idea from @shonuudle on X. They say they cut about 97% of the expert neurons from a Qwen model, with no retraining. By their account, it forgets trivia but still uses a calculator to catch its own bad math. The author calls the work early and rough, and the thread has no standard test scores. For now, follow the idea, but don't rely on it.",
+        "seconds": 31
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Can you cut most of an AI away?",
-            "body": "@shonuudle says they tried it on a Qwen model, and that the rest can still reason."
+            "heading": "Is an AI model mostly memory?",
+            "body": "@shonuudle on X says a small part of a Qwen model does the thinking. Here's the claim, and the catch."
           },
           {
-            "heading": "What they say they did",
-            "body": "Removed about 97% of its expert neurons with no retraining, by finding which ones help it think."
+            "heading": "The experiment",
+            "body": "They say they removed about 97% of its expert neurons, with no retraining."
           },
           {
-            "heading": "What are expert neurons?",
-            "body": "Some models are split into many small specialists. Only a few of them work on each word."
+            "heading": "What expert neurons are",
+            "body": "Some models are split into many small specialist parts, and only a few work at a time."
           },
           {
-            "heading": "What it forgot",
-            "body": "Trivia. They say that if you ask for a random capital, it answers \"I don't know\"."
+            "heading": "What it lost",
+            "body": "Trivia. They say it answers \"I don't know\" when asked for a random capital."
           },
           {
             "heading": "What it kept",
-            "body": "They say it uses a calculator to catch its own bad mental math."
+            "body": "They say it uses a calculator to catch its own bad math, and opens tool manuals when stuck."
           },
           {
-            "heading": "Why to be careful",
-            "body": "The author calls it early and rough. The thread has no standard benchmark scores."
+            "heading": "Where it struggled",
+            "body": "A write-up of the project's logs lists repeated tool calls after errors, and arguing with the calculator's result."
           },
           {
-            "heading": "What to do with this",
-            "body": "Nothing to install or switch to yet. Watch for other people repeating the result."
+            "heading": "What to do now",
+            "body": "Nothing to switch to yet. Wait for standard test scores, or for others to repeat it."
           }
         ]
       },
-      "x_post": "@shonuudle says a 35B Qwen model can lose about 97% of its expert neurons, with no retraining, and still reason.\n\nWhat it lost, by their account: trivia.\n\nWhat's missing: standard benchmark scores. Treat it as an early idea, not a result.",
+      "x_post": "@shonuudle says a 35B Qwen model lost about 97% of its expert neurons, with no retraining, and could still reason.\n\nBy their account, it forgot trivia but kept using a calculator to catch its own bad math.\n\nThe thread shows no standard benchmark scores yet.",
       "sources": [
         "https://x.com/shonuudle/status/2135200646123209096",
         "https://xerj.org/science/reasoning-core-qwen-moe-pruning"
@@ -52,9 +52,14 @@
       "confidence": "reported",
       "facts": [
         {
-          "claim": "What the team says it removed.",
+          "claim": "What the author says was removed.",
           "source": "https://x.com/shonuudle/status/2135200646123209096",
           "quote": "We carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think."
+        },
+        {
+          "claim": "The idea behind it.",
+          "source": "https://x.com/shonuudle/status/2135200646123209096",
+          "quote": "What if big AI models are mostly a giant memorized encyclopedia wrapped around a tiny \"reasoning core\"?"
         },
         {
           "claim": "It forgets trivia.",
@@ -62,9 +67,14 @@
           "quote": "Down under 3B params, it forgets trivia. Ask a random capital and it says 'I don't know' instead of making something up."
         },
         {
-          "claim": "It uses a calculator.",
+          "claim": "It uses a calculator and manuals.",
           "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
           "quote": "it uses a calculator to catch its own bad mental math and opens tool manuals when stuck."
+        },
+        {
+          "claim": "Failures in the logs.",
+          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+          "quote": "such as repeated tool calls after errors and tasks where the model argued with the calculator result."
         },
         {
           "claim": "There are no standard scores.",
@@ -77,63 +87,64 @@
           "quote": "still super early and rough"
         }
       ],
-      "written_at": "2026-12-26T00:00:44.099Z",
+      "written_at": "2026-12-28T13:12:55.424Z",
       "story_key": "628190a588b7"
     },
     {
       "story_id": "claude-artifacts-camera-microphone",
       "video": {
-        "title": "Claude Artifacts Can Use Your Camera and Mic: What to Know",
-        "thumbnail_text": "IT CAN SEE YOU",
-        "hook": "The small apps you make in Claude can now use your camera and microphone. They can follow your movement, answer your voice or react to music. Here's how it works, three ideas to start with, and the permission to check."
+        "title": "Claude Artifacts Now Use Your Camera and Mic: How It Works",
+        "thumbnail_text": "WAVE TO CONTROL IT",
+        "hook": "Claude can now build small apps that use your camera and microphone. You could steer a game by moving, or control a tool with your voice. Here's how it works, what to ask for first, and when to say no."
       },
       "short_script": {
-        "text": "You can now ask Claude for an app that sees and hears you. Claude makes small apps called artifacts, and they can now use your camera and microphone. Think of a game you steer by moving, or shapes that react to music. Each artifact has to ask for access first, so say no if you don't trust who made it. It works on the web and on desktop. To start, ask Claude for a drawing app you control with your hand.",
-        "seconds": 31
+        "text": "Claude can now build you an app that reacts when you move or speak. These small apps are called artifacts, and they can now use your camera and microphone. That could mean a game you steer with your body, or visuals that follow music. It's on web and desktop, on all plans, though Enterprise has to turn it on. Each artifact asks for access first, so only allow ones you trust. To start, ask for a voice-controlled timer.",
+        "seconds": 30
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Claude's small apps can see and hear",
-            "body": "Artifacts, the apps Claude builds from a chat, can now use your camera and microphone."
+            "heading": "Apps that react to you, made in Claude",
+            "body": "Artifacts, the small apps and pages Claude makes, can now use your camera and microphone."
           },
           {
-            "heading": "What that allows",
-            "body": "Apps that follow your movement, respond to your voice or react to music."
+            "heading": "What they can respond to",
+            "body": "Your movement, your voice and music."
           },
           {
-            "heading": "Where you can use it",
-            "body": "On web and desktop, on all plans. Enterprise teams have to opt in."
+            "heading": "Where it works",
+            "body": "Web and desktop, on all plans. Enterprise accounts have to opt in."
           },
           {
-            "heading": "Check before you allow it",
-            "body": "Each artifact asks for access first. If you don't know who made it, say no."
+            "heading": "You choose what gets access",
+            "body": "Each artifact asks first. If you don't know who made it, say no."
           },
           {
-            "heading": "Idea: a voice timer",
-            "body": "Ask for a kitchen timer you start and stop by speaking."
+            "heading": "Idea: a game you steer by moving",
+            "body": "One person built a snowboarding game controlled by a webcam."
           },
           {
-            "heading": "Idea: music shapes",
-            "body": "Ask for shapes that move with the music playing in your room."
+            "heading": "Idea: a hands-free timer",
+            "body": "Ask for a timer you can start and stop by speaking, for cooking or exercise."
           },
           {
             "heading": "Try this prompt",
-            "body": "Build an artifact that lets me draw by moving my hand in front of the camera."
+            "body": "\"Build an artifact with shapes that move to the music my microphone hears.\""
           }
         ]
       },
-      "x_post": "Claude artifacts can now ask for your camera and microphone, so the apps you make can follow movement, respond to your voice or react to music.\n\nIt's on web and desktop for all plans, with opt-in for Enterprise. Each artifact has to ask before it gets access.",
+      "x_post": "You can now ask Claude for a small app that uses your camera or microphone, such as a voice-controlled timer or a game you steer by moving.\n\nIt works on web and desktop, on all plans (Enterprise has to opt in). Each artifact asks for access first.",
       "sources": [
         "https://x.com/ClaudeDevs/status/2135482569533657371",
-        "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone"
+        "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
+        "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them.md"
       ],
       "confidence": "confirmed",
       "facts": [
         {
           "claim": "What artifacts can now do.",
           "source": "https://x.com/ClaudeDevs/status/2135482569533657371",
-          "quote": "Build apps that follow your movement, respond to your voice, react to music, and more."
+          "quote": "You can now use your camera and microphone in artifacts! Build apps that follow your movement, respond to your voice, react to music, and more."
         },
         {
           "claim": "Permission, platforms and plans.",
@@ -141,12 +152,22 @@
           "quote": "Each artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise)."
         },
         {
-          "claim": "A news site reports the same.",
+          "claim": "The snowboarding game.",
           "source": "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
-          "quote": "Claude Artifacts can now request webcam and microphone access"
+          "quote": "Max Leiter built a webcam-controlled snowboarding game with Claude Opus 5.6."
+        },
+        {
+          "claim": "The permission prompt.",
+          "source": "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
+          "quote": "Each artifact triggers an explicit browser permission prompt before capturing media."
+        },
+        {
+          "claim": "What an artifact is.",
+          "source": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them.md",
+          "quote": "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool."
         }
       ],
-      "written_at": "2026-12-26T00:00:44.099Z",
+      "written_at": "2026-12-28T13:12:55.424Z",
       "story_key": "8260af78d929"
     },
     {
@@ -255,128 +276,49 @@
       "story_key": "a90db8f39ef3"
     },
     {
-      "story_id": "mistral-discovery",
-      "video": {
-        "title": "Mistral Discovery: What Open AI for Science Means for You",
-        "thumbnail_text": "SCIENCE, IN THE OPEN",
-        "hook": "Mistral has a new team building AI for scientists, and it promises to show its work. It also claims its smallest model solved hard math problems on a student laptop. Here's what that means, and who can skip it."
-      },
-      "short_script": {
-        "text": "Mistral has started a science team, and it plans to work in the open. It's called Mistral Discovery. The company says it will share its methods, its data and the steps its models took. Its partners include the physics lab CERN. Mistral also says its smallest model solved four hard math problems on a student laptop. That's its own claim, so wait for outside checks. If you work in research, read the announcement. Everyone else can skip it for now.",
-        "seconds": 31
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "What is Mistral Discovery?",
-            "body": "A new team at Mistral, the AI company, building AI to speed up science in the open."
-          },
-          {
-            "heading": "Why it exists",
-            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
-          },
-          {
-            "heading": "What it says it will share",
-            "body": "Its methods, its datasets and its thinking traces, the steps a model writes out as it works."
-          },
-          {
-            "heading": "The laptop claim",
-            "body": "Mistral says its smallest model produced four solutions to Erdős problems, a famous set of math puzzles, for under $3."
-          },
-          {
-            "heading": "Who is involved",
-            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
-          },
-          {
-            "heading": "The catch",
-            "body": "The results come from Mistral itself. Outside checks matter before anyone relies on them."
-          },
-          {
-            "heading": "Is it for you?",
-            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
-          }
-        ]
-      },
-      "x_post": "Mistral says its new science team, Mistral Discovery, will release its methods, datasets and thinking traces so others can build on them.\n\nIts boldest claim: a small model produced four solutions to Erdős problems on a student laptop for under $3.",
-      "sources": [
-        "https://mistral.ai/news/mistral-discovery/",
-        "https://x.com/MistralAI/status/2135411818650534072"
-      ],
-      "confidence": "confirmed",
-      "facts": [
-        {
-          "claim": "What the team says it releases.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
-        },
-        {
-          "claim": "The laptop result, by Mistral's account.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "produced four solutions to Erdős problems on a student laptop for under $3"
-        },
-        {
-          "claim": "The partners.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
-        },
-        {
-          "claim": "Tools for scientists.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "open models and AI tools that scientists can build upon"
-        },
-        {
-          "claim": "Mistral's reason for doing it.",
-          "source": "https://x.com/MistralAI/status/2135411818650534072",
-          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
-        }
-      ],
-      "written_at": "2026-12-26T00:00:44.099Z",
-      "story_key": "4050fdc2f5f9"
-    },
-    {
       "story_id": "slop-sans-font",
       "video": {
-        "title": "Slop Sans: A Font That Underlines AI Clichés as You Type",
-        "thumbnail_text": "YOUR FONT KNOWS",
-        "hook": "This font puts a red line under phrases that sound like AI wrote them. It works while you type, and it's a normal font file. Here's how to install it, how often it misses, and why it can't prove who wrote something."
+        "title": "Slop Sans: The Font That Underlines AI Clichés as You Type",
+        "thumbnail_text": "CAUGHT BY A FONT",
+        "hook": "Slop Sans is a font that underlines phrases that sound like AI wrote them, while you type. Here's how to get it, how often it misses, and why it can't tell you who wrote something."
       },
       "short_script": {
-        "text": "There's a font that underlines AI clichés while you type. It's called Slop Sans, and you install it like any other font. Write a stock phrase, like let that sink in, and a red line appears. That makes it handy for tidying your own drafts. It does miss some, and it won't work in every app. Don't use it to accuse anyone, because the makers say an underline doesn't show who wrote something. To start, paste a draft into their online editor.",
-        "seconds": 32
+        "text": "A font can now point out AI clichés in your writing. It's called Slop Sans. Type a stock phrase, like let that sink in, and it gets underlined. You can install it on your computer, or use the online editor, where your text stays in the browser. It does miss phrases, and some apps don't support it. It also can't show who wrote something, so don't use it to accuse anyone. To start, check one of your own drafts.",
+        "seconds": 30
       },
       "carousel": {
         "slides": [
           {
-            "heading": "The font that flags AI clichés",
-            "body": "Slop Sans draws a red line under stock phrases as you type them."
+            "heading": "A font that spots AI clichés",
+            "body": "Slop Sans underlines stock phrases while you type them."
           },
           {
-            "heading": "How to get it",
-            "body": "Download SlopSans.ttf from the project page, open it and choose Install. Or use the online editor."
+            "heading": "Two ways to use it",
+            "body": "Download SlopSans.ttf, open it and choose Install. Or paste a draft into the online editor."
           },
           {
-            "heading": "How often it's right",
-            "body": "In the makers' separate test of 100 target phrases, it fully underlined 55. It also wrongly flagged two of 100 other sentences."
+            "heading": "Is your text private?",
+            "body": "The makers say that in the editor, your text stays in the browser."
+          },
+          {
+            "heading": "How often it catches them",
+            "body": "In the makers' test of 100 target phrases, it fully underlined 55. It wrongly flagged two of 100 other sentences."
           },
           {
             "heading": "Where it may not work",
             "body": "Some apps turn off the font feature it needs. The makers tested it in Chrome on macOS."
           },
           {
-            "heading": "What it can't tell you",
-            "body": "Who wrote something. The makers say an underline doesn't establish that."
-          },
-          {
-            "heading": "Who it's for",
-            "body": "Anyone tidying their own emails, posts or newsletters. If you rarely write, you can skip it."
+            "heading": "What it can't prove",
+            "body": "Who wrote something. The makers say an underline doesn't establish authorship."
           },
           {
             "heading": "Try it on one draft",
-            "body": "Paste in your last email and rewrite each underlined phrase in plainer words."
+            "body": "Check your last email or post, then reword anything underlined that doesn't sound like you."
           }
         ]
       },
-      "x_post": "Slop Sans is a font file that draws a red line under AI clichés while you type.\n\nIt suits editing your own drafts. It doesn't suit accusing people: the makers say an underline doesn't establish who wrote something.",
+      "x_post": "Slop Sans is a font that underlines AI clichés as you type.\n\nIn its makers' own test of 100 target phrases, it fully underlined 55, so it will miss some. They also say an underline doesn't establish who wrote the text.\n\nBest use: tidying your own drafts.",
       "sources": [
         "https://github.com/context-dot-dev/slopsans"
       ],
@@ -391,6 +333,21 @@
           "claim": "How to install it.",
           "source": "https://github.com/context-dot-dev/slopsans",
           "quote": "On your computer, download SlopSans.ttf, open it, and choose Install."
+        },
+        {
+          "claim": "The online editor.",
+          "source": "https://github.com/context-dot-dev/slopsans",
+          "quote": "Paste a draft, spot the stock phrases, and decide what sounds like you."
+        },
+        {
+          "claim": "Text in the editor stays local.",
+          "source": "https://github.com/context-dot-dev/slopsans",
+          "quote": "Your text stays in the browser."
+        },
+        {
+          "claim": "The makers' own test.",
+          "source": "https://github.com/context-dot-dev/slopsans",
+          "quote": "On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls."
         },
         {
           "claim": "The tested setup.",
@@ -408,38 +365,107 @@
           "quote": "Neither a score nor an underline establishes authorship."
         },
         {
-          "claim": "How often it catches a phrase, in the makers' own test.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls."
-        },
-        {
-          "claim": "The online editor and the example phrase.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Paste a draft, spot the stock phrases, and decide what sounds like you."
-        },
-        {
-          "claim": "The example phrase.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Now add **to the sand** directly after the last letter."
-        },
-        {
-          "claim": "How often it catches a phrase, in the makers' own test.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls."
-        },
-        {
-          "claim": "The online editor.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Paste a draft, spot the stock phrases, and decide what sounds like you."
-        },
-        {
           "claim": "The example phrase.",
           "source": "https://github.com/context-dot-dev/slopsans",
           "quote": "Type **Let that sink in**."
         }
       ],
-      "written_at": "2026-12-26T00:00:44.099Z",
+      "written_at": "2026-12-28T13:12:55.424Z",
       "story_key": "77f1ac6dd3bc"
+    },
+    {
+      "story_id": "mistral-discovery",
+      "video": {
+        "title": "Mistral Discovery Explained: Open AI for Science",
+        "thumbnail_text": "UNDER $1 VS $51",
+        "hook": "Mistral says its model matched Claude on a famous math contest for less than $1, against $51. That's part of Mistral Discovery, its new science team. Here's what it does, what to be careful about, and who can skip it."
+      },
+      "short_script": {
+        "text": "Mistral has a new team building AI for scientists, and it says it will work in the open. The team is called Mistral Discovery. Mistral says it releases its methods, its data and the steps its models took. It also says its Flash model got a perfect score on a top math contest for less than $1. Those are Mistral's own tests, so wait for outside checks. If you do research, read the announcement. Otherwise, you can skip it.",
+        "seconds": 31
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "Mistral Discovery in plain words",
+            "body": "A new team at Mistral, an AI company, that wants to speed up science in the open."
+          },
+          {
+            "heading": "Why Mistral started it",
+            "body": "It says a handful of AI companies decide which scientists get the most advanced AI."
+          },
+          {
+            "heading": "What it shares",
+            "body": "Mistral says it releases its methods, its datasets and its thinking traces, the steps a model writes out as it works."
+          },
+          {
+            "heading": "The math contest claim",
+            "body": "On this year's International Mathematical Olympiad, Mistral says Flash and Claude both scored 42/42, for less than $1 versus $51."
+          },
+          {
+            "heading": "The catch",
+            "body": "Mistral ran those trials itself, and another AI model judged the answers."
+          },
+          {
+            "heading": "Who it works with",
+            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
+          },
+          {
+            "heading": "Should you look closer?",
+            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
+          }
+        ]
+      },
+      "x_post": "Mistral says its Flash model matched Claude's perfect 42/42 on this year's Math Olympiad for less than $1, versus $51.\n\nThe catch: Mistral ran the trials, and another AI model judged the answers.\n\nIt's part of Mistral Discovery, its new open science team.",
+      "sources": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://x.com/MistralAI/status/2135411818650534072"
+      ],
+      "confidence": "confirmed",
+      "facts": [
+        {
+          "claim": "The contest and the models.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "For this year's International Mathematical Olympiad (IMO), Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42"
+        },
+        {
+          "claim": "What the team says it releases.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "we release what underpins our results: methodologies, datasets, and thinking traces"
+        },
+        {
+          "claim": "The contest result and cost, by Mistral's account.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude"
+        },
+        {
+          "claim": "How the trials ran.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "All trials ran in sandboxed environments with no web access and no tools"
+        },
+        {
+          "claim": "Who judged the answers.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "judged by an independent frontier model"
+        },
+        {
+          "claim": "The partners.",
+          "source": "https://mistral.ai/news/mistral-discovery/",
+          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
+        },
+        {
+          "claim": "Mistral's reason for doing it.",
+          "source": "https://x.com/MistralAI/status/2135411818650534072",
+          "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
+        },
+        {
+          "claim": "The goal.",
+          "source": "https://x.com/MistralAI/status/2135411818650534072",
+          "quote": "build the AI that accelerates science, in the open,"
+        }
+      ],
+      "written_at": "2026-12-28T13:12:55.424Z",
+      "story_key": "4050fdc2f5f9"
     }
   ]
 }
