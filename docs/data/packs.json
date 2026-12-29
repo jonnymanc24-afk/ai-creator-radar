@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:14:24.351Z",
+  "generated_at": "2026-12-29T12:04:27.067Z",
   "packs": [
     {
       "story_id": "qwen-reasoning-core-experiment",
@@ -173,13 +173,13 @@
     {
       "story_id": "chatgpt-financial-services-upgrade",
       "video": {
-        "title": "ChatGPT for Financial Services: What's New and Who Can Use It",
-        "thumbnail_text": "NOT FOR EVERYONE",
-        "hook": "OpenAI just upgraded the version of ChatGPT it sells to financial firms. It can shortlist companies and compare loan offers sent by email. Here's what's new, who can get it, and why most people can skip it."
+        "title": "ChatGPT for Financial Services: What Changed and Who It's For",
+        "thumbnail_text": "WHO CAN GET IT?",
+        "hook": "ChatGPT has a version for financial firms, and OpenAI just gave it a new model and new research tools. Here's what it can do now, how it scored in OpenAI's own test, and who can skip it."
       },
       "short_script": {
-        "text": "There's a ChatGPT made for financial firms, and it just got an upgrade. It now runs on GPT-6.3 Astra. A new tool called Company Screeners builds a shortlist of companies that fit what an investor is looking for. Bankers can also forward loan offers by email and compare them. The catch: it's a separate plan for financial institutions. If you work at one, ask your OpenAI account team about access. Everyone else can skip it.",
-        "seconds": 29
+        "text": "If you work at a financial firm, ChatGPT has new tools for you. The Financial Services version now uses GPT-6.3 Astra. Company Screeners can build a list of companies that match what an investor wants. Bankers can also forward loan offers by email and compare them. You still need to check the answers. It's a separate plan for financial institutions, so ask your OpenAI account team about access. Everyone else can skip it.",
+        "seconds": 28
       },
       "carousel": {
         "slides": [
@@ -272,106 +272,8 @@
           "quote": "Check important information against the supporting sources, review outputs before using them in client materials"
         }
       ],
-      "written_at": "2026-12-26T23:12:55.954Z",
+      "written_at": "2026-12-29T12:03:08.846Z",
       "story_key": "a90db8f39ef3"
-    },
-    {
-      "story_id": "slop-sans-font",
-      "video": {
-        "title": "Slop Sans: The Font That Underlines AI Clichés as You Type",
-        "thumbnail_text": "CAUGHT BY A FONT",
-        "hook": "Slop Sans is a font that underlines phrases that sound like AI wrote them, while you type. Here's how to get it, how often it misses, and why it can't tell you who wrote something."
-      },
-      "short_script": {
-        "text": "A font can now point out AI clichés in your writing. It's called Slop Sans. Type a stock phrase, like let that sink in, and it gets underlined. You can install it on your computer, or use the online editor, where your text stays in the browser. It does miss phrases, and some apps don't support it. It also can't show who wrote something, so don't use it to accuse anyone. To start, check one of your own drafts.",
-        "seconds": 30
-      },
-      "carousel": {
-        "slides": [
-          {
-            "heading": "A font that spots AI clichés",
-            "body": "Slop Sans underlines stock phrases while you type them."
-          },
-          {
-            "heading": "Two ways to use it",
-            "body": "Download SlopSans.ttf, open it and choose Install. Or paste a draft into the online editor."
-          },
-          {
-            "heading": "Is your text private?",
-            "body": "The makers say that in the editor, your text stays in the browser."
-          },
-          {
-            "heading": "How often it catches them",
-            "body": "In the makers' test of 100 target phrases, it fully underlined 55. It wrongly flagged two of 100 other sentences."
-          },
-          {
-            "heading": "Where it may not work",
-            "body": "Some apps turn off the font feature it needs. The makers tested it in Chrome on macOS."
-          },
-          {
-            "heading": "What it can't prove",
-            "body": "Who wrote something. The makers say an underline doesn't establish authorship."
-          },
-          {
-            "heading": "Try it on one draft",
-            "body": "Check your last email or post, then reword anything underlined that doesn't sound like you."
-          }
-        ]
-      },
-      "x_post": "Slop Sans is a font that underlines AI clichés as you type.\n\nIn its makers' own test of 100 target phrases, it fully underlined 55, so it will miss some. They also say an underline doesn't establish who wrote the text.\n\nBest use: tidying your own drafts.",
-      "sources": [
-        "https://github.com/context-dot-dev/slopsans"
-      ],
-      "confidence": "confirmed",
-      "facts": [
-        {
-          "claim": "What it does.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "A font that underlines AI clichés as you type."
-        },
-        {
-          "claim": "How to install it.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "On your computer, download SlopSans.ttf, open it, and choose Install."
-        },
-        {
-          "claim": "The online editor.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Paste a draft, spot the stock phrases, and decide what sounds like you."
-        },
-        {
-          "claim": "Text in the editor stays local.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Your text stays in the browser."
-        },
-        {
-          "claim": "The makers' own test.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls."
-        },
-        {
-          "claim": "The tested setup.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Chrome on macOS is the tested reference."
-        },
-        {
-          "claim": "Some apps don't support it.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Some apps disable contextual alternates, split phrases at line breaks, or display the underline in monochrome."
-        },
-        {
-          "claim": "It does not prove authorship.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Neither a score nor an underline establishes authorship."
-        },
-        {
-          "claim": "The example phrase.",
-          "source": "https://github.com/context-dot-dev/slopsans",
-          "quote": "Type **Let that sink in**."
-        }
-      ],
-      "written_at": "2026-12-28T13:12:55.424Z",
-      "story_key": "77f1ac6dd3bc"
     },
     {
       "story_id": "mistral-discovery",
@@ -466,6 +368,102 @@
       ],
       "written_at": "2026-12-28T13:12:55.424Z",
       "story_key": "4050fdc2f5f9"
+    },
+    {
+      "story_id": "ai-executives-hiring-psychics",
+      "video": {
+        "title": "Are AI Companies Hiring Witches? What the Report Says",
+        "thumbnail_text": "WITCHES AT WORK?",
+        "hook": "Posts on X say OpenAI and Meta executives are hiring witches and psychics. The Business Insider report behind them is narrower than that. Here's what was reported, who is making the claims, and what isn't confirmed."
+      },
+      "short_script": {
+        "text": "Did OpenAI really hire a witch? Not according to the coverage. Business Insider reports that an OpenAI creative team hired an astrologer to look at its members' sun signs. The astrologer says Meta has used her services too. A separate self-described witch says tech bros are hiring witches, but these are personal accounts, and Digital Trends says no company has publicly confirmed them. Before you share a headline like this, check who is making the claim.",
+        "seconds": 29
+      },
+      "carousel": {
+        "slides": [
+          {
+            "heading": "AI companies and astrologers: what's known",
+            "body": "A viral story says AI executives are hiring witches and psychics. The reporting is more limited."
+          },
+          {
+            "heading": "The viral version",
+            "body": "@Polymarket posted that executives at OpenAI and Meta are reportedly hiring \"witches,\" astrologers and psychics."
+          },
+          {
+            "heading": "What was reported about OpenAI",
+            "body": "Business Insider reports that a creative team hired an astrologer, Amy Angelo, to review the sun signs of its 26 members."
+          },
+          {
+            "heading": "What about Meta?",
+            "body": "Angelo says Meta, Plaid and Figma have used her services. That is her account."
+          },
+          {
+            "heading": "Where the witch comes in",
+            "body": "Corbin Chamberlin, a witch based in Sedona, told Business Insider that \"tech bros are hiring witches.\""
+          },
+          {
+            "heading": "What isn't confirmed",
+            "body": "Digital Trends says the accounts come from practitioners and an anonymous employee, and no company has publicly confirmed them."
+          },
+          {
+            "heading": "Before you share it",
+            "body": "Look for who is making the claim, and whether the company named has confirmed it."
+          }
+        ]
+      },
+      "x_post": "The \"AI executives are hiring witches\" story is narrower than it sounds.\n\nBusiness Insider reports that an OpenAI creative team hired an astrologer to review its members' sun signs.\n\nDigital Trends notes that no company has publicly confirmed the arrangements.",
+      "sources": [
+        "https://x.com/Polymarket/status/2135483129083359506",
+        "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
+        "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
+        "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/"
+      ],
+      "confidence": "reported",
+      "facts": [
+        {
+          "claim": "The viral claim.",
+          "source": "https://x.com/Polymarket/status/2135483129083359506",
+          "quote": "Executives at OpenAI & Meta are reportedly hiring \"witches,\" astrologers, & psychics for business guidance amid the AI race."
+        },
+        {
+          "claim": "What the OpenAI team reportedly did.",
+          "source": "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/",
+          "quote": "OpenAI's creative team hired an astrologer to review the sun signs of its 26 members"
+        },
+        {
+          "claim": "The astrologer's other clients, by her account.",
+          "source": "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/",
+          "quote": "The astrologer, Amy Angelo, also says Meta, Plaid and Figma have used her services."
+        },
+        {
+          "claim": "The report does not show executives hiring witches.",
+          "source": "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/",
+          "quote": "it does not show senior executives personally hiring witches or psychics."
+        },
+        {
+          "claim": "The purpose of the OpenAI work.",
+          "source": "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
+          "quote": "the AI lab contracted Angelo to analyze team dynamics based on staffers' sun signs"
+        },
+        {
+          "claim": "The witch's claim.",
+          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
+          "quote": "The tech bros are hiring witches. It’s a thing,” Sedona-based witch Corbin Chamberlin told Business Insider."
+        },
+        {
+          "claim": "Who the accounts come from.",
+          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
+          "quote": "Of course, these accounts come from practitioners and an anonymous employee."
+        },
+        {
+          "claim": "No company confirmation.",
+          "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
+          "quote": "None of the companies have publicly confirmed the reported arrangements"
+        }
+      ],
+      "written_at": "2026-12-29T12:03:08.846Z",
+      "story_key": "a4d6ea9dbaf7"
     }
   ]
 }
