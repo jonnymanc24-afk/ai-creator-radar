@@ -1,53 +1,55 @@
 {
-  "generated_at": "2026-12-30T13:13:04.239Z",
+  "generated_at": "2026-12-30T23:14:00.289Z",
   "packs": [
     {
       "story_id": "qwen-reasoning-core-experiment",
       "video": {
-        "title": "This Qwen Experiment Cut 97% of an AI's Expert Neurons",
-        "thumbnail_text": "WHAT'S LEFT?",
-        "hook": "@shonuudle on X says they removed about 97% of the expert neurons from an AI model, and what was left could still reason. Here's what they say it kept, what it lost, and why it isn't proven yet."
+        "title": "They Cut 97% of a Qwen Model's Expert Neurons. Does It Still Think?",
+        "thumbnail_text": "0 OUT OF 69",
+        "hook": "@shonuudle says they cut about 97% of an AI model's expert neurons and kept the part that thinks. But the small version also scored zero on a strict code and logic test. Here's what the experiment does and doesn't show."
       },
       "short_script": {
-        "text": "An AI model may be mostly memory, with a small thinking part inside. That's the idea from @shonuudle on X. They say they cut about 97% of the expert neurons from a Qwen model, with no retraining. By their account, it forgets trivia but still uses a calculator to catch its own bad math. The author calls the work early and rough, and the thread has no standard test scores. For now, follow the idea, but don't rely on it.",
-        "seconds": 31
+        "text": "Can you remove most of an AI model and keep the thinking part? @shonuudle on X says they cut about 97% of the expert neurons from a Qwen model. They say it forgets trivia but can use a calculator to catch its own bad math. The catch is that it reportedly got none of the questions right on a strict code and logic test. Treat it as early research. Wait for someone else to repeat it before you rely on it.",
+        "seconds": 32
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Is an AI model mostly memory?",
-            "body": "@shonuudle on X says a small part of a Qwen model does the thinking. Here's the claim, and the catch."
+            "heading": "Can an AI lose 97% and still think?",
+            "body": "@shonuudle on X says a Qwen model kept its reasoning after a huge cut. The test results are mixed."
           },
           {
-            "heading": "The experiment",
-            "body": "They say they removed about 97% of its expert neurons, with no retraining."
+            "heading": "The idea",
+            "body": "A big AI model may be mostly memorized facts, wrapped around a small part that reasons."
           },
           {
-            "heading": "What expert neurons are",
-            "body": "Some models are split into many small specialist parts, and only a few work at a time."
+            "heading": "What they did",
+            "body": "They say they removed about 97% of the model's expert neurons, the parts it picks from for each task."
+          },
+          {
+            "heading": "What it can do, they say",
+            "body": "Use a calculator to catch its own bad math, and open tool manuals when stuck."
           },
           {
             "heading": "What it lost",
             "body": "Trivia. They say it answers \"I don't know\" when asked for a random capital."
           },
           {
-            "heading": "What it kept",
-            "body": "They say it uses a calculator to catch its own bad math, and opens tool manuals when stuck."
-          },
-          {
-            "heading": "Where it struggled",
-            "body": "A write-up of the project's logs lists repeated tool calls after errors, and arguing with the calculator's result."
+            "heading": "The result to know about",
+            "body": "The small version reportedly scored 0/69 on a strict coding and logic test."
           },
           {
             "heading": "What to do now",
-            "body": "Nothing to switch to yet. Wait for standard test scores, or for others to repeat it."
+            "body": "Follow the idea, but don't switch to it. Wait for others to repeat the work."
           }
         ]
       },
-      "x_post": "@shonuudle says a 35B Qwen model lost about 97% of its expert neurons, with no retraining, and could still reason.\n\nBy their account, it forgot trivia but kept using a calculator to catch its own bad math.\n\nThe thread shows no standard benchmark scores yet.",
+      "x_post": "@shonuudle says they cut about 97% of a Qwen model's expert neurons and it could still reason.\n\nWorth knowing before you share it: the small version reportedly scored 0/69 on a strict coding and logic test.\n\nInteresting early research, not a model to switch to.",
       "sources": [
         "https://x.com/shonuudle/status/2135200646123209096",
-        "https://xerj.org/science/reasoning-core-qwen-moe-pruning"
+        "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
+        "https://aiweekly.co/alerts/cale-strips-97-of-qwen4-35b-moe-neurons-to-296b-reasoning-core",
+        "https://xenospectrum.com/en/qwen4-moe-pruning-reasoning-test/"
       ],
       "confidence": "reported",
       "facts": [
@@ -72,22 +74,27 @@
           "quote": "it uses a calculator to catch its own bad mental math and opens tool manuals when stuck."
         },
         {
-          "claim": "Failures in the logs.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "such as repeated tool calls after errors and tasks where the model argued with the calculator result."
-        },
-        {
-          "claim": "There are no standard scores.",
-          "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
-          "quote": "No standard public benchmark scores for the core appear in the thread."
-        },
-        {
           "claim": "The author's own caution.",
           "source": "https://xerj.org/science/reasoning-core-qwen-moe-pruning",
           "quote": "still super early and rough"
+        },
+        {
+          "claim": "The strict test result.",
+          "source": "https://aiweekly.co/alerts/cale-strips-97-of-qwen4-35b-moe-neurons-to-296b-reasoning-core",
+          "quote": "0/69 on the strict trace_study coding and logic battery."
+        },
+        {
+          "claim": "A second report of that result.",
+          "source": "https://xenospectrum.com/en/qwen4-moe-pruning-reasoning-test/",
+          "quote": "also got 0 of 69 questions correct"
+        },
+        {
+          "claim": "Nobody else has repeated it, as far as the article found.",
+          "source": "https://xenospectrum.com/en/qwen4-moe-pruning-reasoning-test/",
+          "quote": "no independent replication has been found"
         }
       ],
-      "written_at": "2026-12-28T13:12:55.424Z",
+      "written_at": "2026-12-30T23:12:49.909Z",
       "story_key": "628190a588b7"
     },
     {
@@ -198,39 +205,39 @@
     {
       "story_id": "claude-artifacts-camera-microphone",
       "video": {
-        "title": "Claude Artifacts Now Use Your Camera and Mic: How It Works",
-        "thumbnail_text": "WAVE TO CONTROL IT",
-        "hook": "Claude can now build small apps that use your camera and microphone. You could steer a game by moving, or control a tool with your voice. Here's how it works, what to ask for first, and when to say no."
+        "title": "Claude Artifacts Can Use Your Camera and Mic: What to Make First",
+        "thumbnail_text": "MOVE TO PLAY",
+        "hook": "The small apps Claude makes can now see and hear you, if you allow it. That means games you play by moving and tools you control by voice. Here's what to ask for, and when to say no."
       },
       "short_script": {
-        "text": "Claude can now build you an app that reacts when you move or speak. These small apps are called artifacts, and they can now use your camera and microphone. That could mean a game you steer with your body, or visuals that follow music. It's on web and desktop, on all plans, though Enterprise has to turn it on. Each artifact asks for access first, so only allow ones you trust. To start, ask for a voice-controlled timer.",
-        "seconds": 30
+        "text": "You can now ask Claude for a small app that responds to your movement or your voice. Claude calls these apps artifacts, and they can now use your camera and microphone. It works on web and desktop, on all plans, but Enterprise has to opt in. Each artifact asks for access first. If you don't know who made it, say no. For a simple start, ask for shapes that move when you play music.",
+        "seconds": 28
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Apps that react to you, made in Claude",
-            "body": "Artifacts, the small apps and pages Claude makes, can now use your camera and microphone."
+            "heading": "Make an app that responds to you",
+            "body": "Claude's artifacts can now use your camera and microphone. Here's what that means."
           },
           {
-            "heading": "What they can respond to",
-            "body": "Your movement, your voice and music."
+            "heading": "What's an artifact?",
+            "body": "Something Claude makes for you to use or share, such as a document, a dashboard or a small tool."
           },
           {
-            "heading": "Where it works",
-            "body": "Web and desktop, on all plans. Enterprise accounts have to opt in."
+            "heading": "What's new",
+            "body": "Artifacts can follow your movement, respond to your voice and react to music."
           },
           {
-            "heading": "You choose what gets access",
-            "body": "Each artifact asks first. If you don't know who made it, say no."
+            "heading": "Where you can use it",
+            "body": "On web and desktop, on all plans. Enterprise accounts have to opt in."
           },
           {
-            "heading": "Idea: a game you steer by moving",
-            "body": "One person built a snowboarding game controlled by a webcam."
+            "heading": "Check before you allow it",
+            "body": "Each artifact asks for access first. If you don't know who made it, say no."
           },
           {
-            "heading": "Idea: a hands-free timer",
-            "body": "Ask for a timer you can start and stop by speaking, for cooking or exercise."
+            "heading": "One example",
+            "body": "Max Leiter built a snowboarding game that is controlled with a webcam."
           },
           {
             "heading": "Try this prompt",
@@ -238,7 +245,7 @@
           }
         ]
       },
-      "x_post": "You can now ask Claude for a small app that uses your camera or microphone, such as a voice-controlled timer or a game you steer by moving.\n\nIt works on web and desktop, on all plans (Enterprise has to opt in). Each artifact asks for access first.",
+      "x_post": "Claude's artifacts can now use your camera and microphone, so you can ask for a game you play by moving or a tool you control by voice.\n\nWeb and desktop, all plans (Enterprise has to opt in).\n\nEach one asks for access first. Say no if you don't know who made it.",
       "sources": [
         "https://x.com/ClaudeDevs/status/2135482569533657371",
         "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone",
@@ -269,56 +276,56 @@
         {
           "claim": "What an artifact is.",
           "source": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them.md",
-          "quote": "An artifact is anything Claude makes for you that you'd put in front of someone: a design, a deck, a document, a dashboard, or a small interactive tool."
+          "quote": "An artifact is anything Claude makes for you that you'd put in front of someone"
         }
       ],
-      "written_at": "2026-12-28T13:12:55.424Z",
+      "written_at": "2026-12-30T23:12:49.909Z",
       "story_key": "8260af78d929"
     },
     {
       "story_id": "mistral-discovery",
       "video": {
-        "title": "Mistral Discovery Explained: Open AI for Science",
-        "thumbnail_text": "UNDER $1 VS $51",
-        "hook": "Mistral says its model matched Claude on a famous math contest for less than $1, against $51. That's part of Mistral Discovery, its new science team. Here's what it does, what to be careful about, and who can skip it."
+        "title": "Mistral Discovery: What Its Open Science AI Team Does",
+        "thumbnail_text": "SCIENCE ON A LAPTOP?",
+        "hook": "Mistral says its smallest model solved open math problems on a student laptop for under $3. It comes from Mistral Discovery, its new science team. Here's what the team shares, what isn't proven, and who should care."
       },
       "short_script": {
-        "text": "Mistral has a new team building AI for scientists, and it says it will work in the open. The team is called Mistral Discovery. Mistral says it releases its methods, its data and the steps its models took. It also says its Flash model got a perfect score on a top math contest for less than $1. Those are Mistral's own tests, so wait for outside checks. If you do research, read the announcement. Otherwise, you can skip it.",
-        "seconds": 31
+        "text": "Mistral has started a science team, and it promises to show its work. It's called Mistral Discovery. Mistral says it releases its methods, its data and the steps its models took to reach an answer. It also says its smallest model solved four hard math problems on a student laptop for under $3. Those are Mistral's own results, so look for outside checks. If you work in research, read the announcement. If not, you can skip it.",
+        "seconds": 30
       },
       "carousel": {
         "slides": [
           {
-            "heading": "Mistral Discovery in plain words",
-            "body": "A new team at Mistral, an AI company, that wants to speed up science in the open."
+            "heading": "What is Mistral Discovery?",
+            "body": "A research team at Mistral, an AI company, building AI for science in the open."
           },
           {
-            "heading": "Why Mistral started it",
-            "body": "It says a handful of AI companies decide which scientists get the most advanced AI."
+            "heading": "The reason behind it",
+            "body": "Mistral says a handful of AI companies decide which scientists get the most advanced AI."
           },
           {
-            "heading": "What it shares",
-            "body": "Mistral says it releases its methods, its datasets and its thinking traces, the steps a model writes out as it works."
+            "heading": "What it says it shares",
+            "body": "Its methods, its datasets and its models' thinking traces, the steps they write out as they work."
           },
           {
-            "heading": "The math contest claim",
-            "body": "On this year's International Mathematical Olympiad, Mistral says Flash and Claude both scored 42/42, for less than $1 versus $51."
+            "heading": "The laptop claim",
+            "body": "Mistral says its smallest model, Nano, produced four solutions to Erdős problems, a set of hard math questions, for under $3."
+          },
+          {
+            "heading": "The contest claim",
+            "body": "Mistral says its Flash model and Claude both scored 42/42 on this year's Math Olympiad: under $1 versus $51."
           },
           {
             "heading": "The catch",
-            "body": "Mistral ran those trials itself, and another AI model judged the answers."
+            "body": "These are Mistral's own results. It says another AI model judged the answers in its trials."
           },
           {
-            "heading": "Who it works with",
-            "body": "Partners named by Mistral include CNRS, INRIA, CERN, ASML and Samsung."
-          },
-          {
-            "heading": "Should you look closer?",
-            "body": "If you work in research, read the announcement. If not, you can skip this one for now."
+            "heading": "Is it for you?",
+            "body": "If you do research, read the announcement and the shared methods. If not, you can skip it."
           }
         ]
       },
-      "x_post": "Mistral says its Flash model matched Claude's perfect 42/42 on this year's Math Olympiad for less than $1, versus $51.\n\nThe catch: Mistral ran the trials, and another AI model judged the answers.\n\nIt's part of Mistral Discovery, its new open science team.",
+      "x_post": "Mistral says its smallest model produced four solutions to Erdős problems, a set of hard math questions, on a student laptop for under $3.\n\nIt's part of Mistral Discovery, a new team that says it will share its methods and data.\n\nThese are Mistral's own results.",
       "sources": [
         "https://mistral.ai/news/mistral-discovery/",
         "https://x.com/MistralAI/status/2135411818650534072"
@@ -326,9 +333,9 @@
       "confidence": "confirmed",
       "facts": [
         {
-          "claim": "The contest and the models.",
+          "claim": "The laptop result, by Mistral's account.",
           "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "For this year's International Mathematical Olympiad (IMO), Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42"
+          "quote": "Our smallest model, Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3."
         },
         {
           "claim": "What the team says it releases.",
@@ -341,19 +348,9 @@
           "quote": "both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude"
         },
         {
-          "claim": "How the trials ran.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "All trials ran in sandboxed environments with no web access and no tools"
-        },
-        {
           "claim": "Who judged the answers.",
           "source": "https://mistral.ai/news/mistral-discovery/",
           "quote": "judged by an independent frontier model"
-        },
-        {
-          "claim": "The partners.",
-          "source": "https://mistral.ai/news/mistral-discovery/",
-          "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung"
         },
         {
           "claim": "Mistral's reason for doing it.",
@@ -361,12 +358,12 @@
           "quote": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it."
         },
         {
-          "claim": "The goal.",
+          "claim": "A new research team.",
           "source": "https://x.com/MistralAI/status/2135411818650534072",
-          "quote": "build the AI that accelerates science, in the open,"
+          "quote": "Introducing Mistral Discovery, our new research team with one goal: build the AI that accelerates science, in the open,"
         }
       ],
-      "written_at": "2026-12-28T13:12:55.424Z",
+      "written_at": "2026-12-30T23:12:49.909Z",
       "story_key": "4050fdc2f5f9"
     },
     {
