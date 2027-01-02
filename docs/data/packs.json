@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:13:41.926Z",
+  "generated_at": "2027-01-02T13:13:27.715Z",
   "packs": [
     {
       "story_id": "qwen-reasoning-core-experiment",
@@ -105,47 +105,47 @@
     {
       "story_id": "chatgpt-financial-services-upgrade",
       "video": {
-        "title": "ChatGPT for Financial Services: What Changed and Who It's For",
-        "thumbnail_text": "WHO CAN GET IT?",
-        "hook": "ChatGPT for Financial Services can now shortlist companies for investors and compare loan terms for bankers. OpenAI's own test also shows how much checking it still needs. Here's what changed, who can get it, and who can skip it."
+        "title": "ChatGPT for Financial Services: The New Tools and the Catch",
+        "thumbnail_text": "WHO IS IT FOR?",
+        "hook": "OpenAI has upgraded the version of ChatGPT it sells to banks and investment firms. It can now shortlist companies and search financial information better. Here's what each new tool does, where it still falls short, and who can get it."
       },
       "short_script": {
-        "text": "If you work at a financial firm, ChatGPT has new tools for you. The Financial Services version now uses GPT-6.3 Astra. Company Screeners can build a list of companies that match what an investor wants. Bankers can also forward loan offers by email and compare them. You still need to check the answers. It's a separate plan for financial institutions, so ask your OpenAI account team about access. Everyone else can skip it.",
-        "seconds": 28
+        "text": "ChatGPT for Financial Services can now build a shortlist of companies that fit what an investor is looking for. The tool is called Company Screeners. Bankers can also forward loan offers by email to compare them. The catch is accuracy. In OpenAI's own banking test, the new model averaged 50.9 percent, so people still need to check its work. It's only for financial institutions. If you work at one, ask your OpenAI account team about access.",
+        "seconds": 30
       },
       "carousel": {
         "slides": [
           {
-            "heading": "ChatGPT for finance teams, upgraded",
-            "body": "OpenAI has added a new model and new research tools to ChatGPT for Financial Services."
+            "heading": "What's new in ChatGPT for finance",
+            "body": "OpenAI upgraded its plan for financial institutions. Here are the new tools, the catch and who can get it."
           },
           {
-            "heading": "Find companies faster",
-            "body": "Company Screeners builds a shortlist of companies that match an investor's criteria."
+            "heading": "A new model",
+            "body": "The plan now uses GPT-6.3 Astra. OpenAI says it has stronger financial reasoning."
           },
           {
-            "heading": "Compare loan offers by email",
-            "body": "Bankers can forward a lender's original and revised term sheets, the pages that set out a deal's main terms."
+            "heading": "Shortlist companies",
+            "body": "Company Screeners builds a list of companies that match what an investor is looking for."
           },
           {
-            "heading": "Better search and more data",
-            "body": "OpenAI built a new search index for financial information. The data includes private company profiles from Grata."
+            "heading": "Compare loan offers",
+            "body": "Bankers can email ChatGPT a lender's original and revised term sheets, the pages that list a deal's main terms."
           },
           {
-            "heading": "How good is it?",
-            "body": "In OpenAI's own test of banking tasks, GPT-6.3 Astra averaged 50.9%. That leaves plenty for people to check."
+            "heading": "The catch",
+            "body": "In OpenAI's own banking test, GPT-6.3 Astra averaged 50.9%. Check its answers against the sources."
           },
           {
             "heading": "Who can get it",
-            "body": "Financial institutions. It's a separate plan, and access depends on the size and type of organization."
+            "body": "Financial institutions, such as banks. Access also depends on your organization's size and type."
           },
           {
-            "heading": "What to do next",
-            "body": "Work at a financial firm? Ask your OpenAI account team about access. If not, you can skip this one."
+            "heading": "Your next step",
+            "body": "At a financial firm? Ask OpenAI Sales or your account team about access. Everyone else can skip it."
           }
         ]
       },
-      "x_post": "OpenAI's ChatGPT for Financial Services now has Company Screeners, which shortlist companies that match an investor's criteria.\n\nIn OpenAI's own banking test, its GPT-6.3 Astra model averaged 50.9%, so outputs still need checking.\n\nIt's a separate plan for financial institutions.",
+      "x_post": "Banks and investment firms can now use ChatGPT to shortlist companies that match set criteria.\n\nThe catch: in OpenAI's own banking test, GPT-6.3 Astra averaged 50.9%, so answers still need checking.\n\nIt's part of ChatGPT for Financial Services, a separate plan for institutions.",
       "sources": [
         "https://openai.com/index/chatgpt-financial-services-updates/",
         "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
@@ -202,9 +202,14 @@
           "claim": "Outputs need checking.",
           "source": "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
           "quote": "Check important information against the supporting sources"
+        },
+        {
+          "claim": "Who it is for.",
+          "source": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "quote": "ChatGPT for Financial Services is available today to financial institutions, including banks,"
         }
       ],
-      "written_at": "2026-12-31T13:12:50.955Z",
+      "written_at": "2027-01-02T13:12:53.461Z",
       "story_key": "a90db8f39ef3"
     },
     {
@@ -290,51 +295,50 @@
     {
       "story_id": "ai-executives-hiring-psychics",
       "video": {
-        "title": "Did OpenAI Hire an Astrologer? What the Report Really Says",
-        "thumbnail_text": "\"FAKE NEWS?\"",
-        "hook": "Business Insider reports that an OpenAI team hired an astrologer. OpenAI's boss, Sam Altman, responded by asking if it was fake news. Here's what was reported, who is making the claims, and what isn't confirmed."
+        "title": "AI Executives Hiring Witches? What the Report Actually Says",
+        "thumbnail_text": "WHO SAID THIS?",
+        "hook": "Viral posts claim AI executives are hiring witches. Business Insider's report is narrower: it says an OpenAI creative team hired an astrologer. Here's what was reported, where the claims come from, and what no company has confirmed."
       },
       "short_script": {
-        "text": "Did OpenAI really hire a witch? That's not what was reported. Business Insider says an OpenAI creative team hired an astrologer to look at its members' sun signs. Sam Altman, who runs OpenAI, responded by asking if it was fake news. The accounts come from people who sell these services and one anonymous employee. Digital Trends says no company has publicly confirmed them. Before you share a headline like this, check who is making the claim.",
+        "text": "The story about AI bosses hiring witches is bigger than the report behind it. Business Insider says one OpenAI creative team hired an astrologer to review its members' sun signs before planning for 2027. The astrologer says Meta has used her services too. Sam Altman, who runs OpenAI, asked if it was fake news. Digital Trends says no company has publicly confirmed the claims. So before you share it, look at who is speaking.",
         "seconds": 29
       },
       "carousel": {
         "slides": [
           {
-            "heading": "AI companies and astrologers: what's known",
-            "body": "A viral story says AI executives are hiring witches and psychics. The reporting is more limited."
+            "heading": "Are AI executives hiring witches?",
+            "body": "The viral posts go further than the report. Here's how to tell them apart."
           },
           {
-            "heading": "The viral version",
-            "body": "@Polymarket posted that executives at OpenAI and Meta are reportedly hiring \"witches,\" astrologers and psychics."
+            "heading": "What the posts say",
+            "body": "@Polymarket says executives at OpenAI and Meta are reportedly hiring \"witches,\" astrologers and psychics."
           },
           {
-            "heading": "What was reported about OpenAI",
-            "body": "Business Insider reports that a creative team hired an astrologer, Amy Angelo, to review its members' sun signs."
+            "heading": "What was reported",
+            "body": "Business Insider says an OpenAI creative team hired an astrologer to review the sun signs of its 26 members."
           },
           {
-            "heading": "What about Meta?",
-            "body": "Angelo says Meta, Plaid and Figma have used her services. That is her account."
+            "heading": "The Meta claim",
+            "body": "The astrologer, Amy Angelo, says Meta, Plaid and Figma have used her services. That is her account."
           },
           {
-            "heading": "How Sam Altman responded",
-            "body": "OpenAI's boss asked, \"is this fake news?\" That is a question, not a clear denial."
+            "heading": "Sam Altman's reply",
+            "body": "OpenAI's boss asked, \"is this fake news?\" He asked a question. It isn't a clear denial."
           },
           {
-            "heading": "What isn't confirmed",
-            "body": "Digital Trends says the accounts come from practitioners and an anonymous employee, and no company has publicly confirmed them."
+            "heading": "What's missing",
+            "body": "Digital Trends says the accounts come from practitioners and an anonymous employee. No company has publicly confirmed them."
           },
           {
-            "heading": "Before you share it",
-            "body": "Look for who is making the claim, and whether the company named has confirmed it."
+            "heading": "Try this before you share",
+            "body": "Find the original claim. Then check who made it and whether the company has confirmed it."
           }
         ]
       },
-      "x_post": "The \"AI executives are hiring witches\" story is narrower than that.\n\nBusiness Insider reports that an OpenAI creative team hired an astrologer to review its members' sun signs.\n\nSam Altman's response: \"is this fake news?\" No company has publicly confirmed it, per Digital Trends.",
+      "x_post": "\"AI executives are hiring witches\" goes further than the report.\n\nBusiness Insider says an OpenAI creative team hired an astrologer to review 26 members' sun signs.\n\nSam Altman asked, \"is this fake news?\" Digital Trends says no company has publicly confirmed the claims.",
       "sources": [
         "https://x.com/Polymarket/status/2135483129083359506",
         "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/",
-        "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
         "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
         "https://www.ibtimes.co.uk/sam-altman-questions-openai-astrologer-report-1840707"
       ],
@@ -361,11 +365,6 @@
           "quote": "it does not show senior executives personally hiring witches or psychics."
         },
         {
-          "claim": "The purpose of the OpenAI work.",
-          "source": "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
-          "quote": "the AI lab contracted Angelo to analyze team dynamics based on staffers' sun signs"
-        },
-        {
           "claim": "Who the accounts come from.",
           "source": "https://www.digitaltrends.com/computing/ai-executives-are-hiring-witches-and-astrologers/?cat=top-stories",
           "quote": "these accounts come from practitioners and an anonymous employee."
@@ -379,9 +378,14 @@
           "claim": "Sam Altman's response.",
           "source": "https://www.ibtimes.co.uk/sam-altman-questions-openai-astrologer-report-1840707",
           "quote": "is this fake news? is there actually an AI company inviting in astrologers?"
+        },
+        {
+          "claim": "Timing and size of the OpenAI team.",
+          "source": "https://gagadget.com/en/739415-openais-creative-team-reportedly-hired-an-astrologer-to-read-its-staff-amp/",
+          "quote": "hired an astrologer to review the sun signs of its 26 members ahead of 2027 planning."
         }
       ],
-      "written_at": "2026-12-31T13:12:50.955Z",
+      "written_at": "2027-01-02T13:12:53.461Z",
       "story_key": "a4d6ea9dbaf7"
     },
     {
